@@ -1,0 +1,446 @@
+---
+title: Неравенства
+description: "Задачи на неравенства трёх уровней сложности с ответами: метод интервалов с кратными корнями, неравенства с модулем, замена переменной, неравенства с параметром, неравенство о средних и доказательство неравенств."
+---
+
+import Aside from "@/components/user-components/Aside.astro";
+import Problem from "~/components/user-components/Problem.astro";
+
+<Aside type="tip">
+  Перед решением повторите теорию:
+  [Неравенства](/theory/elementary/algebra/inequalities/)
+</Aside>
+
+Задачи сгруппированы по темам конспектов; внутри каждой группы они идут по возрастанию сложности.
+
+## Квадратные неравенства
+
+Теория: [Квадратные неравенства](/theory/elementary/algebra/inequalities/quadratic_inequalities/), [Системы и совокупности неравенств](/theory/elementary/algebra/inequalities/systems_of_inequalities/).
+
+<Problem number="1" id="algebra-inequalities-003" difficulty="easy">
+
+Решите неравенство $(x^2 - x - 1)(x^2 - x - 7) < -5$.
+
+<Fragment slot="answer">$(-2;\, -1) \cup (2;\, 3)$.</Fragment>
+
+</Problem>
+
+<Problem number="2" id="algebra-inequalities-016" difficulty="easy">
+
+Решите систему неравенств $\begin{cases} x^2 - 5x + 4 \leqslant 0, \\ x^2 - 4 > 0. \end{cases}$
+
+<Fragment slot="answer">$(2;\, 4]$.</Fragment>
+
+</Problem>
+
+<Problem number="3" id="algebra-inequalities-005" difficulty="medium">
+
+При каких значениях параметра $a$ неравенство $ax^2 + (a - 1)x + a - 1 < 0$ выполняется при всех $x$?
+
+<Fragment slot="answer">
+
+$a < -\dfrac{1}{3}$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="4" id="algebra-inequalities-021" difficulty="medium">
+
+При каких значениях параметра $a$ каждое решение неравенства $x^2 - 3x + 2 \leqslant 0$ является решением неравенства $ax^2 - (3a + 1)x + 3 > 0$?
+
+<Fragment slot="answer">
+
+$a < \dfrac{1}{2}$. Второй трёхчлен раскладывается на множители: $(ax - 1)(x - 3)$. На отрезке $[1;\, 2]$ множитель $x - 3$ отрицателен, поэтому нужно $ax < 1$ при всех $x \in [1;\, 2]$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="5" id="algebra-inequalities-012" difficulty="hard">
+
+При каких значениях параметра $a$ система неравенств
+
+$$
+\begin{cases}
+x^2 + 2x + a \leqslant 0, \\
+x^2 - 4x - 6a \leqslant 0
+\end{cases}
+$$
+
+имеет единственное решение?
+
+<Fragment slot="answer">
+
+$a \in \{0;\, 1\}$. На плоскости $(x;\, a)$ система задаёт область между параболами $a = \dfrac{x^2 - 4x}{6}$ и $a = -x^2 - 2x$. Горизонтальная прямая $a = \text{const}$ имеет с этой областью ровно одну общую точку только в самой высокой точке области $(-1;\, 1)$ и в самой низкой $(0;\, 0)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="6" id="algebra-inequalities-028" difficulty="hard">
+
+При каких значениях параметра $a$ неравенство $x^2 - (a + 2)x + 2a < 0$ имеет ровно три целых решения?
+
+<Fragment slot="answer">
+
+$a \in [-2;\, -1) \cup (5;\, 6]$. Неравенство равносильно $(x - a)(x - 2) < 0$, его решения&nbsp;— интервал между $a$ и $2$. При $a > 2$ в нём должны лежать ровно $3$, $4$, $5$, при $a < 2$&nbsp;— ровно $1$, $0$, $-1$.
+
+</Fragment>
+
+</Problem>
+
+## Метод интервалов
+
+Теория: [Метод интервалов](/theory/elementary/algebra/inequalities/interval_method/).
+
+<Problem number="7" id="algebra-inequalities-001" difficulty="easy">
+
+Решите неравенство
+
+$$
+\frac{(x + 3)^2 (x - 1)^3}{(x - 4)(x + 1)^2} \geqslant 0.
+$$
+
+<Fragment slot="answer">
+
+$(-\infty;\, -1) \cup (-1;\, 1] \cup (4;\, +\infty)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="8" id="algebra-inequalities-013" difficulty="easy">
+
+Решите неравенство $x^4 - 5x^2 + 4 \leqslant 0$.
+
+<Fragment slot="answer">$[-2;\, -1] \cup [1;\, 2]$.</Fragment>
+
+</Problem>
+
+<Problem number="9" id="algebra-inequalities-014" difficulty="easy">
+
+Решите неравенство
+
+$$
+\frac{2x - 1}{x + 3} \geqslant 1.
+$$
+
+<Fragment slot="answer">
+
+$(-\infty;\, -3) \cup [4;\, +\infty)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="10" id="algebra-inequalities-007" difficulty="medium">
+
+Решите неравенство при всех значениях параметра $a$:
+
+$$
+\frac{(x - a)(x - 2)}{x + 1} \leqslant 0.
+$$
+
+<Fragment slot="answer">
+
+- при $a < -1$: $x \in (-\infty;\, a] \cup (-1;\, 2]$;
+- при $a = -1$: $x \in (-\infty;\, -1) \cup (-1;\, 2]$;
+- при $-1 < a < 2$: $x \in (-\infty;\, -1) \cup [a;\, 2]$;
+- при $a = 2$: $x \in (-\infty;\, -1) \cup \{2\}$;
+- при $a > 2$: $x \in (-\infty;\, -1) \cup [2;\, a]$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="11" id="algebra-inequalities-019" difficulty="medium">
+
+Решите неравенство $(x - 1)(x - 2)^2 (x - 3)^3 (x - 4)^4 \leqslant 0$.
+
+<Fragment slot="answer">
+
+$[1;\, 3] \cup \{4\}$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="12" id="algebra-inequalities-020" difficulty="medium">
+
+Решите неравенство
+
+$$
+\frac{1}{x - 2} + \frac{1}{x - 1} \geqslant \frac{1}{x}.
+$$
+
+<Fragment slot="answer">
+
+$[-\sqrt{2};\, 0) \cup (1;\, \sqrt{2}] \cup (2;\, +\infty)$. После приведения к общему знаменателю получается $\dfrac{x^2 - 2}{x(x - 1)(x - 2)} \geqslant 0$.
+
+</Fragment>
+
+</Problem>
+
+## Неравенства с модулем
+
+Теория: [Неравенства с модулем](/theory/elementary/algebra/inequalities/absolute_value_inequalities/).
+
+<Problem number="13" id="algebra-inequalities-002" difficulty="easy">
+
+Решите неравенство $|x^2 - 5x| < 6$.
+
+<Fragment slot="answer">$(-1;\, 2) \cup (3;\, 6)$.</Fragment>
+
+</Problem>
+
+<Problem number="14" id="algebra-inequalities-015" difficulty="easy">
+
+Решите неравенство $|2x - 3| > x$.
+
+<Fragment slot="answer">$(-\infty;\, 1) \cup (3;\, +\infty)$.</Fragment>
+
+</Problem>
+
+<Problem number="15" id="algebra-inequalities-006" difficulty="medium">
+
+Решите неравенство $|x^2 - 2x - 3| < 3x - 3$.
+
+<Fragment slot="answer">$(2;\, 5)$.</Fragment>
+
+</Problem>
+
+<Problem number="16" id="algebra-inequalities-009" difficulty="hard">
+
+При каких значениях параметра $a$ неравенство $x^2 + 2|x - a| \geqslant a^2$ выполняется при всех $x$?
+
+<Fragment slot="answer">$-1 \leqslant a \leqslant 1$.</Fragment>
+
+</Problem>
+
+## Доказательство неравенств
+
+Теория: [Доказательство неравенств](/theory/elementary/algebra/inequalities/proving_inequalities/).
+
+<Problem number="17" id="algebra-inequalities-004" difficulty="easy">
+
+Докажите, что для любых положительных чисел $a$, $b$, $c$
+
+$$
+(a + b)(b + c)(c + a) \geqslant 8abc.
+$$
+
+<Fragment slot="answer">
+
+По неравенству о средних $a + b \geqslant 2\sqrt{ab}$, $b + c \geqslant 2\sqrt{bc}$, $c + a \geqslant 2\sqrt{ca}$. Перемножив эти неравенства с положительными частями, получим $(a + b)(b + c)(c + a) \geqslant 8\sqrt{a^2 b^2 c^2} = 8abc$. Равенство достигается при $a = b = c$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="18" id="algebra-inequalities-017" difficulty="easy">
+
+Докажите, что для любых чисел $a$, $b$, $c$
+
+$$
+a^2 + b^2 + c^2 + 3 \geqslant 2(a + b + c).
+$$
+
+<Fragment slot="answer">
+
+Неравенство равносильно $(a - 1)^2 + (b - 1)^2 + (c - 1)^2 \geqslant 0$. Равенство достигается при $a = b = c = 1$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="19" id="algebra-inequalities-023" difficulty="medium">
+
+Докажите, что для любых положительных $a$ и $b$
+
+$$
+a^3 + b^3 \geqslant a^2 b + ab^2,
+$$
+
+и выведите отсюда, что $\dfrac{a^3 + b^3}{2} \geqslant \left(\dfrac{a + b}{2}\right)^3$.
+
+<Fragment slot="answer">
+
+Разность $a^3 + b^3 - a^2 b - ab^2 = (a + b)(a - b)^2$ неотрицательна. Для второго неравенства умножьте его на $8$: $4a^3 + 4b^3 \geqslant a^3 + b^3 + 3(a^2 b + ab^2)$, а это и есть первое неравенство, умноженное на $3$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="20" id="algebra-inequalities-010" difficulty="hard">
+
+Докажите, что для любых положительных чисел $a$, $b$, $c$
+
+$$
+\frac{a}{b + c} + \frac{b}{c + a} + \frac{c}{a + b} \geqslant \frac{3}{2}.
+$$
+
+<Fragment slot="answer">
+
+Прибавим к каждой дроби $1$ и обозначим $u = b + c$, $v = c + a$, $w = a + b$. Тогда $a + b + c = \dfrac{u + v + w}{2}$, и неравенство принимает вид
+
+$$
+\frac{u + v + w}{2} \left(\frac{1}{u} + \frac{1}{v} + \frac{1}{w}\right) \geqslant \frac{9}{2}.
+$$
+
+Оно следует из неравенства о средних: $u + v + w \geqslant 3\sqrt[3]{uvw}$ и $\dfrac{1}{u} + \dfrac{1}{v} + \dfrac{1}{w} \geqslant \dfrac{3}{\sqrt[3]{uvw}}$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="21" id="algebra-inequalities-011" difficulty="hard">
+
+Докажите неравенство
+
+$$
+\frac{1}{2} \cdot \frac{3}{4} \cdot \frac{5}{6} \cdot \ldots \cdot \frac{99}{100} < \frac{1}{10}.
+$$
+
+<Fragment slot="answer">
+
+Обозначим произведение через $P$ и рассмотрим $Q = \dfrac{2}{3} \cdot \dfrac{4}{5} \cdot \ldots \cdot \dfrac{100}{101}$. Каждый множитель $P$ меньше соответствующего множителя $Q$, так как $\dfrac{2k - 1}{2k} < \dfrac{2k}{2k + 1}$. Поэтому $P^2 < PQ = \dfrac{1}{101} < \dfrac{1}{100}$, откуда $P < \dfrac{1}{10}$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="22" id="algebra-inequalities-025" difficulty="hard">
+
+Положительные числа $a$, $b$, $c$ таковы, что $a + b + c = 1$. Докажите, что
+
+$$
+\left(\frac{1}{a} - 1\right)\left(\frac{1}{b} - 1\right)\left(\frac{1}{c} - 1\right) \geqslant 8.
+$$
+
+<Fragment slot="answer">
+
+Так как $\dfrac{1}{a} - 1 = \dfrac{b + c}{a}$, неравенство принимает вид $(a + b)(b + c)(c + a) \geqslant 8abc$, а оно следует из неравенства о средних.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="23" id="algebra-inequalities-026" difficulty="hard">
+
+Докажите, что для любых положительных $a$, $b$, $c$
+
+$$
+\frac{a^2}{b} + \frac{b^2}{c} + \frac{c^2}{a} \geqslant a + b + c.
+$$
+
+<Fragment slot="answer">
+
+По неравенству о средних $\dfrac{a^2}{b} + b \geqslant 2a$, $\dfrac{b^2}{c} + c \geqslant 2b$, $\dfrac{c^2}{a} + a \geqslant 2c$. Сложите эти неравенства.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="24" id="algebra-inequalities-027" difficulty="hard">
+
+Докажите, что при любом натуральном $n \geqslant 2$
+
+$$
+1 + \frac{1}{\sqrt{2}} + \frac{1}{\sqrt{3}} + \ldots + \frac{1}{\sqrt{n}} > \sqrt{n}.
+$$
+
+<Fragment slot="answer">
+
+Каждое из $n$ слагаемых не меньше $\dfrac{1}{\sqrt{n}}$, причём первое строго больше. Поэтому сумма больше $n \cdot \dfrac{1}{\sqrt{n}} = \sqrt{n}$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="25" id="algebra-inequalities-029" difficulty="hard">
+
+Положительные числа $a$, $b$, $c$ таковы, что $abc = 1$. Докажите, что $a^2 + b^2 + c^2 \geqslant a + b + c$.
+
+<Fragment slot="answer">
+
+Пусть $s = a + b + c$. По неравенству о средних $s \geqslant 3\sqrt[3]{abc} = 3$. Кроме того, $a^2 + b^2 + c^2 \geqslant \dfrac{s^2}{3}$, так как разность равна $\dfrac{(a - b)^2 + (b - c)^2 + (c - a)^2}{3}$. Значит, $a^2 + b^2 + c^2 \geqslant \dfrac{s}{3} \cdot s \geqslant s$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="26" id="algebra-inequalities-030" difficulty="hard">
+
+Докажите, что при всех действительных $x$
+
+$$
+x^8 - x^5 + x^2 - x + 1 > 0.
+$$
+
+<Fragment slot="answer">
+
+При $x \leqslant 0$ все слагаемые, кроме $1$, неотрицательны. При $0 < x < 1$ запишите выражение как $x^8 + x^2(1 - x^3) + (1 - x) > 0$. При $x \geqslant 1$&nbsp;— как $x^5(x^3 - 1) + x(x - 1) + 1 > 0$.
+
+</Fragment>
+
+</Problem>
+
+## Наибольшие и наименьшие значения
+
+Теория: [Неравенство о средних](/theory/elementary/algebra/inequalities/proving_inequalities/#неравенство-о-средних).
+
+<Problem number="27" id="algebra-inequalities-018" difficulty="easy">
+
+Найдите наименьшее значение выражения $x + \dfrac{4}{x - 1}$ при $x > 1$.
+
+<Fragment slot="answer">
+
+$5$, при $x = 3$. Запишите выражение как $(x - 1) + \dfrac{4}{x - 1} + 1$ и примените неравенство о средних.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="28" id="algebra-inequalities-008" difficulty="medium">
+
+Найдите наименьшее значение выражения $x^2 + y^2 + z^2$, если $x + 2y + 3z = 14$.
+
+<Fragment slot="answer">
+
+$14$, достигается при $x = 1$, $y = 2$, $z = 3$. Из неравенства $(x - 1)^2 + (y - 2)^2 + (z - 3)^2 \geqslant 0$ следует $x^2 + y^2 + z^2 \geqslant 2(x + 2y + 3z) - 14 = 14$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="29" id="algebra-inequalities-022" difficulty="medium">
+
+Найдите наибольшее значение выражения $x(1 - x)^2$ при $0 < x < 1$.
+
+<Fragment slot="answer">
+
+$\dfrac{4}{27}$, при $x = \dfrac{1}{3}$. По неравенству о средних для чисел $2x$, $1 - x$, $1 - x$:
+
+$$
+\begin{gathered}
+2x(1 - x)^2 \leqslant {} \\
+{} \leqslant \left(\frac{2x + (1 - x) + (1 - x)}{3}\right)^3 = \frac{8}{27}.
+\end{gathered}
+$$
+
+</Fragment>
+
+</Problem>
+
+<Problem number="30" id="algebra-inequalities-024" difficulty="medium">
+
+Найдите наибольшее значение выражения $3x + 4y$ при условии $x^2 + y^2 = 1$.
+
+<Fragment slot="answer">
+
+$5$, при $x = \dfrac{3}{5}$, $y = \dfrac{4}{5}$. Из неравенства $(4x - 3y)^2 \geqslant 0$ следует $(3x + 4y)^2 \leqslant (3^2 + 4^2)(x^2 + y^2) = 25$.
+
+</Fragment>
+
+</Problem>

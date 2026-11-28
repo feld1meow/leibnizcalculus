@@ -1,0 +1,389 @@
+---
+title: Множества
+description: "Задачи на множества трёх уровней сложности с ответами: операции над множествами и их законы, формула включений и исключений, подсчёт подмножеств, декартово произведение, симметрическая разность, теорема Кантора и семейства подмножеств."
+---
+
+import Aside from "@/components/user-components/Aside.astro";
+import Problem from "~/components/user-components/Problem.astro";
+
+<Aside type="tip">
+  Перед решением повторите теорию:
+  [Множества](/theory/elementary/foundations_of_analysis/sets/)
+</Aside>
+
+Задачи сгруппированы по темам конспектов; внутри каждой группы они идут по возрастанию сложности.
+
+## Подмножества
+
+Теория: [Подмножества](/theory/elementary/foundations_of_analysis/sets/subsets/).
+
+<Problem number="1" id="foundations-of-analysis-sets-004" difficulty="easy">
+
+Сколько существует упорядоченных пар $(A, B)$ подмножеств множества $\{1, 2, \ldots, n\}$, для которых $A \subseteq B$?
+
+<Fragment slot="answer">
+
+$3^n$: каждый элемент либо не лежит в $B$, либо лежит в $B \setminus A$, либо лежит в $A$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="2" id="foundations-of-analysis-sets-013" difficulty="easy">
+
+Сколько подмножеств множества $\{1, 2, \ldots, 10\}$ содержат хотя бы одно чётное число?
+
+<Fragment slot="answer">
+
+$992 = 2^{10} - 2^5$: из всех подмножеств вычитаем подмножества множества нечётных чисел.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="3" id="foundations-of-analysis-sets-018" difficulty="easy">
+
+Сколько существует множеств $X$, для которых $\{1, 2\} \subseteq X \subseteq \{1, 2, 3, 4, 5\}$?
+
+<Fragment slot="answer">
+
+$8$: элементы $1$ и $2$ входят обязательно, а $3$, $4$, $5$ выбираются произвольно.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="4" id="foundations-of-analysis-sets-006" difficulty="medium">
+
+Сколько существует упорядоченных троек $(A, B, C)$ подмножеств множества $\{1, 2, \ldots, n\}$, для которых $A \cup B \cup C = \{1, 2, \ldots, n\}$ и $A \cap B \cap C = \varnothing$?
+
+<Fragment slot="answer">
+
+$6^n$: каждый элемент должен лежать хотя бы в одном, но не во всех трёх множествах, а таких вариантов $2^3 - 2 = 6$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="5" id="foundations-of-analysis-sets-022" difficulty="medium">
+
+Сколько существует упорядоченных пар $(A, B)$ подмножеств множества $\{1, 2, \ldots, n\}$, для которых $A \cup B = \{1, 2, \ldots, n\}$ и $A \cap B$ состоит ровно из одного элемента?
+
+<Fragment slot="answer">
+
+$n \cdot 2^{n-1}$: общий элемент выбирается $n$ способами, а каждый из остальных лежит ровно в одном из множеств.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="6" id="foundations-of-analysis-sets-025" difficulty="hard">
+
+Сколько существует упорядоченных пар $(A, B)$ подмножеств множества $\{1, 2, \ldots, n\}$, для которых $A \not\subseteq B$ и $B \not\subseteq A$?
+
+<Fragment slot="answer">
+
+$4^n - 2 \cdot 3^n + 2^n$. Всего пар $4^n$, пар с $A \subseteq B$ и с $B \subseteq A$&nbsp;— по $3^n$, а с $A = B$&nbsp;— $2^n$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="7" id="foundations-of-analysis-sets-027" difficulty="hard">
+
+Сколько подмножеств множества $\{1, 2, \ldots, 15\}$ не содержат двух соседних чисел (пустое множество тоже считается)?
+
+<Fragment slot="answer">
+
+$1597$. Если $a_n$&nbsp;— ответ для $\{1, \ldots, n\}$, то $a_n = a_{n-1} + a_{n-2}$ (подмножества без $n$ и подмножества с $n$, но без $n - 1$), $a_1 = 2$, $a_2 = 3$. Это числа Фибоначчи.
+
+</Fragment>
+
+</Problem>
+
+## Операции над множествами
+
+Теория: [Операции над множествами](/theory/elementary/foundations_of_analysis/sets/set_operations/), [Законы операций](/theory/elementary/foundations_of_analysis/sets/set_operation_laws/), [Декартово произведение](/theory/elementary/foundations_of_analysis/sets/cartesian_product/).
+
+<Problem number="8" id="foundations-of-analysis-sets-002" difficulty="easy">
+
+Упростите выражение $(A \cup B) \cap (A \cup \overline{B}) \cap (\overline{A} \cup B)$.
+
+<Fragment slot="answer">$A \cap B$.</Fragment>
+
+</Problem>
+
+<Problem number="9" id="foundations-of-analysis-sets-003" difficulty="easy">
+
+Пусть $|A| = 5$, $|B| = 7$ и $|A \cap B| = 3$. Сколько элементов в множестве $(A \times B) \cap (B \times A)$?
+
+<Fragment slot="answer">
+
+$9$, так как $(A \times B) \cap (B \times A) = (A \cap B) \times (A \cap B)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="10" id="foundations-of-analysis-sets-014" difficulty="easy">
+
+Пусть $A = \{x \in \mathbb{R} \mid x^2 - 5x + 4 \leqslant 0\}$ и $B = \{x \in \mathbb{R} \mid |x - 3| < 2\}$. Найдите $A \cup B$, $A \cap B$ и $A \setminus B$.
+
+<Fragment slot="answer">
+
+$A = [1;\, 4]$, $B = (1;\, 5)$; $A \cup B = [1;\, 5)$, $A \cap B = (1;\, 4]$, $A \setminus B = \{1\}$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="11" id="foundations-of-analysis-sets-015" difficulty="easy">
+
+Докажите, что для любых множеств $A \setminus (A \setminus B) = A \cap B$.
+
+<Fragment slot="answer">
+
+Элемент $x$ лежит в левой части, если $x \in A$ и неверно, что ($x \in A$ и $x \notin B$). При $x \in A$ второе условие означает $x \in B$, то есть $x \in A \cap B$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="12" id="foundations-of-analysis-sets-007" difficulty="medium">
+
+Докажите, что для любых множеств $A$, $B$, $C$
+
+$$
+\begin{gathered}
+(A \setminus B) \cup (B \setminus C) \cup (C \setminus A) = \\
+= (A \cup B \cup C) \setminus (A \cap B \cap C).
+\end{gathered}
+$$
+
+<Fragment slot="answer">
+
+Элемент левой части лежит в одном из множеств и не лежит в другом, поэтому лежит в объединении и не лежит в пересечении. Обратно, пусть $x$ лежит в объединении, но не во всех трёх множествах, например $x \in A$. Если $x \notin B$, то $x \in A \setminus B$. Если $x \in B$, то $x \notin C$ и $x \in B \setminus C$. Случаи $x \in B$ и $x \in C$ разбираются так же.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="13" id="foundations-of-analysis-sets-023" difficulty="medium">
+
+Докажите, что операция $\mathbin{\triangle}$ ассоциативна: $A \mathbin{\triangle} (B \mathbin{\triangle} C) = (A \mathbin{\triangle} B) \mathbin{\triangle} C$.
+
+<Fragment slot="answer">
+
+Элемент лежит в $X \mathbin{\triangle} Y$ тогда и только тогда, когда он лежит ровно в одном из множеств $X$ и $Y$. По индукции получаем, что элемент лежит в обеих частях равенства тогда и только тогда, когда он лежит в нечётном числе множеств из $A$, $B$, $C$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="14" id="foundations-of-analysis-sets-024" difficulty="medium">
+
+Докажите, что для конечных множеств $|A \mathbin{\triangle} C| \leqslant |A \mathbin{\triangle} B| + |B \mathbin{\triangle} C|$.
+
+<Fragment slot="answer">
+
+Если элемент лежит в $A \mathbin{\triangle} C$, то он лежит ровно в одном из $A$ и $C$. Если он лежит в $B$, то не лежит в одном из $A$ и $C$; если не лежит в $B$&nbsp;— лежит в одном из них. В обоих случаях он попадает в $A \mathbin{\triangle} B$ или в $B \mathbin{\triangle} C$. Значит, $A \mathbin{\triangle} C \subseteq (A \mathbin{\triangle} B) \cup (B \mathbin{\triangle} C)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="15" id="foundations-of-analysis-sets-009" difficulty="hard">
+
+Даны множества $A$ и $B$. Решите уравнение $A \mathbin{\triangle} X = B$ относительно множества $X$.
+
+<Fragment slot="answer">
+
+$X = A \mathbin{\triangle} B$, и других решений нет. Симметрическая разность ассоциативна, $A \mathbin{\triangle} A = \varnothing$ и $\varnothing \mathbin{\triangle} X = X$. Поэтому, применив $A \mathbin{\triangle}$ к обеим частям уравнения, получим $X = A \mathbin{\triangle} B$, а подстановка показывает, что это решение.
+
+</Fragment>
+
+</Problem>
+
+## Диаграммы и формула включений и исключений
+
+Теория: [Диаграммы Эйлера — Венна](/theory/elementary/foundations_of_analysis/sets/euler_venn_diagrams/), [Формула включений и исключений](/theory/elementary/combinatorics/inclusion_exclusion_principle/).
+
+<Problem number="16" id="foundations-of-analysis-sets-001" difficulty="easy">
+
+Сколько натуральных чисел от $1$ до $1000$ делятся на $6$ или на $10$, но не делятся на $15$?
+
+<Fragment slot="answer">$200$.</Fragment>
+
+</Problem>
+
+<Problem number="17" id="foundations-of-analysis-sets-016" difficulty="easy">
+
+В классе $30$ учеников. Футболом занимаются $18$ из них, плаванием&nbsp;— $15$, а $5$ учеников не занимаются ни тем, ни другим. Сколько учеников занимаются и футболом, и плаванием?
+
+<Fragment slot="answer">$8$.</Fragment>
+
+</Problem>
+
+<Problem number="18" id="foundations-of-analysis-sets-017" difficulty="easy">
+
+Сколько натуральных чисел от $1$ до $600$ не делятся ни на $2$, ни на $3$, ни на $5$?
+
+<Fragment slot="answer">$160$.</Fragment>
+
+</Problem>
+
+<Problem number="19" id="foundations-of-analysis-sets-005" difficulty="medium">
+
+Из $100$ туристов $80$ знают английский язык, $75$&nbsp;— французский, $70$&nbsp;— немецкий. Какое наименьшее число туристов может знать все три языка?
+
+<Fragment slot="answer">
+
+$25$. Не знают английского $20$ человек, французского&nbsp;— $25$, немецкого&nbsp;— $30$, так что хотя бы одного языка не знают не больше $75$ человек. Ровно $75$ получается, если эти три группы не пересекаются.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="20" id="foundations-of-analysis-sets-008" difficulty="medium">
+
+Сколькими способами можно переставить числа $1, 2, 3, 4, 5$ так, чтобы ни одно число не осталось на своём месте?
+
+<Fragment slot="answer">
+
+$44$. По формуле включений и исключений: $5! - 5 \cdot 4! + 10 \cdot 3! - 10 \cdot 2! + 5 \cdot 1! - 1 = 44$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="21" id="foundations-of-analysis-sets-019" difficulty="medium">
+
+Сколько натуральных чисел от $1$ до $100$ взаимно просты со $100$?
+
+<Fragment slot="answer">
+
+$40$: из $100$ чисел вычитаем кратные $2$ или $5$, их $50 + 20 - 10 = 60$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="22" id="foundations-of-analysis-sets-020" difficulty="medium">
+
+Каждый из $50$ школьников решил хотя бы одну из трёх задач. Первую задачу решили $30$ человек, вторую&nbsp;— $25$, третью&nbsp;— $20$, а ровно две задачи решили $11$ человек. Сколько школьников решили все три задачи?
+
+<Fragment slot="answer">
+
+$7$. Если $x_1$, $x_2$, $x_3$&nbsp;— числа школьников, решивших ровно одну, две и три задачи, то $x_1 + x_2 + x_3 = 50$ и $x_1 + 2x_2 + 3x_3 = 75$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="23" id="foundations-of-analysis-sets-021" difficulty="medium">
+
+Сколько натуральных чисел от $1$ до $1000$ являются квадратом, кубом или пятой степенью натурального числа?
+
+<Fragment slot="answer">
+
+$40$. По формуле включений и исключений: $31 + 10 + 3 - 3 - 1 - 1 + 1$ (шестых степеней $3$, десятых и пятнадцатых&nbsp;— по одной, тридцатых&nbsp;— одна).
+
+</Fragment>
+
+</Problem>
+
+<Problem number="24" id="foundations-of-analysis-sets-026" difficulty="hard">
+
+Сколько существует функций из множества $\{1, 2, \ldots, n\}$ в множество $\{1, 2, 3\}$, которые принимают все три значения?
+
+<Fragment slot="answer">
+
+$3^n - 3 \cdot 2^n + 3$. Из всех $3^n$ функций по формуле включений и исключений вычитаем те, что пропускают хотя бы одно значение.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="25" id="foundations-of-analysis-sets-029" difficulty="hard">
+
+Докажите формулу включений и исключений для $n$ конечных множеств:
+
+$$
+\begin{aligned}
+&|A_1 \cup \ldots \cup A_n| = \sum_i |A_i| - {} \\
+&\quad - \sum_{i < j} |A_i \cap A_j| + \ldots + {} \\
+&\quad + (-1)^{n+1} |A_1 \cap \ldots \cap A_n|.
+\end{aligned}
+$$
+
+<Fragment slot="answer">
+
+Пусть элемент лежит ровно в $k \geqslant 1$ множествах. В правой части он посчитан $C_k^1 - C_k^2 + \ldots + (-1)^{k+1} C_k^k = 1 - (1 - 1)^k = 1$ раз, а элементы вне объединения не посчитаны ни разу.
+
+</Fragment>
+
+</Problem>
+
+## Семейства подмножеств и бесконечные множества
+
+Теория: [Число подмножеств](/theory/elementary/foundations_of_analysis/sets/subsets/#число-подмножеств), [Счётные и несчётные множества](/theory/elementary/foundations_of_analysis/number_sets/countable_and_uncountable_sets/).
+
+<Problem number="26" id="foundations-of-analysis-sets-010" difficulty="hard">
+
+Какое наибольшее число подмножеств множества $\{1, 2, \ldots, n\}$ можно выбрать так, чтобы любые два выбранных подмножества пересекались?
+
+<Fragment slot="answer">
+
+$2^{n - 1}$. Все подмножества разбиваются на $2^{n - 1}$ пар «множество и его дополнение», и из каждой пары можно выбрать не больше одного. Пример: все подмножества, содержащие $1$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="27" id="foundations-of-analysis-sets-011" difficulty="hard">
+
+Докажите, что ни для какого множества $A$ не существует взаимно однозначного соответствия между $A$ и множеством всех его подмножеств.
+
+<Fragment slot="answer">
+
+Пусть $f$ сопоставляет каждому $x \in A$ подмножество $f(x)$ и каждое подмножество получается. Рассмотрим $B = \{x \in A \mid x \notin f(x)\}$ и элемент $b$, для которого $f(b) = B$. Тогда $b \in B$ в том и только в том случае, когда $b \notin f(b) = B$&nbsp;— противоречие, как в парадоксе Рассела.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="28" id="foundations-of-analysis-sets-012" difficulty="hard">
+
+Какое наибольшее число подмножеств множества $\{1, 2, \ldots, 10\}$ можно выбрать так, чтобы ни одно из выбранных не содержалось в другом?
+
+<Fragment slot="answer">
+
+$C_{10}^{5} = 252$, например все пятиэлементные подмножества. Каждой из $10!$ перестановок $a_1, \ldots, a_{10}$ сопоставим цепочку $\varnothing \subset \{a_1\} \subset \{a_1, a_2\} \subset \ldots$ Каждая цепочка содержит не больше одного выбранного множества, а $k$-элементное множество входит в $k!\,(10 - k)!$ цепочек. Поэтому $\sum k!\,(10 - k)! \leqslant 10!$, то есть $\sum \dfrac{1}{C_{10}^{k}} \leqslant 1$, и выбранных множеств не больше $C_{10}^{5}$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="29" id="foundations-of-analysis-sets-028" difficulty="hard">
+
+Докажите, что множество всех конечных подмножеств множества $\mathbb{N}$ счётно.
+
+<Fragment slot="answer">
+
+Сопоставим множеству $\{a_1, \ldots, a_k\}$ число $2^{a_1 - 1} + \ldots + 2^{a_k - 1}$, а пустому&nbsp;— $0$. По единственности двоичной записи это взаимно однозначное соответствие с множеством $\{0, 1, 2, \ldots\}$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="30" id="foundations-of-analysis-sets-030" difficulty="hard">
+
+Семейство подмножеств множества $\{1, 2, \ldots, n\}$ таково, что любые два его множества пересекаются, а множеств в нём меньше $2^{n-1}$. Докажите, что к нему можно добавить ещё одно подмножество так, чтобы свойство сохранилось.
+
+<Fragment slot="answer">
+
+Подмножества разбиваются на $2^{n-1}$ пар «множество и дополнение», поэтому найдётся пара $X$, $\overline{X}$, ни одно множество которой не входит в семейство. Если $X$ добавить нельзя, то в семействе есть $A$ с $A \cap X = \varnothing$, то есть $A \subseteq \overline{X}$. Если нельзя добавить и $\overline{X}$, то есть $B \subseteq X$. Тогда $A \cap B = \varnothing$&nbsp;— противоречие.
+
+</Fragment>
+
+</Problem>

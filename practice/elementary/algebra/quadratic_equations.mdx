@@ -1,0 +1,402 @@
+---
+title: Методы решения квадратных уравнений
+description: "Задачи на квадратные уравнения трёх уровней сложности с ответами: замена переменной, возвратные уравнения, теорема Виета, расположение корней, уравнения с параметром и целочисленные корни."
+---
+
+import Aside from "@/components/user-components/Aside.astro";
+import Problem from "~/components/user-components/Problem.astro";
+
+<Aside type="tip">
+  Перед решением повторите теорию: [Методы решения квадратных
+  уравнений](/theory/elementary/algebra/quadratic_equations/)
+</Aside>
+
+Задачи сгруппированы по темам конспектов; внутри каждой группы они идут по возрастанию сложности.
+
+## Формула корней и дискриминант
+
+Теория: [Формула корней квадратного уравнения](/theory/elementary/algebra/quadratic_equations/#формула-корней-квадратного-уравнения).
+
+<Problem number="1" id="algebra-quadratic-equations-004" difficulty="easy">
+
+При каких значениях параметра $a$ уравнение $(a - 2)x^2 - 2ax + 2a - 3 = 0$ имеет ровно один корень?
+
+<Fragment slot="answer">
+
+$a \in \{1;\, 2;\, 6\}$. Не забудьте случай $a = 2$, когда уравнение становится линейным.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="2" id="algebra-quadratic-equations-013" difficulty="easy">
+
+Решите уравнение $x^2 - (\sqrt{3} + 1)x + \sqrt{3} = 0$.
+
+<Fragment slot="answer">
+
+$1$; $\sqrt{3}$. По обратной теореме Виета сумма корней равна $\sqrt{3} + 1$, а произведение&nbsp;— $\sqrt{3}$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="3" id="algebra-quadratic-equations-010" difficulty="hard">
+
+Докажите, что если $a$, $b$ и $c$&nbsp;— нечётные целые числа, то уравнение $ax^2 + bx + c = 0$ не имеет рациональных корней.
+
+<Fragment slot="answer">
+
+Пусть $\dfrac{p}{q}$&nbsp;— несократимая дробь и корень уравнения. Тогда $ap^2 + bpq + cq^2 = 0$. Числа $p$ и $q$ не могут быть оба чётными. Если оба нечётны, то все три слагаемых нечётны и их сумма нечётна. Если одно из них чётно, то ровно одно слагаемое нечётно, и сумма снова нечётна. Нечётное число не равно нулю&nbsp;— противоречие.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="4" id="algebra-quadratic-equations-027" difficulty="hard">
+
+Пусть $a$, $b$, $c$&nbsp;— длины сторон треугольника. Докажите, что уравнение $b^2 x^2 + (b^2 + c^2 - a^2)x + c^2 = 0$ не имеет действительных корней.
+
+<Fragment slot="answer">
+
+Дискриминант раскладывается на множители:
+
+$$
+\begin{gathered}
+D = (b^2 + c^2 - a^2)^2 - 4b^2c^2 = \\
+= \bigl((b - c)^2 - a^2\bigr)\bigl((b + c)^2 - a^2\bigr).
+\end{gathered}
+$$
+
+По неравенству треугольника $|b - c| < a < b + c$, поэтому первый множитель отрицателен, второй положителен и $D < 0$.
+
+</Fragment>
+
+</Problem>
+
+## Теорема Виета
+
+Теория: [Теорема Виета](/theory/elementary/algebra/quadratic_equations/vietas_theorem/).
+
+<Problem number="5" id="algebra-quadratic-equations-002" difficulty="easy">
+
+Пусть $x_1$ и $x_2$&nbsp;— корни уравнения $x^2 - 3x - 5 = 0$. Не находя корней, вычислите $x_1^3 + x_2^3$ и составьте квадратное уравнение, корнями которого являются числа $x_1^2$ и $x_2^2$.
+
+<Fragment slot="answer">
+
+$x_1^3 + x_2^3 = 72$; $y^2 - 19y + 25 = 0$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="6" id="algebra-quadratic-equations-014" difficulty="easy">
+
+Не решая уравнения $x^2 - 5x + 3 = 0$, составьте приведённое квадратное уравнение, корни которого на $2$ больше корней данного.
+
+<Fragment slot="answer">$y^2 - 9y + 17 = 0$.</Fragment>
+
+</Problem>
+
+<Problem number="7" id="algebra-quadratic-equations-017" difficulty="easy">
+
+При каких значениях $p$ один из корней уравнения $x^2 - px + 6 = 0$ в полтора раза больше другого?
+
+<Fragment slot="answer">$p = \pm 5$.</Fragment>
+
+</Problem>
+
+<Problem number="8" id="algebra-quadratic-equations-008" difficulty="medium">
+
+При каком значении параметра $a$ сумма квадратов корней уравнения $x^2 - ax + 3a - 5 = 0$ наименьшая? Если уравнение имеет один корень, считайте, что $x_1 = x_2$.
+
+<Fragment slot="answer">
+
+$a = 2$, наименьшая сумма равна $2$. Вершина параболы $x_1^2 + x_2^2 = a^2 - 6a + 10$ находится в точке $a = 3$, но при $a = 3$ уравнение не имеет корней: корни есть только при $a \leqslant 2$ и $a \geqslant 10$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="9" id="algebra-quadratic-equations-019" difficulty="medium">
+
+Корни $x_1$ и $x_2$ уравнения $x^2 - 3ax + a^2 = 0$ удовлетворяют условию $x_1^2 + x_2^2 = 1{,}75$. Найдите $a$.
+
+<Fragment slot="answer">
+
+$a = \pm\dfrac{1}{2}$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="10" id="algebra-quadratic-equations-021" difficulty="medium">
+
+При каких значениях $a$ уравнения $x^2 + ax + 1 = 0$ и $x^2 + x + a = 0$ имеют хотя бы один общий корень?
+
+<Fragment slot="answer">
+
+$a = -2$. Вычтя уравнения, получим $(a - 1)(x - 1) = 0$. При $a = 1$ уравнения совпадают, но не имеют корней, а $x = 1$ даёт $a = -2$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="11" id="algebra-quadratic-equations-009" difficulty="hard">
+
+Найдите все значения $a$, при которых уравнение $x^2 + ax + 2a = 0$ имеет корни и все его корни&nbsp;— целые числа.
+
+<Fragment slot="answer">
+
+$a \in \{-1;\, 0;\, 8;\, 9\}$. По теореме Виета $x_1 x_2 + 2(x_1 + x_2) = 0$, то есть $(x_1 + 2)(x_2 + 2) = 4$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="12" id="algebra-quadratic-equations-025" difficulty="hard">
+
+Найдите все пары чисел $p$ и $q$, при которых корнями уравнения $x^2 + px + q = 0$ являются сами числа $p$ и $q$.
+
+<Fragment slot="answer">
+
+$(0;\, 0)$ и $(1;\, -2)$. По теореме Виета $p + q = -p$ и $pq = q$.
+
+</Fragment>
+
+</Problem>
+
+## Замена переменной
+
+Теория: [Замена переменной](/theory/elementary/algebra/quadratic_equations/#замена-переменной).
+
+<Problem number="13" id="algebra-quadratic-equations-001" difficulty="easy">
+
+Решите уравнение $(x + 1)(x + 2)(x + 3)(x + 4) = 120$.
+
+<Fragment slot="answer">$-6$; $1$.</Fragment>
+
+</Problem>
+
+<Problem number="14" id="algebra-quadratic-equations-016" difficulty="easy">
+
+Решите уравнение
+
+$$
+\frac{x^2 + 1}{x} + \frac{x}{x^2 + 1} = \frac{5}{2}.
+$$
+
+<Fragment slot="answer">
+
+$1$. После замены $t = \dfrac{x^2 + 1}{x}$ получаем $t + \dfrac{1}{t} = \dfrac{5}{2}$, то есть $t = 2$ или $t = \dfrac{1}{2}$; второе значение корней не даёт.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="15" id="algebra-quadratic-equations-006" difficulty="medium">
+
+Решите уравнение $(x^2 - 6x)^2 - 2(x - 3)^2 = 81$.
+
+<Fragment slot="answer">
+
+$3$; $3 \pm 2\sqrt{5}$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="16" id="algebra-quadratic-equations-007" difficulty="medium">
+
+Решите уравнение $2x^4 + 3x^3 - 16x^2 + 3x + 2 = 0$.
+
+<Fragment slot="answer">
+
+$\dfrac{1}{2}$; $2$; $-2 \pm \sqrt{3}$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="17" id="algebra-quadratic-equations-024" difficulty="medium">
+
+Решите уравнение
+
+$$
+\frac{x^2}{3} + \frac{48}{x^2} = 10\left(\frac{x}{3} - \frac{4}{x}\right).
+$$
+
+<Fragment slot="answer">
+
+$-2$; $6$; $3 \pm \sqrt{21}$. Сделайте замену $t = \dfrac{x}{3} - \dfrac{4}{x}$: левая часть равна $3t^2 + 8$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="18" id="algebra-quadratic-equations-011" difficulty="hard">
+
+Решите уравнение
+
+$$
+x^2 + \frac{9x^2}{(x + 3)^2} = 27.
+$$
+
+<Fragment slot="answer">
+
+$\dfrac{3 \pm 3\sqrt{5}}{2}$. Дополните левую часть до квадрата разности: $\left(x - \dfrac{3x}{x + 3}\right)^2 + \dfrac{6x^2}{x + 3} = 27$, и сделайте замену $t = \dfrac{x^2}{x + 3}$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="19" id="algebra-quadratic-equations-026" difficulty="hard">
+
+Решите уравнение $(x + 3)^4 + (x + 5)^4 = 16$.
+
+<Fragment slot="answer">
+
+$-5$; $-3$. Замена $y = x + 4$ делает уравнение симметричным: $(y - 1)^4 + (y + 1)^4 = 16$, то есть $y^4 + 6y^2 - 7 = 0$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="20" id="algebra-quadratic-equations-030" difficulty="hard">
+
+Решите уравнение $x^4 - 10x^2 - x + 20 = 0$.
+
+<Fragment slot="answer">
+
+$\dfrac{-1 \pm \sqrt{17}}{2}$; $\dfrac{1 \pm \sqrt{21}}{2}$. Обозначьте $a = 5$ и рассмотрите уравнение $a^2 - (2x^2 + 1)a + x^4 - x = 0$ как квадратное относительно $a$: его дискриминант равен $(2x + 1)^2$, откуда $a = x^2 + x + 1$ или $a = x^2 - x$.
+
+</Fragment>
+
+</Problem>
+
+## Расположение корней и уравнения с параметром
+
+Теория: [Формула корней квадратного уравнения](/theory/elementary/algebra/quadratic_equations/#формула-корней-квадратного-уравнения), [Графический метод](/theory/elementary/algebra/quadratic_equations/#графический-метод).
+
+<Problem number="21" id="algebra-quadratic-equations-005" difficulty="medium">
+
+Дано уравнение $x^2 - 2ax + a + 2 = 0$. При каких значениях параметра $a$:
+
+а) уравнение имеет корни и все они больше $1$;
+
+б) один корень уравнения больше $1$, а другой меньше $1$?
+
+<Fragment slot="answer">а) $2 \leqslant a < 3$; б) $a > 3$.</Fragment>
+
+</Problem>
+
+<Problem number="22" id="algebra-quadratic-equations-022" difficulty="medium">
+
+При каких значениях параметра $a$ ровно один корень уравнения $x^2 - (2a + 1)x + a^2 + a - 2 = 0$ лежит на интервале $(0;\, 3)$?
+
+<Fragment slot="answer">
+
+$a \in (-2;\, 1) \cup (1;\, 4)$. Дискриминант равен $9$, корни $a - 1$ и $a + 2$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="23" id="algebra-quadratic-equations-023" difficulty="medium">
+
+При каких значениях параметра $a$ уравнение $(a + 1)x^2 - 2(a - 1)x + a = 0$ имеет два различных положительных корня?
+
+<Fragment slot="answer">
+
+$a < -1$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="24" id="algebra-quadratic-equations-012" difficulty="hard">
+
+Пусть $f(x) = x^2 + a$. При каких значениях параметра $a$ уравнение $f(f(x)) = x$ имеет ровно четыре различных корня?
+
+<Fragment slot="answer">
+
+$a < -\dfrac{3}{4}$. Корни уравнения $f(x) = x$ являются и корнями уравнения $f(f(x)) = x$, поэтому многочлен $f(f(x)) - x$ делится на $x^2 - x + a$:
+
+$$
+\begin{gathered}
+f(f(x)) - x = (x^2 + a)^2 + a - x = \\
+= (x^2 - x + a)(x^2 + x + a + 1).
+\end{gathered}
+$$
+
+Оба множителя должны иметь по два корня, и эти корни не должны совпадать.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="25" id="algebra-quadratic-equations-028" difficulty="hard">
+
+При каких значениях параметра $a$ уравнение $x^4 + (1 - 2a)x^2 + a^2 - 1 = 0$ имеет ровно два корня?
+
+<Fragment slot="answer">
+
+$a \in (-1;\, 1) \cup \left\{\dfrac{5}{4}\right\}$. Для $t = x^2$ нужно, чтобы квадратное уравнение имело один положительный и один отрицательный корень (произведение $a^2 - 1 < 0$) или один двукратный положительный корень ($D = 5 - 4a = 0$).
+
+</Fragment>
+
+</Problem>
+
+<Problem number="26" id="algebra-quadratic-equations-029" difficulty="hard">
+
+При каких значениях параметра $a$ уравнение $(x^2 - 2x - a)(x^2 - 4x + a) = 0$ имеет ровно три различных корня?
+
+<Fragment slot="answer">
+
+$a \in \{-1;\, 0;\, 3;\, 4\}$. Три корня получаются, когда у множителей есть общий корень (тогда $x = a$, откуда $a = 0$ или $a = 3$) или когда один из множителей имеет двукратный корень ($a = -1$ или $a = 4$).
+
+</Fragment>
+
+</Problem>
+
+## Текстовые задачи
+
+Теория: [Этапы моделирования](/theory/elementary/foundations_of_analysis/mathematical_model/modeling_stages/).
+
+<Problem number="27" id="algebra-quadratic-equations-003" difficulty="easy">
+
+Двое рабочих, работая вместе, выполняют задание за $12$&nbsp;дней. Первый рабочий, работая один, выполнил бы всё задание на $10$&nbsp;дней быстрее второго. За сколько дней выполнит задание каждый из них в одиночку?
+
+<Fragment slot="answer">
+  Первый&nbsp;— за $20$&nbsp;дней, второй&nbsp;— за $30$&nbsp;дней.
+</Fragment>
+
+</Problem>
+
+<Problem number="28" id="algebra-quadratic-equations-015" difficulty="easy">
+
+Периметр прямоугольника равен $34$&nbsp;см, а его диагональ&nbsp;— $13$&nbsp;см. Найдите стороны прямоугольника.
+
+<Fragment slot="answer">
+
+$5$&nbsp;см и $12$&nbsp;см. Здесь $a + b = 17$, $a^2 + b^2 = 169$, откуда $ab = 60$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="29" id="algebra-quadratic-equations-018" difficulty="easy">
+
+Тело бросили вертикально вверх с высоты $35$&nbsp;м, и его высота через $t$&nbsp;секунд равна $h(t) = 35 + 30t - 5t^2$&nbsp;м. Сколько секунд тело находилось на высоте не меньше $60$&nbsp;м?
+
+<Fragment slot="answer">$4$&nbsp;секунды: с $t = 1$ до $t = 5$.</Fragment>
+
+</Problem>
+
+<Problem number="30" id="algebra-quadratic-equations-020" difficulty="medium">
+
+Два велосипедиста одновременно выехали навстречу друг другу из пунктов, расстояние между которыми $30$&nbsp;км, и встретились через час. Первый прибыл в пункт назначения на $50$&nbsp;минут раньше, чем второй. Найдите скорости велосипедистов.
+
+<Fragment slot="answer">$18$&nbsp;км/ч и $12$&nbsp;км/ч.</Fragment>
+
+</Problem>

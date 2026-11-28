@@ -1,0 +1,476 @@
+---
+title: Математические символы
+description: "Задачи на математическую символику трёх уровней сложности с ответами: запись утверждений с помощью кванторов, отрицание высказываний, порядок кванторов, таблицы истинности, логические задачи о рыцарях и лжецах, штрих Шеффера и полнота системы связок."
+---
+
+import Aside from "@/components/user-components/Aside.astro";
+import Problem from "~/components/user-components/Problem.astro";
+
+<Aside type="tip">
+  Перед решением повторите теорию: [Математические
+  символы](/theory/elementary/foundations_of_analysis/symbols/)
+</Aside>
+
+Задачи сгруппированы по темам конспектов; внутри каждой группы они идут по возрастанию сложности.
+
+## Логические связки
+
+Теория: [Логические связки](/theory/elementary/foundations_of_analysis/symbols/quantifiers_and_connectives/#логические-связки).
+
+<Problem number="1" id="foundations-of-analysis-symbols-004" difficulty="easy">
+
+С помощью таблиц истинности докажите, что высказывание $A \Rightarrow B$ равносильно $\neg B \Rightarrow \neg A$, но не равносильно $B \Rightarrow A$.
+
+<Fragment slot="answer">
+
+Высказывания $A \Rightarrow B$ и $\neg B \Rightarrow \neg A$ ложны в одном и том же случае: $A$ истинно, $B$ ложно. Высказывание $B \Rightarrow A$ ложно в другом случае: $A$ ложно, $B$ истинно.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="2" id="foundations-of-analysis-symbols-015" difficulty="easy">
+
+Докажите с помощью таблицы истинности, что высказывание $A \Rightarrow (B \Rightarrow A)$ истинно при любых $A$ и $B$.
+
+<Fragment slot="answer">
+
+Импликация ложна, только если $A$ истинно, а $B \Rightarrow A$ ложно. Но $B \Rightarrow A$ ложно лишь при ложном $A$. Значит, ложной строки нет.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="3" id="foundations-of-analysis-symbols-017" difficulty="easy">
+
+Для теоремы «если число делится на $6$, то оно делится на $3$» сформулируйте обратное, противоположное и противоположное обратному утверждения. Какие из них истинны?
+
+<Fragment slot="answer">
+
+Обратное «если делится на $3$, то делится на $6$»&nbsp;— ложно ($9$). Противоположное «если не делится на $6$, то не делится на $3$»&nbsp;— ложно ($9$). Противоположное обратному «если не делится на $3$, то не делится на $6$»&nbsp;— истинно, оно равносильно исходной теореме.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="4" id="foundations-of-analysis-symbols-018" difficulty="easy">
+
+Является ли условие $A$ необходимым, достаточным или необходимым и достаточным для условия $B$?
+
+а) $A$: $x > 2$, $B$: $x^2 > 4$;
+
+б) $A$: $x^2 = 1$, $B$: $x = 1$;
+
+в) $A$: $n$ делится на $4$, $B$: $n$ чётно.
+
+<Fragment slot="answer">
+
+а) Достаточным, но не необходимым ($x = -3$). б) Необходимым, но не достаточным ($x = -1$). в) Достаточным, но не необходимым ($n = 2$).
+
+</Fragment>
+
+</Problem>
+
+<Problem number="5" id="foundations-of-analysis-symbols-005" difficulty="medium">
+
+Упростите выражение $\neg\bigl(A \Rightarrow (B \lor \neg A)\bigr)$.
+
+<Fragment slot="answer">
+
+$A \land \neg B$. Импликация $A \Rightarrow (B \lor \neg A)$ равносильна $\neg A \lor B \lor \neg A = \neg A \lor B$, а её отрицание по закону де Моргана равно $A \land \neg B$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="6" id="foundations-of-analysis-symbols-019" difficulty="medium">
+
+Докажите равносильности:
+
+а) $(A \Rightarrow B) \land (A \Rightarrow C) \equiv A \Rightarrow (B \land C)$;
+
+б) $(A \Rightarrow C) \land (B \Rightarrow C) \equiv (A \lor B) \Rightarrow C$.
+
+<Fragment slot="answer">
+
+Запишите $X \Rightarrow Y$ как $\neg X \lor Y$. а) $(\neg A \lor B) \land (\neg A \lor C) = \neg A \lor (B \land C)$ по дистрибутивности. б) $(\neg A \lor C) \land (\neg B \lor C) = (\neg A \land \neg B) \lor C = \neg(A \lor B) \lor C$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="7" id="foundations-of-analysis-symbols-020" difficulty="medium">
+
+Упростите выражение $(A \land B) \lor (A \land \neg B) \lor (\neg A \land B)$.
+
+<Fragment slot="answer">
+
+$A \lor B$. Первые два слагаемых дают $A$, а $A \lor (\neg A \land B) = A \lor B$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="8" id="foundations-of-analysis-symbols-011" difficulty="hard">
+
+Штрих Шеффера определяется равенством $A \uparrow B = \neg(A \land B)$. Выразите через эту единственную операцию высказывания $\neg A$, $A \land B$, $A \lor B$ и $A \Rightarrow B$.
+
+<Fragment slot="answer">
+
+$\neg A = A \uparrow A$; $A \land B = (A \uparrow B) \uparrow (A \uparrow B)$; $A \lor B = (A \uparrow A) \uparrow (B \uparrow B)$; $A \Rightarrow B = A \uparrow (B \uparrow B)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="9" id="foundations-of-analysis-symbols-012" difficulty="hard">
+
+а) Сколько существует различных логических функций от $n$ переменных, то есть различных таблиц истинности с $n$ входами?
+
+б) Докажите, что любую из них можно записать формулой, в которой используются только $\neg$, $\land$ и $\lor$.
+
+<Fragment slot="answer">
+
+а) $2^{2^n}$: в таблице $2^n$ строк, и в каждой значение выбирается двумя способами.
+
+б) Для каждой строки, в которой функция истинна, составим конъюнкцию $n$ переменных, взяв переменную без отрицания, если в этой строке она истинна, и с отрицанием, если ложна. Такая конъюнкция истинна только в своей строке. Дизъюнкция всех таких конъюнкций совпадает с функцией. Тождественно ложную функцию можно записать как $A_1 \land \neg A_1$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="10" id="foundations-of-analysis-symbols-027" difficulty="hard">
+
+Выразите $A \lor B$ и $A \land B$ через $\neg$ и $\Rightarrow$. Докажите, что любую логическую функцию можно записать, используя только $\neg$ и $\Rightarrow$.
+
+<Fragment slot="answer">
+
+$A \lor B = \neg A \Rightarrow B$, $A \land B = \neg(A \Rightarrow \neg B)$. Любая функция записывается через $\neg$, $\land$, $\lor$ (дизъюнктивная нормальная форма), а их можно заменить по этим формулам.
+
+</Fragment>
+
+</Problem>
+
+## Кванторы
+
+Теория: [Кванторы](/theory/elementary/foundations_of_analysis/symbols/quantifiers_and_connectives/#кванторы), [Порядок кванторов](/theory/elementary/foundations_of_analysis/symbols/quantifiers_and_connectives/#порядок-кванторов).
+
+<Problem number="11" id="foundations-of-analysis-symbols-001" difficulty="easy">
+
+Запишите с помощью кванторов и логических символов:
+
+а) уравнение $x^2 = a$ имеет решение при любом $a \geqslant 0$;
+
+б) функция $f$ ограничена на множестве $D$;
+
+в) натуральное число $p$ простое.
+
+<Fragment slot="answer">
+
+а) $\forall a \geqslant 0\ \exists x \in \mathbb{R}\colon x^2 = a$;
+
+б) $\exists M > 0\ \forall x \in D\colon |f(x)| \leqslant M$;
+
+в) $p > 1 \land \forall d \in \mathbb{N}\ \bigl(d \mid p \Rightarrow d = 1 \lor d = p\bigr)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="12" id="foundations-of-analysis-symbols-002" difficulty="easy">
+
+Истинны ли высказывания:
+
+а) $\forall x \in \mathbb{R}\ \exists y \in \mathbb{R}\colon x + y = 0$;
+
+б) $\exists y \in \mathbb{R}\ \forall x \in \mathbb{R}\colon x + y = 0$;
+
+в) $\forall x \in \mathbb{N}\ \exists y \in \mathbb{N}\colon y < x$;
+
+г) $\forall x \in \mathbb{R}\ \exists y \in \mathbb{R}\colon y^2 = x$?
+
+<Fragment slot="answer">
+
+а) Истинно: $y = -x$. б) Ложно. в) Ложно: для $x = 1$ такого $y$ нет. г) Ложно: для $x = -1$ такого $y$ нет.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="13" id="foundations-of-analysis-symbols-013" difficulty="easy">
+
+Истинны ли высказывания:
+
+а) $\exists x \in \mathbb{R}\colon x^2 < x$;
+
+б) $\forall x \in \mathbb{R}\colon x^2 \geqslant x$;
+
+в) $\forall n \in \mathbb{N}\colon n^2 + n$ чётно;
+
+г) $\exists n \in \mathbb{N}\colon n^2 + 1$ делится на $3$?
+
+<Fragment slot="answer">
+
+а) Истинно: $x = \dfrac{1}{2}$. б) Ложно. в) Истинно: $n(n + 1)$&nbsp;— произведение соседних чисел. г) Ложно: квадрат даёт при делении на $3$ остаток $0$ или $1$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="14" id="foundations-of-analysis-symbols-014" difficulty="easy">
+
+Запишите с помощью кванторов и логических символов:
+
+а) множество $A$ является подмножеством множества $B$;
+
+б) натуральные числа $a$ и $b$ имеют общий делитель, больший $1$;
+
+в) функция $f$ возрастает на промежутке $I$.
+
+<Fragment slot="answer">
+
+а) $\forall x\,(x \in A \Rightarrow x \in B)$;
+
+б) $\exists d \in \mathbb{N}\,(d > 1 \land d \mid a \land d \mid b)$;
+
+в) $\forall x_1, x_2 \in I\,(x_1 < x_2 \Rightarrow f(x_1) < f(x_2))$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="15" id="foundations-of-analysis-symbols-008" difficulty="medium">
+
+Используя только кванторы $\forall$, $\exists$, логические связки и знак $=$, запишите, что:
+
+а) существует ровно один $x$, для которого верно $P(x)$;
+
+б) существуют ровно два таких $x$.
+
+<Fragment slot="answer">
+
+а) $\exists x\,\bigl(P(x) \land \forall y\,(P(y) \Rightarrow y = x)\bigr)$;
+
+б) $\exists x\,\exists y\,\bigl(x \neq y \land P(x) \land P(y) \land \forall z\,(P(z) \Rightarrow z = x \lor z = y)\bigr)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="16" id="foundations-of-analysis-symbols-023" difficulty="medium">
+
+Равносильны ли высказывания:
+
+а) $\exists x\,\bigl(P(x) \land Q(x)\bigr)$ и $\exists x\, P(x) \land \exists x\, Q(x)$;
+
+б) $\forall x\,\bigl(P(x) \lor Q(x)\bigr)$ и $\forall x\, P(x) \lor \forall x\, Q(x)$?
+
+<Fragment slot="answer">
+
+Нет в обоих случаях; верны только следования слева направо в а) и справа налево в б). Контрпример на множестве $\mathbb{Z}$: $P(x)$&nbsp;— «$x$ чётно», $Q(x)$&nbsp;— «$x$ нечётно».
+
+</Fragment>
+
+</Problem>
+
+<Problem number="17" id="foundations-of-analysis-symbols-010" difficulty="hard">
+
+Сравните высказывания
+
+$$
+\begin{aligned}
+&\text{(а)}\ \ \forall \varepsilon > 0\ \exists \delta > 0\ \forall x\colon \\
+&\qquad |x - a| < \delta \Rightarrow |f(x) - f(a)| < \varepsilon, \\[1mm]
+&\text{(б)}\ \ \exists \delta > 0\ \forall \varepsilon > 0\ \forall x\colon \\
+&\qquad |x - a| < \delta \Rightarrow |f(x) - f(a)| < \varepsilon.
+\end{aligned}
+$$
+
+Опишите все функции, для которых верно (б), и приведите пример функции, для которой (а) верно, а (б)&nbsp;— нет.
+
+<Fragment slot="answer">
+
+Высказывание (а)&nbsp;— определение непрерывности функции $f$ в точке $a$. Высказывание (б) означает, что $f$ постоянна на некотором интервале $(a - \delta;\, a + \delta)$: число $|f(x) - f(a)|$ меньше любого положительного числа и потому равно нулю. Пример: $f(x) = x$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="18" id="foundations-of-analysis-symbols-025" difficulty="hard">
+
+Пусть $f\colon \mathbb{R} \to \mathbb{R}$. Сравните высказывания $\forall x\ \exists M\colon f(x) < M$ и $\exists M\ \forall x\colon f(x) < M$. Какое из них истинно для любой функции?
+
+<Fragment slot="answer">
+
+Первое верно всегда: возьмите $M = f(x) + 1$. Второе означает, что функция ограничена сверху, и для $f(x) = x$ ложно.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="19" id="foundations-of-analysis-symbols-029" difficulty="hard">
+
+Запишите с помощью кванторов, что последовательность $(a_n)$ имеет предел, и докажите, что предел может быть только один.
+
+<Fragment slot="answer">
+
+$\exists a\ \forall \varepsilon > 0\ \exists N\ \forall n > N\colon |a_n - a| < \varepsilon$. Если $a$ и $b \neq a$&nbsp;— пределы, возьмём $\varepsilon = \dfrac{|a - b|}{2}$. При достаточно больших $n$ обе оценки выполнены, и $|a - b| \leqslant |a_n - a| + |a_n - b| < |a - b|$&nbsp;— противоречие.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="20" id="foundations-of-analysis-symbols-030" difficulty="hard">
+
+Функция $f$ называется **равномерно непрерывной** на $\mathbb{R}$, если
+
+$$
+\begin{gathered}
+\forall \varepsilon > 0\ \exists \delta > 0\ \forall x, y\colon \\
+|x - y| < \delta \Rightarrow |f(x) - f(y)| < \varepsilon.
+\end{gathered}
+$$
+
+Запишите отрицание этого высказывания и докажите, что функция $f(x) = x^2$ не равномерно непрерывна на $\mathbb{R}$.
+
+<Fragment slot="answer">
+
+Отрицание: $\exists \varepsilon > 0\ \forall \delta > 0\ \exists x, y\colon |x - y| < \delta \land |f(x) - f(y)| \geqslant \varepsilon$. Для $x^2$ возьмём $\varepsilon = 1$, $x = \dfrac{1}{\delta}$, $y = x + \dfrac{\delta}{2}$. Тогда $y^2 - x^2 = \dfrac{\delta}{2}(x + y) > \dfrac{\delta}{2} \cdot \dfrac{2}{\delta} = 1$.
+
+</Fragment>
+
+</Problem>
+
+## Отрицание высказываний
+
+Теория: [Отрицание утверждений](/theory/elementary/foundations_of_analysis/symbols/quantifiers_and_connectives/#отрицание-утверждений).
+
+<Problem number="21" id="foundations-of-analysis-symbols-003" difficulty="easy">
+
+Число $a$ называется пределом последовательности $(a_n)$, если
+
+$$
+\forall \varepsilon > 0\ \exists N \in \mathbb{N}\ \forall n > N\colon |a_n - a| < \varepsilon.
+$$
+
+Запишите в символах, что $a$ **не** является пределом последовательности $(a_n)$, не используя знак отрицания.
+
+<Fragment slot="answer">
+
+$\exists \varepsilon > 0\ \forall N \in \mathbb{N}\ \exists n > N\colon |a_n - a| \geqslant \varepsilon$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="22" id="foundations-of-analysis-symbols-016" difficulty="easy">
+
+Сформулируйте словами и запишите в символах отрицание высказывания «каждый студент группы сдал хотя бы один экзамен».
+
+<Fragment slot="answer">
+
+«Есть студент, который не сдал ни одного экзамена»: $\exists s\ \forall e\colon \neg S(s, e)$, где $S(s, e)$ означает «студент $s$ сдал экзамен $e$».
+
+</Fragment>
+
+</Problem>
+
+<Problem number="23" id="foundations-of-analysis-symbols-007" difficulty="medium">
+
+Функция $f$ называется периодической, если $\exists T \neq 0\ \forall x \in D(f)\colon x + T \in D(f) \land x - T \in D(f) \land f(x + T) = f(x)$. Запишите в символах, не используя знак отрицания, что функция $f$ не является периодической.
+
+<Fragment slot="answer">
+
+$\forall T \neq 0\ \exists x \in D(f)\colon x + T \notin D(f) \lor x - T \notin D(f) \lor f(x + T) \neq f(x)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="24" id="foundations-of-analysis-symbols-022" difficulty="medium">
+
+Запишите с помощью кванторов, что функция $f$ принимает на множестве $D$ наибольшее значение, и постройте отрицание этого высказывания.
+
+<Fragment slot="answer">
+
+$\exists x_0 \in D\ \forall x \in D\colon f(x) \leqslant f(x_0)$. Отрицание: $\forall x_0 \in D\ \exists x \in D\colon f(x) > f(x_0)$.
+
+</Fragment>
+
+</Problem>
+
+## Логические задачи
+
+Теория: [Высказывания](/theory/elementary/foundations_of_analysis/symbols/quantifiers_and_connectives/#высказывания).
+
+<Problem number="25" id="foundations-of-analysis-symbols-006" difficulty="medium">
+
+На острове живут рыцари, которые всегда говорят правду, и лжецы, которые всегда лгут. Житель $A$ сказал: «Если я рыцарь, то $B$&nbsp;— тоже рыцарь». Кто такие $A$ и $B$?
+
+<Fragment slot="answer">
+
+Оба рыцари. Если бы $A$ был лжецом, его высказывание было бы ложным. Но импликация ложна только при истинной посылке, то есть если $A$&nbsp;— рыцарь. Значит, $A$&nbsp;— рыцарь, его слова истинны, и $B$&nbsp;— рыцарь.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="26" id="foundations-of-analysis-symbols-021" difficulty="medium">
+
+Аня, Боря и Вика решают, идти ли в кино. Известно: если пойдёт Аня, то пойдёт и Боря; Боря и Вика вместе не пойдут; пойдёт хотя бы одна из девочек; Вика пойдёт, только если пойдёт Аня. Кто пойдёт в кино?
+
+<Fragment slot="answer">
+
+Аня и Боря. Условия: $A \Rightarrow B$, $\neg(B \land C)$, $A \lor C$, $C \Rightarrow A$. Если $A$ ложно, то $C$ истинно, но $C \Rightarrow A$&nbsp;— противоречие. Значит, $A$ и $B$ истинны, а тогда $C$ ложно.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="27" id="foundations-of-analysis-symbols-024" difficulty="medium">
+
+За круглым столом сидят $10$ жителей острова рыцарей и лжецов. Каждый сказал: «Мой сосед справа&nbsp;— лжец». Сколько за столом лжецов?
+
+<Fragment slot="answer">
+
+$5$. Справа от рыцаря сидит лжец, а справа от лжеца&nbsp;— рыцарь. Значит, рыцари и лжецы чередуются.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="28" id="foundations-of-analysis-symbols-009" difficulty="hard">
+
+Трое жителей острова рыцарей и лжецов сделали заявления. $A$: «Среди нас ровно один лжец». $B$: «Среди нас ровно два лжеца». $C$: «Все мы лжецы». Кто из них рыцарь, а кто лжец?
+
+<Fragment slot="answer">
+
+$B$&nbsp;— рыцарь, $A$ и $C$&nbsp;— лжецы. Если $C$&nbsp;— рыцарь, то он сам лжец, поэтому $C$&nbsp;— лжец. Тогда лжецов один, два или три. Три невозможно: тогда слова $C$ были бы правдой. Ровно один лжец ($C$) означал бы, что $B$ лжёт. Остаётся два лжеца, и это $A$ и $C$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="29" id="foundations-of-analysis-symbols-026" difficulty="hard">
+
+Мог ли житель острова рыцарей и лжецов сказать: а) «Я лжец или $2 + 2 = 5$»; б) «Я лжец и $2 + 2 = 5$»?
+
+<Fragment slot="answer">
+
+а) Нет. Высказывание равносильно «я лжец». Рыцарь так сказать не может, а у лжеца это высказывание было бы истинным. б) Да, лжец: высказывание ложно, так как $2 + 2 \neq 5$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="30" id="foundations-of-analysis-symbols-028" difficulty="hard">
+
+Докажите, что не существует такого $x$, что $\forall y\,\bigl(R(x, y) \Leftrightarrow \neg R(y, y)\bigr)$, каким бы ни было отношение $R$. Как с этим связан парадокс брадобрея: «брадобрей бреет всех тех и только тех, кто не бреется сам»?
+
+<Fragment slot="answer">
+
+Подставим $y = x$: получится $R(x, x) \Leftrightarrow \neg R(x, x)$&nbsp;— противоречие. Если $R(x, y)$ означает «$x$ бреет $y$», то брадобрей и есть такой $x$, поэтому его не существует. Это же рассуждение лежит в основе парадокса Рассела.
+
+</Fragment>
+
+</Problem>

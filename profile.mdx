@@ -1,0 +1,27 @@
+---
+title: Профиль
+description: Личный кабинет — прогресс по темам и задачам, резервная копия прогресса в JSON.
+template: splash
+pagefind: false
+head:
+  - tag: style
+    content: |
+      .content-panel { max-width: 70rem !important; margin: auto; }
+      #_top {
+      text-align: center;
+      font-size: 4rem;
+      padding-bottom: 1.5rem;
+      }
+---
+
+import Aside from "@/components/user-components/Aside.astro";
+import ProgressDashboard from "~/components/ProgressDashboard.astro";
+
+<ProgressDashboard>
+<Aside type="caution" title="Прогресс хранится только в этом браузере">
+Сейчас платформа работает без сервера и базы данных, поэтому ваш прогресс и имя сохраняются только в памяти этого браузера (localStorage). Если очистить данные сайта или открыть сайт в другом браузере или на другом устройстве, прогресс не перенесётся.
+
+До тех пор, пока платформа не начнет использовать базу данных, за сохранность прогресса отвечаете вы: время от времени скачивайте JSON-файл. Из него прогресс можно восстановить кнопкой «Загрузить из файла».
+
+</Aside>
+</ProgressDashboard>

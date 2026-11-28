@@ -1,0 +1,380 @@
+---
+title: Основная теорема арифметики
+description: "Задачи на основную теорему арифметики трёх уровней сложности с ответами: число и произведение делителей, НОД и НОК, степени простых в факториале, точные степени и уравнения в натуральных числах."
+---
+
+import Aside from "@/components/user-components/Aside.astro";
+import Problem from "~/components/user-components/Problem.astro";
+
+<Aside type="tip">
+  Перед решением повторите теорию: [Основная теорема
+  арифметики](/theory/elementary/arithmetic/fundamental_theorem_of_arithmetic/)
+</Aside>
+
+Задачи сгруппированы по темам конспектов; внутри каждой группы они идут по возрастанию сложности.
+
+## Делители числа
+
+Теория: [Делители числа](/theory/elementary/arithmetic/fundamental_theorem_of_arithmetic/#делители-числа).
+
+<Problem number="1" id="arithmetic-fundamental-theorem-001" difficulty="easy">
+
+Сколько натуральных делителей у числа $10!$? Сколько из них являются точными квадратами?
+
+<Fragment slot="answer">
+
+$270$ делителей, из них $30$ точных квадратов. Здесь $10! = 2^8 \cdot 3^4 \cdot 5^2 \cdot 7$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="2" id="arithmetic-fundamental-theorem-013" difficulty="easy">
+
+Найдите сумму всех натуральных делителей числа $360$.
+
+<Fragment slot="answer">
+
+$1170 = (1 + 2 + 4 + 8)(1 + 3 + 9)(1 + 5)$. При раскрытии скобок каждый делитель $2^a 3^b 5^c$ встречается ровно один раз.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="3" id="arithmetic-fundamental-theorem-014" difficulty="easy">
+
+Сколько натуральных делителей числа $2^{10} \cdot 3^6$ делятся на $6$, но не делятся на $36$?
+
+<Fragment slot="answer">$15$.</Fragment>
+
+</Problem>
+
+<Problem number="4" id="arithmetic-fundamental-theorem-005" difficulty="medium">
+
+Произведение всех натуральных делителей числа $n$ равно $2^{30} \cdot 3^{15}$. Найдите $n$.
+
+<Fragment slot="answer">
+
+$n = 144$. Делители разбиваются на пары $d$ и $\dfrac{n}{d}$ с произведением $n$, поэтому произведение всех делителей равно $n^{\tau(n)/2}$, где $\tau(n)$&nbsp;— число делителей.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="5" id="arithmetic-fundamental-theorem-006" difficulty="medium">
+
+Найдите наименьшее натуральное число, у которого ровно $100$ натуральных делителей.
+
+<Fragment slot="answer">
+
+$45\,360 = 2^4 \cdot 3^4 \cdot 5 \cdot 7$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="6" id="arithmetic-fundamental-theorem-024" difficulty="medium">
+
+Натуральное число называется **совершенным**, если оно равно сумме всех своих делителей, кроме самого себя (например, $6 = 1 + 2 + 3$). Докажите, что если $p = 2^{k+1} - 1$&nbsp;— простое, то число $2^k p$ совершенное.
+
+<Fragment slot="answer">
+
+Сумма всех делителей числа $2^k p$ равна $(1 + 2 + \ldots + 2^k)(1 + p) = (2^{k+1} - 1) \cdot 2^{k+1} = 2 \cdot 2^k p$. Без самого числа остаётся $2^k p$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="7" id="arithmetic-fundamental-theorem-011" difficulty="hard">
+
+Найдите все натуральные числа, которые в $3$ раза больше количества своих натуральных делителей.
+
+<Fragment slot="answer">
+
+$9$, $18$, $24$. В каждой паре делителей $d$ и $\dfrac{n}{d}$ одно из чисел не больше $\sqrt{n}$, поэтому делителей не больше $2\sqrt{n}$. Тогда $n \leqslant 6\sqrt{n}$, то есть $n \leqslant 36$, и остаётся перебрать кратные $3$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="8" id="arithmetic-fundamental-theorem-026" difficulty="hard">
+
+Сколько пар натуральных чисел $(x;\, y)$ удовлетворяют уравнению $\dfrac{1}{x} + \dfrac{1}{y} = \dfrac{1}{12}$?
+
+<Fragment slot="answer">
+
+$15$. Уравнение равносильно $(x - 12)(y - 12) = 144$, причём оба множителя положительны. Количество пар равно числу делителей $144 = 2^4 \cdot 3^2$.
+
+</Fragment>
+
+</Problem>
+
+## НОД и НОК
+
+Теория: [НОД и НОК](/theory/elementary/arithmetic/fundamental_theorem_of_arithmetic/#нод-и-нок).
+
+<Problem number="9" id="arithmetic-fundamental-theorem-002" difficulty="easy">
+
+Найдите все пары натуральных чисел $a \leqslant b$, для которых $\text{НОД}(a, b) = 12$ и $\text{НОК}(a, b) = 360$.
+
+<Fragment slot="answer">
+
+$(12;\, 360)$, $(24;\, 180)$, $(36;\, 120)$, $(60;\, 72)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="10" id="arithmetic-fundamental-theorem-015" difficulty="easy">
+
+Найдите все натуральные $n$, для которых $\text{НОК}(n, 24) = 72$.
+
+<Fragment slot="answer">$9$, $18$, $36$, $72$.</Fragment>
+
+</Problem>
+
+<Problem number="11" id="arithmetic-fundamental-theorem-023" difficulty="medium">
+
+Найдите $\text{НОД}(2^{100} - 1,\, 2^{120} - 1)$.
+
+<Fragment slot="answer">
+
+$2^{20} - 1$. Если $m > n$, то $\text{НОД}(2^m - 1, 2^n - 1) = \text{НОД}(2^{m - n} - 1, 2^n - 1)$, так как $2^m - 1 = 2^{m - n}(2^n - 1) + (2^{m - n} - 1)$. Это алгоритм Евклида для показателей.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="12" id="arithmetic-fundamental-theorem-025" difficulty="hard">
+
+Натуральные числа $a$ и $b$ таковы, что $\text{НОД}(a, b) + \text{НОК}(a, b) = a + b$. Докажите, что одно из них делится на другое.
+
+<Fragment slot="answer">
+
+Пусть $d = \text{НОД}(a, b)$, $a = dx$, $b = dy$ с взаимно простыми $x$, $y$. Тогда $\text{НОК}(a, b) = dxy$ и $1 + xy = x + y$, то есть $(x - 1)(y - 1) = 0$. Значит, $x = 1$ или $y = 1$.
+
+</Fragment>
+
+</Problem>
+
+## Показатели простых множителей
+
+Теория: [Формулировка теоремы](/theory/elementary/arithmetic/fundamental_theorem_of_arithmetic/#формулировка-теоремы).
+
+<Problem number="13" id="arithmetic-fundamental-theorem-003" difficulty="easy">
+
+а) Сколькими нулями оканчивается десятичная запись числа $2026!$?
+
+б) Найдите наибольшее натуральное $k$, при котором $30!$ делится на $12^k$.
+
+<Fragment slot="answer">а) $505$; б) $13$.</Fragment>
+
+</Problem>
+
+<Problem number="14" id="arithmetic-fundamental-theorem-004" difficulty="easy">
+
+Найдите наименьшее натуральное $n$, для которого $\dfrac{n}{2}$&nbsp;— квадрат, $\dfrac{n}{3}$&nbsp;— куб, а $\dfrac{n}{5}$&nbsp;— пятая степень натурального числа.
+
+<Fragment slot="answer">
+
+$n = 2^{15} \cdot 3^{10} \cdot 5^6$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="15" id="arithmetic-fundamental-theorem-016" difficulty="easy">
+
+Квадрат натурального числа $n$ делится на $12$. Обязательно ли $n$ делится на $12$? А на $6$?
+
+<Fragment slot="answer">
+
+На $12$&nbsp;— не обязательно: $n = 6$. На $6$&nbsp;— обязательно: простые $2$ и $3$ делят $n^2$, а значит, и $n$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="16" id="arithmetic-fundamental-theorem-017" difficulty="easy">
+
+На какую наибольшую степень двойки делится произведение $101 \cdot 102 \cdot \ldots \cdot 200$?
+
+<Fragment slot="answer">
+
+$2^{100}$. Произведение равно $\dfrac{200!}{100!}$, а показатели двойки в $200!$ и $100!$ равны $197$ и $97$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="17" id="arithmetic-fundamental-theorem-018" difficulty="easy">
+
+Докажите, что число $\lg 2$ иррационально.
+
+<Fragment slot="answer">
+
+Если $\lg 2 = \dfrac{p}{q}$ с натуральными $p$ и $q$, то $10^p = 2^q$, то есть $2^p \cdot 5^p = 2^q$. Слева есть множитель $5$, а справа нет, что противоречит единственности разложения.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="18" id="arithmetic-fundamental-theorem-012" difficulty="hard">
+
+Докажите, что при $n \geqslant 2$ число $1 + \dfrac{1}{2} + \dfrac{1}{3} + \ldots + \dfrac{1}{n}$ не является целым.
+
+<Fragment slot="answer">
+
+Пусть $2^k$&nbsp;— наибольшая степень двойки, не превосходящая $n$. Среди чисел $1, \ldots, n$ только $2^k$ делится на $2^k$. Умножим сумму на $M = 2^{k - 1} \cdot m$, где $m$&nbsp;— произведение всех нечётных чисел от $1$ до $n$. Все слагаемые, кроме $\dfrac{M}{2^k} = \dfrac{m}{2}$, станут целыми, а $\dfrac{m}{2}$ целым не будет. Значит, произведение $M$ на сумму не целое, хотя для целой суммы оно было бы целым.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="19" id="arithmetic-fundamental-theorem-027" difficulty="hard">
+
+Из чисел $1, 2, \ldots, 2n$ выбрали $n + 1$ число. Докажите, что среди выбранных найдутся два числа, одно из которых делится на другое.
+
+<Fragment slot="answer">
+
+Запишем каждое число как $2^k m$ с нечётным $m$. Нечётных $m$ от $1$ до $2n$ всего $n$, поэтому у двух выбранных чисел $m$ одинаковое. Из них то, у которого показатель двойки меньше, делит другое.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="20" id="arithmetic-fundamental-theorem-028" difficulty="hard">
+
+Докажите, что натуральное число нельзя представить в виде суммы двух или более последовательных натуральных чисел тогда и только тогда, когда оно является степенью двойки.
+
+<Fragment slot="answer">
+
+Сумма $k \geqslant 2$ чисел начиная с $a$ равна $N = \dfrac{k(2a + k - 1)}{2}$. Множители $k$ и $2a + k - 1$ разной чётности и оба больше $1$, поэтому у $2N$ есть нечётный делитель больше $1$, и $N$ не степень двойки. Обратно, если у $N$ есть нечётный делитель $m > 1$, то $2N = uv$, где $u < v$ разной чётности и $u \geqslant 2$. Тогда $k = u$ и $a = \dfrac{v - u + 1}{2}$ дают нужное представление.
+
+</Fragment>
+
+</Problem>
+
+## Делимость и уравнения в натуральных числах
+
+Теория: [Лемма Евклида](/theory/elementary/arithmetic/fundamental_theorem_of_arithmetic/#лемма-евклида).
+
+<Problem number="21" id="arithmetic-fundamental-theorem-007" difficulty="medium">
+
+Докажите, что произведение трёх последовательных натуральных чисел не является точным квадратом.
+
+<Fragment slot="answer">
+
+Пусть $n(n + 1)(n + 2) = k^2$. Число $n + 1$ взаимно просто с $n$ и с $n + 2$, а значит, и с их произведением. Если произведение двух взаимно простых чисел&nbsp;— квадрат, то по основной теореме арифметики каждое из них&nbsp;— квадрат. Но $n(n + 2) = (n + 1)^2 - 1$ лежит строго между $n^2$ и $(n + 1)^2$ и квадратом быть не может.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="22" id="arithmetic-fundamental-theorem-008" difficulty="medium">
+
+Решите в натуральных числах уравнение $3^x - 2^y = 1$.
+
+<Fragment slot="answer">
+
+$(1;\, 1)$ и $(2;\, 3)$. При $y \geqslant 2$ имеем $3^x \equiv 1 \pmod 4$, поэтому $x = 2m$ чётно и $(3^m - 1)(3^m + 1) = 2^y$. Оба множителя&nbsp;— степени двойки, отличающиеся на $2$, то есть $2$ и $4$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="23" id="arithmetic-fundamental-theorem-019" difficulty="medium">
+
+Найдите все пары натуральных чисел $m$ и $n$, для которых $2^m - 2^n = 1984$.
+
+<Fragment slot="answer">
+
+$m = 11$, $n = 6$. Здесь $2^n (2^{m - n} - 1) = 2^6 \cdot 31$, и второй множитель нечётен.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="24" id="arithmetic-fundamental-theorem-020" difficulty="medium">
+
+Докажите, что для любого простого $p > 3$ число $p^2 - 1$ делится на $24$.
+
+<Fragment slot="answer">
+
+$p^2 - 1 = (p - 1)(p + 1)$. Это два соседних чётных числа, одно из них делится на $4$, поэтому произведение делится на $8$. Одно из трёх чисел $p - 1$, $p$, $p + 1$ делится на $3$, и это не $p$. Так как $8$ и $3$ взаимно просты, произведение делится на $24$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="25" id="arithmetic-fundamental-theorem-021" difficulty="medium">
+
+Число $2^{48} - 1$ делится на два натуральных числа, лежащих между $60$ и $70$. Найдите их.
+
+<Fragment slot="answer">
+
+$63$ и $65$. Разложите по формуле разности квадратов: $2^{48} - 1 = (2^{24} + 1)(2^{12} + 1)(2^6 + 1)(2^6 - 1)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="26" id="arithmetic-fundamental-theorem-022" difficulty="medium">
+
+Докажите, что число $2026$ нельзя представить в виде разности квадратов двух целых чисел. Сколькими способами можно представить так число $2025$, если оба числа натуральные?
+
+<Fragment slot="answer">
+
+Числа $a - b$ и $a + b$ одной чётности, поэтому их произведение либо нечётно, либо делится на $4$, а $2026$ даёт остаток $2$ при делении на $4$. Для $2025 = 3^4 \cdot 5^2$ способов $7$: по одному на каждую пару делителей $d < \dfrac{2025}{d}$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="27" id="arithmetic-fundamental-theorem-009" difficulty="hard">
+
+Найдите все натуральные $n$, при которых число $2^8 + 2^{11} + 2^n$ является точным квадратом.
+
+<Fragment slot="answer">
+
+$n = 12$. Так как $2^8 + 2^{11} = 48^2$, получаем $(k - 48)(k + 48) = 2^n$. Оба множителя&nbsp;— степени двойки с разностью $96 = 2^5 \cdot 3$, откуда $k - 48 = 32$, $k + 48 = 128$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="28" id="arithmetic-fundamental-theorem-010" difficulty="hard">
+
+Найдите все пары натуральных чисел $a < b$, для которых $a^b = b^a$.
+
+<Fragment slot="answer">
+
+$(2;\, 4)$. Для каждого простого $p$ показатели связаны равенством $b \cdot v_p(a) = a \cdot v_p(b)$, где $v_p$&nbsp;— показатель $p$ в разложении. Поэтому $v_p(b) \geqslant v_p(a)$ и $a$ делит $b$. При $b = ta$, $t \geqslant 2$, получаем $a^{t - 1} = t$, а неравенство $2^{t - 1} \leqslant t$ выполняется только при $t = 2$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="29" id="arithmetic-fundamental-theorem-029" difficulty="hard">
+
+Найдите все пары взаимно простых натуральных чисел $a$ и $b$, для которых число $\dfrac{a}{b} + \dfrac{14b}{9a}$ целое.
+
+<Fragment slot="answer">
+
+$(1;\, 3)$, $(2;\, 3)$, $(7;\, 3)$, $(14;\, 3)$. Число равно $\dfrac{9a^2 + 14b^2}{9ab}$. Так как $a$ делит $14b^2$ и взаимно просто с $b$, $a$ делит $14$. Так как $9b$ делит $9a^2 + 14b^2$, то $b$ делит $9$ и $9$ делит $14b^2$, то есть $3 \mid b$. Случай $b = 9$ приводит к $3 \mid a$, поэтому $b = 3$; остаётся проверить делители $14$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="30" id="arithmetic-fundamental-theorem-030" difficulty="hard">
+
+Найдите все натуральные $n$, для которых $2^n - 1$ делится на $n$.
+
+<Fragment slot="answer">
+
+Только $n = 1$. Пусть $n > 1$ и $p$&nbsp;— наименьший простой делитель $n$; $p$ нечётно. Пусть $d$&nbsp;— наименьшее натуральное число, для которого $2^d - 1$ делится на $p$. Тогда $d$ делит $n$ и, по малой теореме Ферма, $p - 1$. Все простые делители $p - 1$ меньше $p$ и потому не делят $n$, значит, $d = 1$ и $p$ делит $2 - 1 = 1$&nbsp;— противоречие.
+
+</Fragment>
+
+</Problem>

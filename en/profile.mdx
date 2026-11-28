@@ -1,0 +1,27 @@
+---
+title: Profile
+description: Your dashboard — topic progress, solved problems, and a JSON backup of your progress.
+template: splash
+pagefind: false
+head:
+  - tag: style
+    content: |
+      .content-panel { max-width: 70rem !important; margin: auto; }
+      #_top {
+      text-align: center;
+      font-size: 4rem;
+      padding-bottom: 1.5rem;
+      }
+---
+
+import Aside from "@/components/user-components/Aside.astro";
+import ProgressDashboard from "~/components/ProgressDashboard.astro";
+
+<ProgressDashboard>
+<Aside type="caution" title="Your progress is stored only in this browser">
+The platform currently runs without a server or database, so your progress and name are saved only in this browser’s storage (localStorage). If you clear the site’s data or open the site in another browser or on another device, your progress won’t carry over.
+
+Until the platform starts using a database, keeping your progress safe is up to you: download the JSON file from time to time. You can restore your progress from it with the “Load from file” button.
+
+</Aside>
+</ProgressDashboard>

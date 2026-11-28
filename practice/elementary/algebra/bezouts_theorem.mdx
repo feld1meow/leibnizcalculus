@@ -1,0 +1,402 @@
+---
+title: Теорема Безу
+description: "Задачи на теорему Безу трёх уровней сложности с ответами: остатки от деления многочленов, делимость, рациональные корни, интерполяция, функциональные уравнения для многочленов и многочлены с целыми коэффициентами."
+---
+
+import Aside from "@/components/user-components/Aside.astro";
+import Problem from "~/components/user-components/Problem.astro";
+
+<Aside type="tip">
+  Перед решением повторите теорию: [Теорема
+  Безу](/theory/elementary/algebra/bezouts_theorem/)
+</Aside>
+
+Задачи сгруппированы по темам конспектов; внутри каждой группы они идут по возрастанию сложности.
+
+## Остатки и значения многочлена
+
+Теория: [Деление многочленов с остатком](/theory/elementary/algebra/bezouts_theorem/polynomial_division/), [Теорема Безу](/theory/elementary/algebra/bezouts_theorem/), [Схема Горнера](/theory/elementary/algebra/bezouts_theorem/horners_method/).
+
+<Problem number="1" id="algebra-bezouts-theorem-001" difficulty="easy">
+
+Найдите остаток от деления многочлена $x^{2026} + x^{13} + 1$ на $x^2 - 1$.
+
+<Fragment slot="answer">$x + 2$.</Fragment>
+
+</Problem>
+
+<Problem number="2" id="algebra-bezouts-theorem-004" difficulty="easy">
+
+Многочлен $P(x)$ при делении на $x - 1$, $x - 2$ и $x - 3$ даёт остатки $1$, $2$ и $4$ соответственно. Найдите остаток от деления $P(x)$ на $(x - 1)(x - 2)(x - 3)$.
+
+<Fragment slot="answer">
+
+$\dfrac{x^2 - x + 2}{2}$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="3" id="algebra-bezouts-theorem-013" difficulty="easy">
+
+Разделите многочлен $2x^4 - 3x^3 + x - 5$ на $x - 2$ по схеме Горнера.
+
+<Fragment slot="answer">
+
+Частное $2x^3 + x^2 + 2x + 5$, остаток $5$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="4" id="algebra-bezouts-theorem-014" difficulty="easy">
+
+Многочлен $x^3 + ax + b$ при делении на $x - 1$ даёт остаток $2$, а при делении на $x + 1$&nbsp;— остаток $6$. Найдите $a$ и $b$.
+
+<Fragment slot="answer">$a = -3$, $b = 4$.</Fragment>
+
+</Problem>
+
+<Problem number="5" id="algebra-bezouts-theorem-016" difficulty="easy">
+
+Найдите остаток от деления многочлена $x^{99} + x^{98} + \ldots + x + 1$ на $x + 1$.
+
+<Fragment slot="answer">
+
+$0$: значение многочлена в точке $-1$ равно $(-1 + 1) + (-1 + 1) + \ldots = 0$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="6" id="algebra-bezouts-theorem-018" difficulty="easy">
+
+Найдите сумму всех коэффициентов многочлена $(x^2 - 3x + 1)^{2026}$ и сумму его коэффициентов при чётных степенях $x$.
+
+<Fragment slot="answer">
+
+$1$ и $\dfrac{1 + 5^{2026}}{2}$. Сумма коэффициентов равна $P(1)$, а сумма коэффициентов при чётных степенях равна $\dfrac{P(1) + P(-1)}{2}$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="7" id="algebra-bezouts-theorem-005" difficulty="medium">
+
+Найдите остаток от деления многочлена $x^{2026}$ на $x^2 - 3x + 2$.
+
+<Fragment slot="answer">
+
+$(2^{2026} - 1)\,x + 2 - 2^{2026}$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="8" id="algebra-bezouts-theorem-006" difficulty="medium">
+
+Найдите остаток от деления многочлена $x^{100}$ на $(x - 1)^2$.
+
+<Fragment slot="answer">
+
+$100x - 99$. Запишите $x^{100} - 1 = (x - 1)(x^{99} + x^{98} + \ldots + 1)$ и примените теорему Безу ко второму множителю: его остаток от деления на $x - 1$ равен $100$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="9" id="algebra-bezouts-theorem-019" difficulty="medium">
+
+Найдите остаток от деления многочлена $x^{2026}$ на $x^2 + x + 1$.
+
+<Fragment slot="answer">
+
+$x$. Многочлен $x^3 - 1$ делится на $x^2 + x + 1$, поэтому $x^{2025} - 1 = (x^3)^{675} - 1$ тоже делится, и $x^{2026} = x \cdot x^{2025}$ даёт тот же остаток, что и $x$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="10" id="algebra-bezouts-theorem-021" difficulty="medium">
+
+Многочлен $P(x)$ при делении на $x^2 + 1$ даёт остаток $x + 2$, а при делении на $x - 1$&nbsp;— остаток $5$. Найдите остаток от деления $P(x)$ на $(x^2 + 1)(x - 1)$.
+
+<Fragment slot="answer">
+
+$x^2 + x + 3$. Остаток имеет вид $c(x^2 + 1) + x + 2$, а его значение при $x = 1$ равно $5$.
+
+</Fragment>
+
+</Problem>
+
+## Делимость многочленов
+
+Теория: [Корень и делимость](/theory/elementary/algebra/bezouts_theorem/#корень-и-делимость).
+
+<Problem number="11" id="algebra-bezouts-theorem-002" difficulty="easy">
+
+При каких $a$ и $b$ многочлен $x^4 + ax^3 - 7x^2 + bx + 6$ делится на $x^2 + x - 2$? Разложите его при этих значениях на линейные множители.
+
+<Fragment slot="answer">
+
+$a = -1$, $b = 1$; $(x - 1)(x + 1)(x + 2)(x - 3)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="12" id="algebra-bezouts-theorem-008" difficulty="medium">
+
+Докажите, что при любых целых неотрицательных $m$, $n$, $k$ многочлен $x^{3m} + x^{3n + 1} + x^{3k + 2}$ делится на $x^2 + x + 1$.
+
+<Fragment slot="answer">
+
+Многочлен $x^3 - 1 = (x - 1)(x^2 + x + 1)$ делит каждую из разностей $x^{3m} - 1$, $x^{3n} - 1$, $x^{3k} - 1$ по лемме о разности степеней. Поэтому для исходного многочлена $P(x)$ разность
+
+$$
+\begin{gathered}
+P(x) - (1 + x + x^2) = (x^{3m} - 1) + {} \\
+{} + x(x^{3n} - 1) + x^2(x^{3k} - 1)
+\end{gathered}
+$$
+
+делится на $x^2 + x + 1$, а значит, делится и сам $P(x)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="13" id="algebra-bezouts-theorem-020" difficulty="medium">
+
+При каких $a$ и $b$ многочлен $x^3 + ax + b$ делится на $(x - 1)^2$?
+
+<Fragment slot="answer">
+
+$a = -3$, $b = 2$: $x^3 - 3x + 2 = (x - 1)^2 (x + 2)$. Нужно, чтобы $P(1) = 0$ и чтобы частное $x^2 + x + 1 + a$ тоже обращалось в нуль при $x = 1$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="14" id="algebra-bezouts-theorem-023" difficulty="medium">
+
+Докажите, что при любом натуральном $n$ многочлен $(x + 1)^{2n} - x^{2n} - 2x - 1$ делится на $x(x + 1)(2x + 1)$.
+
+<Fragment slot="answer">
+
+Многочлен обращается в нуль в точках $0$, $-1$ и $-\dfrac{1}{2}$ (в последней $(x + 1)^{2n} = x^{2n}$). По теореме Безу он делится на $x$, $x + 1$ и $2x + 1$, а так как корни различны&nbsp;— и на их произведение.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="15" id="algebra-bezouts-theorem-025" difficulty="hard">
+
+При каком значении $a$ многочлен $x^n - ax^{n-1} + ax - 1$, где $n \geqslant 3$, делится на $(x - 1)^2$?
+
+<Fragment slot="answer">
+
+$a = \dfrac{n}{n - 2}$. Запишите многочлен как $(x^n - 1) - ax(x^{n-2} - 1)$ и разделите на $x - 1$. Частное $(1 + x + \ldots + x^{n-1}) - ax(1 + x + \ldots + x^{n-3})$ должно обращаться в нуль при $x = 1$: $n - a(n - 2) = 0$.
+
+</Fragment>
+
+</Problem>
+
+## Корни и уравнения высших степеней
+
+Теория: [Целые корни многочлена](/theory/elementary/algebra/bezouts_theorem/integer_roots/), [Уравнения высших степеней](/theory/elementary/algebra/bezouts_theorem/higher_degree_equations/).
+
+<Problem number="16" id="algebra-bezouts-theorem-003" difficulty="easy">
+
+Решите уравнение $6x^4 - 5x^3 - 38x^2 - 5x + 6 = 0$.
+
+<Fragment slot="answer">
+
+$-2$; $-\dfrac{1}{2}$; $\dfrac{1}{3}$; $3$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="17" id="algebra-bezouts-theorem-015" difficulty="easy">
+
+Решите уравнение $2x^3 - 3x^2 - 11x + 6 = 0$.
+
+<Fragment slot="answer">
+
+$-2$; $\dfrac{1}{2}$; $3$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="18" id="algebra-bezouts-theorem-017" difficulty="easy">
+
+Найдите рациональные корни уравнения $3x^3 - x^2 + 3x - 1 = 0$.
+
+<Fragment slot="answer">
+
+$\dfrac{1}{3}$; многочлен раскладывается как $(3x - 1)(x^2 + 1)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="19" id="algebra-bezouts-theorem-022" difficulty="medium">
+
+Решите уравнение $x^4 - 4x^3 + 4x^2 - 1 = 0$.
+
+<Fragment slot="answer">
+
+$1$; $1 \pm \sqrt{2}$. Левая часть равна $(x^2 - 2x)^2 - 1$, или $(x - 1)^2 (x^2 - 2x - 1)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="20" id="algebra-bezouts-theorem-010" difficulty="hard">
+
+Многочлен $P(x)$ с целыми коэффициентами таков, что $P(0)$ и $P(1)$&nbsp;— нечётные числа. Докажите, что $P(x)$ не имеет целых корней.
+
+<Fragment slot="answer">
+
+Для многочлена с целыми коэффициентами разность $P(m) - P(k)$ делится на $m - k$. Если $m$ чётно, то $P(m) - P(0)$ делится на $2$, если нечётно&nbsp;— делится $P(m) - P(1)$. В обоих случаях $P(m)$ нечётно и поэтому не равно нулю.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="21" id="algebra-bezouts-theorem-028" difficulty="hard">
+
+Многочлен с рациональными коэффициентами имеет корень $1 + \sqrt{2}$. Докажите, что число $1 - \sqrt{2}$ тоже его корень.
+
+<Fragment slot="answer">
+
+Разделим многочлен с остатком на $x^2 - 2x - 1$, корни которого $1 \pm \sqrt{2}$. Остаток $rx + s$ имеет рациональные коэффициенты и обращается в нуль при $x = 1 + \sqrt{2}$: $(r + s) + r\sqrt{2} = 0$. Так как $\sqrt{2}$ иррационально, $r = s = 0$. Значит, многочлен делится на $x^2 - 2x - 1$ и обращается в нуль и при $x = 1 - \sqrt{2}$.
+
+</Fragment>
+
+</Problem>
+
+## Многочлены и их значения
+
+Теория: [Следствия теоремы Безу](/theory/elementary/algebra/bezouts_theorem/#следствия).
+
+<Problem number="22" id="algebra-bezouts-theorem-007" difficulty="medium">
+
+Многочлен $P(x)$ третьей степени принимает значения $P(1) = 1$, $P(2) = 2$, $P(3) = 3$, $P(4) = 5$. Найдите $P(5)$.
+
+<Fragment slot="answer">
+
+$9$. Многочлен $P(x) - x$ имеет корни $1$, $2$, $3$, поэтому $P(x) - x = c(x - 1)(x - 2)(x - 3)$, и из $P(4) = 5$ находим $c = \dfrac{1}{6}$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="23" id="algebra-bezouts-theorem-024" difficulty="medium">
+
+Найдите многочлен $P(x)$, для которого $P(0) = 0$ и $P(x) - P(x - 1) = x^2$ при всех $x$. Выведите формулу для суммы $1^2 + 2^2 + \ldots + n^2$.
+
+<Fragment slot="answer">
+
+$P(x) = \dfrac{x(x + 1)(2x + 1)}{6}$; сумма равна $P(n) - P(0) = \dfrac{n(n + 1)(2n + 1)}{6}$. Многочлен ищется в виде $ax^3 + bx^2 + cx$; сравните коэффициенты.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="24" id="algebra-bezouts-theorem-009" difficulty="hard">
+
+Найдите все многочлены $P(x)$, для которых при всех $x$
+
+$$
+x \cdot P(x - 1) = (x - 26) \cdot P(x).
+$$
+
+<Fragment slot="answer">
+
+$P(x) = c\,x(x - 1)(x - 2) \ldots (x - 25)$, где $c$&nbsp;— любое число. Подставляя $x = 0, 1, \ldots, 25$, получаем $P(0) = P(1) = \ldots = P(25) = 0$, и по теореме Безу $P(x) = x(x - 1) \ldots (x - 25)\,Q(x)$. Тогда $Q(x - 1) = Q(x)$, так что многочлен $Q(x) - Q(0)$ обращается в нуль во всех целых точках и потому равен нулю.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="25" id="algebra-bezouts-theorem-011" difficulty="hard">
+
+Многочлен $P(x)$ степени $n$ таков, что $P(k) = \dfrac{k}{k + 1}$ при $k = 0, 1, \ldots, n$. Найдите $P(n + 1)$.
+
+<Fragment slot="answer">
+
+$1$ при нечётном $n$ и $\dfrac{n}{n + 2}$ при чётном $n$. Многочлен $Q(x) = (x + 1)P(x) - x$ степени $n + 1$ имеет корни $0, 1, \ldots, n$, поэтому $Q(x) = c\,x(x - 1) \ldots (x - n)$. Значение $c$ находится из $Q(-1) = 1$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="26" id="algebra-bezouts-theorem-012" difficulty="hard">
+
+Многочлен $P(x)$ с целыми коэффициентами принимает значение $7$ в четырёх различных целых точках. Докажите, что ни в одной целой точке он не принимает значение $14$.
+
+<Fragment slot="answer">
+
+Пусть $P(a) = P(b) = P(c) = P(d) = 7$. По теореме Безу $P(x) - 7 = (x - a)(x - b)(x - c)(x - d)\,Q(x)$, где $Q$ имеет целые коэффициенты. Если $P(m) = 14$, то $7 = (m - a)(m - b)(m - c)(m - d)\,Q(m)$, и четыре различных целых числа $m - a, \ldots, m - d$ делят $7$. Такими могут быть только $1, -1, 7, -7$, но их произведение равно $49$ и не делит $7$&nbsp;— противоречие.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="27" id="algebra-bezouts-theorem-026" difficulty="hard">
+
+Многочлен $P(x) = x^4 + ax^3 + bx^2 + cx + d$ таков, что $P(1) = 10$, $P(2) = 20$, $P(3) = 30$. Найдите $P(10) + P(-6)$.
+
+<Fragment slot="answer">
+
+$8104$. Многочлен $P(x) - 10x$ имеет корни $1$, $2$, $3$, поэтому $P(x) = 10x + (x - 1)(x - 2)(x - 3)(x - r)$. При сложении $P(10)$ и $P(-6)$ неизвестное $r$ сокращается: $40 + 504(10 - r) + 504(6 + r) = 8104$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="28" id="algebra-bezouts-theorem-027" difficulty="hard">
+
+Числа $a$, $b$, $c$ попарно различны. Найдите
+
+$$
+\begin{gathered}
+\frac{a^3}{(a - b)(a - c)} + \frac{b^3}{(b - a)(b - c)} + {} \\
+{} + \frac{c^3}{(c - a)(c - b)}.
+\end{gathered}
+$$
+
+<Fragment slot="answer">
+
+$a + b + c$. Многочлен степени не выше $2$, совпадающий с $x^3$ в точках $a$, $b$, $c$, по формуле Лагранжа равен $x^3 - (x - a)(x - b)(x - c)$. Данная сумма&nbsp;— его коэффициент при $x^2$, то есть $a + b + c$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="29" id="algebra-bezouts-theorem-029" difficulty="hard">
+
+Найдите все многочлены $P(x)$ с действительными коэффициентами, для которых $P(x^2) = P(x)^2$ при всех $x$.
+
+<Fragment slot="answer">
+
+$P(x) = 0$ и $P(x) = x^n$, $n = 0, 1, 2, \ldots$ Если $P \neq 0$, то старший коэффициент равен $1$. Пусть $P(x) = x^n + Q(x)$, где $Q \neq 0$ и $\deg Q = m < n$. Тогда $Q(x^2) = 2x^n Q(x) + Q(x)^2$, но степень правой части $n + m$ больше степени левой $2m$&nbsp;— противоречие.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="30" id="algebra-bezouts-theorem-030" difficulty="hard">
+
+Многочлен $P(x)$ с целыми коэффициентами и целое число $a$ таковы, что $P(P(P(a))) = a$. Докажите, что $P(a) = a$.
+
+<Fragment slot="answer">
+
+Пусть $b = P(a)$, $c = P(b)$, тогда $P(c) = a$. Для многочлена с целыми коэффициентами $m - n$ делит $P(m) - P(n)$, поэтому $b - a$ делит $c - b$, тот делит $a - c$, а тот&nbsp;— $b - a$. Значит, модули трёх разностей равны. Их сумма равна нулю, поэтому равными по модулю они могут быть, только если все равны нулю, то есть $b = a$.
+
+</Fragment>
+
+</Problem>

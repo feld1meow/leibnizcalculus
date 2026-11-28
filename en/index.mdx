@@ -1,0 +1,348 @@
+---
+title: Leibniz Calculus
+description: A modern, free platform for learning mathematics
+template: splash
+hero:
+  title: <em>Understand</em> math,<br /><em>don’t memorize</em> it
+  tagline: A consistent exposition, clear visualizations and detailed solutions — from school math to olympiads. Free, on any device.
+  actions:
+    - text: Start from the basics
+      link: /en/theory/overview/
+---
+
+import BentoGrid from "~/components/home/bento/BentoGrid.astro";
+import GraphTile from "~/components/home/bento/GraphTile.astro";
+import StatsTile from "~/components/home/bento/StatsTile.astro";
+import MethodSteps from "~/components/home/MethodSteps.astro";
+import AiAssistantTile from "~/components/home/bento/AiAssistantTile.astro";
+import RoadmapTile from "~/components/home/bento/RoadmapTile.astro";
+import AudienceTile from "~/components/home/bento/AudienceTile.astro";
+import SubjectPath from "~/components/home/SubjectPath.astro";
+import PracticeShowcase from "~/components/home/PracticeShowcase.astro";
+import Faq from "~/components/home/Faq.astro";
+
+{/* The homepage: the hero comes from Hero.astro, then the blocks below. */}
+
+<BentoGrid
+  title="Mathematics <span>you can see</span>"
+  description="Formulas come alive: graphs respond to every change of a parameter, proofs of theorems are built from clear visual shapes, and abstract concepts are explained through real-life examples."
+>
+  <StatsTile
+    eyebrow="The platform in numbers"
+    title="And this is just the beginning"
+    stats={[
+      {
+        value: "subjects",
+        label: {
+          one: "branch of mathematics",
+          other: "branches of mathematics",
+        },
+      },
+      { value: "notes", label: { one: "note", other: "notes" } },
+      { value: "labs", label: { one: "laboratory", other: "laboratories" } },
+      { value: "problems", label: { one: "problem", other: "problems" } },
+    ]}
+  />
+  <GraphTile
+    eyebrow="Laboratories"
+    title="Mathematics you can touch"
+    text="Shifting, stretching, switching functions — the graph and the formula change together. In the laboratories you control all of it yourself."
+    href="/en/laboratories/overview/"
+    cta="All laboratories"
+    label="Graph of y = a·f(x − h) + k on the coordinate plane"
+  />
+  <div class="lc-bento-stack" data-reveal-stagger="90">
+    <MethodSteps
+      eyebrow="Visualizations"
+      title="Abstract ideas come to life"
+      text="Four views of the derivative, from its definition to a problem about common tangents."
+      steps={[
+        {
+          figure: "limit",
+          label:
+            "A secant of a parabola: a point on the curve approaches the point x₀, the increment Δx tends to zero, and the secant becomes the tangent",
+        },
+        {
+          figure: "tangent",
+          label:
+            "A tangent slides along the graph of a function and makes an angle α with the x-axis; the tangent of this angle equals the derivative at the point of tangency",
+        },
+        {
+          figure: "square",
+          label:
+            "A square with side x grows by Δx: its area gains two strips x·Δx and a small square Δx² that can be neglected",
+        },
+        {
+          figure: "common",
+          label:
+            "Common tangents of the parabolas y = x² and y = −x² + 8x − 10: a tangent slides along the first parabola and twice stops where it also touches the second, at t = 1 and t = 3, that is on the lines y = 2x − 1 and y = 6x − 9",
+        },
+      ]}
+    />
+    <AiAssistantTile
+      title="AI Assistant"
+      text="AI assistant support for understanding theory and tackling difficult problems"
+    />
+  </div>
+  <RoadmapTile
+    eyebrow="Sequence"
+    title="All of mathematics, in order"
+    text="The theory is laid out as a roadmap: sections and topics follow in study order, and each one builds on what came before. Just go step by step."
+    href="/en/profile/#progress-roadmap"
+    cta="Open the roadmap"
+    label="Part of the roadmap: a dot moves along the line from section to section, and the topics and subtopics it passes are checked off in order, from arithmetic to calculus"
+    sections={[
+      {
+        label: "Arithmetic",
+        topics: [
+          {
+            label: "Natural numbers",
+            items: ["Arithmetic operations", "Order of operations", "Powers"],
+          },
+          {
+            label: "Fractions",
+            items: ["Equivalent fractions", "Adding and subtracting fractions"],
+          },
+        ],
+      },
+      {
+        label: "Algebra",
+        topics: [
+          {
+            label: "Equations",
+            items: [
+              "Linear equations",
+              "Quadratic equations",
+              "Vieta's formulas",
+            ],
+          },
+          {
+            label: "Functions",
+            items: ["Graph of a function", "Properties of functions"],
+          },
+        ],
+      },
+      {
+        label: "Trigonometry",
+        topics: [
+          {
+            label: "The unit circle",
+            items: ["Radian measure", "Sine and cosine of any angle"],
+          },
+          {
+            label: "Trigonometric identities",
+            items: ["Reduction formulas", "Addition formulas"],
+          },
+        ],
+      },
+      {
+        label: "Intro to calculus",
+        topics: [
+          {
+            label: "The derivative",
+            items: ["Definition of the derivative", "Tangent line equation"],
+          },
+          {
+            label: "Antiderivative and integral",
+            items: ["Antiderivatives", "Newton–Leibniz formula"],
+          },
+        ],
+      },
+    ]}
+    next="Higher mathematics"
+  />
+  <AudienceTile
+    title="Who it is for"
+    lead="For"
+    label="Audience"
+    items={[
+      {
+        word: "self-learners",
+        text: "Study theory systematically from the ground up — from basic concepts to complex ideas.",
+      },
+      {
+        word: "school students",
+        text: "Solve problems beyond the school curriculum and understand why formulas work.",
+      },
+      {
+        word: "tutors",
+        text: "Quickly find interesting and challenging problems for a specific student's level.",
+      },
+      {
+        word: "parents",
+        text: "Refresh forgotten topics and explain the logic of a solution instead of just checking answers.",
+      },
+    ]}
+  />
+</BentoGrid>
+
+<SubjectPath
+  title="From the first theorem <span>to calculus</span>"
+  description="The material is presented step by step, so there are no gaps. Pick a branch and start learning."
+  labels={{
+    levels: "Level",
+    subjects: "Branches",
+    soon: "Soon",
+    soonText:
+      "Notes for this branch are being written. Meanwhile, look at the neighbouring branches or experiment in the laboratories.",
+    start: "Start with the first topic",
+    all: "All",
+    prev: "Back",
+    next: "Forward",
+    open: "Open the branch",
+  }}
+  fallback={{
+    href: "/en/laboratories/overview/",
+    text: "Open the laboratories",
+  }}
+/>
+
+<PracticeShowcase
+  title="Hundreds of problems&nbsp;— <span>from textbook to olympiad</span>"
+  description="Theory is reinforced by practice right away: every note has problems, and the Practice section collects problems of three difficulty levels for each topic."
+  problems={{ one: "problem", other: "problems" }}
+  topics={{ one: "topic", other: "topics" }}
+  chart={{
+    caption: "with answers — and more are on the way",
+    legend: "Highlight problems of a level",
+    subjects: "Problems by subject",
+    notes: "In the notes",
+    hint: "A row is a subject, a column is a topic: the problems from its notes at the bottom, then easy, medium and hard ones. Click a subject to see its topics.",
+    link: { href: "/en/practice/overview/", text: "Go to practice" },
+  }}
+  levels={[
+    {
+      difficulty: "easy",
+      title: "Good textbook level",
+      text: "You need not only to apply a method but to figure out which one.",
+      problems: [
+        {
+          number: 13,
+          text: String.raw`Solve the equation $(x + 1)(x + 2)(x + 3)(x + 4) = 120$.`,
+          href: "/en/practice/elementary/algebra/quadratic_equations/",
+        },
+        {
+          number: 3,
+          text: String.raw`Find the area of the triangle formed by the lines $x + y = 4$, $x - y = 2$, and the $y$-axis.`,
+          href: "/en/practice/elementary/algebra/linear_systems/",
+        },
+      ],
+    },
+    {
+      difficulty: "medium",
+      title: "Advanced exam level",
+      text: "Like entrance exams to top universities: several ideas, parameters, careful case analysis.",
+      problems: [
+        {
+          number: 7,
+          text: String.raw`Find the remainder when the polynomial $x^{2026}$ is divided by $x^2 - 3x + 2$.`,
+          href: "/en/practice/elementary/algebra/bezouts_theorem/",
+        },
+        {
+          number: 4,
+          text: String.raw`For which values of $a$ is every solution of $x^2 - 3x + 2 \leqslant 0$ also a solution of $ax^2 - (3a + 1)x + 3 > 0$?`,
+          href: "/en/practice/elementary/algebra/inequalities/",
+        },
+      ],
+    },
+    {
+      difficulty: "hard",
+      title: "Olympiad level",
+      text: "A non-standard idea, a proof or an investigation in general form.",
+      problems: [
+        {
+          number: 19,
+          text: String.raw`A function $f\colon \mathbb{R} \to \mathbb{R}$ satisfies $f(f(x)) = x^2 - x + 1$ for all $x$. Find $f(1)$.`,
+          href: "/en/practice/elementary/algebra/functions/",
+        },
+        {
+          number: 4,
+          text: String.raw`Let $a$, $b$, and $c$ be the side lengths of a triangle. Prove that $b^2 x^2 + (b^2 + c^2 - a^2)x + c^2 = 0$ has no real roots.`,
+          href: "/en/practice/elementary/algebra/quadratic_equations/",
+        },
+      ],
+    },
+  ]}
+  profile={{
+    title: "Every solved problem&nbsp;— adds to your progress",
+    text: "Mark a problem with the circle next to its number, and your profile shows how much you have solved in every section and topic. No sign-up: your progress is saved in your browser.",
+    href: "/en/profile/",
+    cta: "Open your profile",
+  }}
+/>
+
+<Faq
+  title="Still have questions? <span>Here are the answers</span>"
+  contact={{
+    title: "Didn’t find an answer?",
+    text: "Ask in our Telegram chat — people discuss both the platform and difficult problems there.",
+    href: "https://t.me/leibnizcalculus/1",
+    cta: "Write in Telegram",
+  }}
+  askAi={{
+    title: "Ask AI about Leibniz Calculus",
+    prompt:
+      "Explore https://leibnizcalculus.ru and explain what Leibniz Calculus is, who it is for, and how it can help me learn mathematics.",
+  }}
+  groups={[
+    {
+      title: "About the platform",
+      questions: [
+        {
+          question: "Who is this platform for?",
+          answer:
+            "The platform was developed for self-learners who want a systematic understanding of mathematics and to solve non-trivial problems, for school students preparing for olympiads, and for university students who want to truly understand math and develop mathematical thinking.",
+        },
+        {
+          question: "Is it free?",
+          answer: "The platform is absolutely free and always will be.",
+        },
+        {
+          question: "Why should you give it a try?",
+          answer:
+            "We don’t just rehash textbooks; we curate theory from the best Soviet, Russian, and international sources, and select medium- and high-difficulty problems — including olympiad problems that are hard to find in the public domain. We pay special attention to visualization, turning abstract mathematical concepts into clear, tangible images.",
+        },
+      ],
+    },
+    {
+      title: "Learning process",
+      questions: [
+        {
+          question: "How long does it take to learn?",
+          answer:
+            "There are no deadlines — the platform functions as a database of theory and problems that you navigate at your own pace. Some people master a topic in a day, while others spend weeks working through it, gradually moving on to increasingly difficult problems.",
+        },
+        {
+          question: "How should I study?",
+          answer:
+            "We recommend first studying the theory for a topic, testing your understanding in practice, and then moving on to increasingly complex problems. Don’t skip medium-difficulty problems even if the topic seems clear: they reinforce crucial aspects and fill knowledge gaps that might surface when tackling harder problems.",
+        },
+        {
+          question: "Can I just solve problems without reading the theory?",
+          answer:
+            "Yes, you can, if you are already familiar with the topic and just need practice. If you encounter difficulties, refer back to the theory: advanced problems often require precise knowledge of definitions and methods.",
+        },
+      ],
+    },
+    {
+      title: "Olympiad mathematics",
+      questions: [
+        {
+          question: "Why should I solve olympiad problems?",
+          answer:
+            "Olympiad problems develop out-of-the-box thinking that standard school problems don’t train. These are the exact skills that will help you tackle rigorous university coursework and any situation where there isn’t a ready-made algorithmic solution.",
+        },
+        {
+          question: "Which olympiads are covered?",
+          answer:
+            "The resource features problems and detailed solutions from major university, All-Russian, American, and international mathematical olympiads.",
+        },
+        {
+          question: "Who can I ask for help with a difficult problem?",
+          answer:
+            'You can discuss problem-solving methods and algorithms in our <a href="https://t.me/leibnizcalculus/1" target="_blank" rel="noopener noreferrer">Telegram chat</a>.',
+        },
+      ],
+    },
+  ]}
+/>
