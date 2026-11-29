@@ -4,9 +4,9 @@ description: A modern, free platform for learning mathematics
 template: splash
 hero:
   title: <em>Understand</em> math,<br /><em>don’t memorize</em> it
-  tagline: A consistent exposition, clear visualizations and detailed solutions — from school math to olympiads. Free, on any device.
+  tagline: Build your understanding step by step with clear visuals and worked solutions, from school math to math olympiads. Free on any device.
   actions:
-    - text: Start from the basics
+    - text: Start with the basics
       link: /en/theory/overview/
 ---
 
@@ -23,13 +23,10 @@ import Faq from "~/components/home/Faq.astro";
 
 {/* The homepage: the hero comes from Hero.astro, then the blocks below. */}
 
-<BentoGrid
-  title="Mathematics <span>you can see</span>"
-  description="Formulas come alive: graphs respond to every change of a parameter, proofs of theorems are built from clear visual shapes, and abstract concepts are explained through real-life examples."
->
+<BentoGrid title="All of mathematics <span>in one place</span>">
   <StatsTile
-    eyebrow="The platform in numbers"
-    title="And this is just the beginning"
+    eyebrow="The platform by the numbers"
+    title="This is just the beginning"
     stats={[
       {
         value: "subjects",
@@ -45,10 +42,10 @@ import Faq from "~/components/home/Faq.astro";
   />
   <GraphTile
     eyebrow="Laboratories"
-    title="Mathematics you can touch"
-    text="Shifting, stretching, switching functions — the graph and the formula change together. In the laboratories you control all of it yourself."
+    title="Interactive graphs with adjustable parameters"
+    text="Shift or stretch the graph, or choose a different function. In the labs, you can make these changes yourself and watch the graph and formula update together."
     href="/en/laboratories/overview/"
-    cta="All laboratories"
+    cta="Explore the labs"
     label="Graph of y = a·f(x − h) + k on the coordinate plane"
   />
   <div class="lc-bento-stack" data-reveal-stagger="90">
@@ -60,37 +57,37 @@ import Faq from "~/components/home/Faq.astro";
         {
           figure: "limit",
           label:
-            "A secant of a parabola: a point on the curve approaches the point x₀, the increment Δx tends to zero, and the secant becomes the tangent",
+            "One point on the parabola approaches the point with x-coordinate x₀. As Δx approaches zero, the secant line approaches the tangent line at that point.",
         },
         {
           figure: "tangent",
           label:
-            "A tangent slides along the graph of a function and makes an angle α with the x-axis; the tangent of this angle equals the derivative at the point of tangency",
+            "As the tangent line moves along the graph, its angle α with the x-axis changes. The derivative at the point of tangency equals the slope of the line, tan α.",
         },
         {
           figure: "square",
           label:
-            "A square with side x grows by Δx: its area gains two strips x·Δx and a small square Δx² that can be neglected",
+            "Increasing the side length of a square from x to x + Δx adds two strips of area x·Δx each and a small square of area (Δx)². The small square’s contribution to the rate of change vanishes in the limit.",
         },
         {
           figure: "common",
           label:
-            "Common tangents of the parabolas y = x² and y = −x² + 8x − 10: a tangent slides along the first parabola and twice stops where it also touches the second, at t = 1 and t = 3, that is on the lines y = 2x − 1 and y = 6x − 9",
+            "A tangent line moves along y = x² and stops at t = 1 and t = 3, where it is also tangent to y = −x² + 8x − 10. The two common tangents are y = 2x − 1 and y = 6x − 9.",
         },
       ]}
     />
     <AiAssistantTile
-      title="AI Assistant"
-      text="AI assistant support for understanding theory and tackling difficult problems"
+      title="AI assistant"
+      text="Get help working through the theory and tackling difficult problems."
     />
   </div>
   <RoadmapTile
-    eyebrow="Sequence"
+    eyebrow="Learning sequence"
     title="All of mathematics, in order"
-    text="The theory is laid out as a roadmap: sections and topics follow in study order, and each one builds on what came before. Just go step by step."
+    text="The roadmap puts branches and topics in the order you’ll study them. Each new topic builds on what you’ve already learned. Follow it one step at a time."
     href="/en/profile/#progress-roadmap"
     cta="Open the roadmap"
-    label="Part of the roadmap: a dot moves along the line from section to section, and the topics and subtopics it passes are checked off in order, from arithmetic to calculus"
+    label="A dot moves along the roadmap from arithmetic to introductory calculus, checking off topics and subtopics in order."
     sections={[
       {
         label: "Arithmetic",
@@ -118,7 +115,7 @@ import Faq from "~/components/home/Faq.astro";
           },
           {
             label: "Functions",
-            items: ["Graph of a function", "Properties of functions"],
+            items: ["Graphs of functions", "Properties of functions"],
           },
         ],
       },
@@ -131,34 +128,37 @@ import Faq from "~/components/home/Faq.astro";
           },
           {
             label: "Trigonometric identities",
-            items: ["Reduction formulas", "Addition formulas"],
+            items: ["Angle reduction formulas", "Angle addition formulas"],
           },
         ],
       },
       {
-        label: "Intro to calculus",
+        label: "Introduction to calculus",
         topics: [
           {
             label: "The derivative",
-            items: ["Definition of the derivative", "Tangent line equation"],
+            items: [
+              "Definition of the derivative",
+              "Equation of the tangent line",
+            ],
           },
           {
-            label: "Antiderivative and integral",
-            items: ["Antiderivatives", "Newton–Leibniz formula"],
+            label: "Antiderivatives and integrals",
+            items: ["Antiderivatives", "Fundamental theorem of calculus"],
           },
         ],
       },
     ]}
-    next="Higher mathematics"
+    next="Advanced mathematics"
   />
   <AudienceTile
-    title="Who it is for"
+    eyebrow="Who it’s for"
     lead="For"
     label="Audience"
     items={[
       {
         word: "self-learners",
-        text: "Study theory systematically from the ground up — from basic concepts to complex ideas.",
+        text: "Start with the fundamentals and build up to more advanced ideas.",
       },
       {
         word: "school students",
@@ -166,55 +166,55 @@ import Faq from "~/components/home/Faq.astro";
       },
       {
         word: "tutors",
-        text: "Quickly find interesting and challenging problems for a specific student's level.",
+        text: "Quickly find interesting, challenging problems suited to each student’s level.",
       },
       {
         word: "parents",
-        text: "Refresh forgotten topics and explain the logic of a solution instead of just checking answers.",
+        text: "Brush up on topics you’ve forgotten so you can go beyond checking answers and explain the reasoning to your child.",
       },
     ]}
   />
 </BentoGrid>
 
 <SubjectPath
-  title="From the first theorem <span>to calculus</span>"
-  description="The material is presented step by step, so there are no gaps. Pick a branch and start learning."
+  title="<span>From arithmetic to</span> calculus"
+  description="Topics build on one another so you can learn without gaps. Choose a branch of mathematics to get started."
   labels={{
     levels: "Level",
     subjects: "Branches",
     soon: "Soon",
     soonText:
-      "Notes for this branch are being written. Meanwhile, look at the neighbouring branches or experiment in the laboratories.",
+      "Notes for this branch are in the works. In the meantime, explore a related branch or experiment in one of the labs.",
     start: "Start with the first topic",
     all: "All",
     prev: "Back",
-    next: "Forward",
-    open: "Open the branch",
+    next: "Next",
+    open: "Explore this branch",
   }}
   fallback={{
     href: "/en/laboratories/overview/",
-    text: "Open the laboratories",
+    text: "Explore the labs",
   }}
 />
 
 <PracticeShowcase
-  title="Hundreds of problems&nbsp;— <span>from textbook to olympiad</span>"
-  description="Theory is reinforced by practice right away: every note has problems, and the Practice section collects problems of three difficulty levels for each topic."
+  title="Plenty of problems <span>for every topic</span>"
+  description="Put the theory to work right away. Every note includes problems, and the Practice section offers three levels of difficulty for each topic."
   problems={{ one: "problem", other: "problems" }}
   topics={{ one: "topic", other: "topics" }}
   chart={{
-    caption: "with answers — and more are on the way",
-    legend: "Highlight problems of a level",
+    caption: "with answers, and more on the way",
+    legend: "Highlight problems by difficulty",
     subjects: "Problems by subject",
     notes: "In the notes",
-    hint: "A row is a subject, a column is a topic: the problems from its notes at the bottom, then easy, medium and hard ones. Click a subject to see its topics.",
+    hint: "Each row represents a subject, and each bar represents a topic. Problems from the notes are at the bottom of each bar, followed by easy, medium, and hard problems. Select a subject to see its topics.",
     link: { href: "/en/practice/overview/", text: "Go to practice" },
   }}
   levels={[
     {
       difficulty: "easy",
-      title: "Good textbook level",
-      text: "You need not only to apply a method but to figure out which one.",
+      title: "Textbook level",
+      text: "Work out which method to use, then put it into practice.",
       problems: [
         {
           number: 13,
@@ -231,7 +231,7 @@ import Faq from "~/components/home/Faq.astro";
     {
       difficulty: "medium",
       title: "Advanced exam level",
-      text: "Like entrance exams to top universities: several ideas, parameters, careful case analysis.",
+      text: "Like problems on competitive university entrance exams, these ask you to combine ideas, work with parameters, and check cases carefully.",
       problems: [
         {
           number: 7,
@@ -240,7 +240,7 @@ import Faq from "~/components/home/Faq.astro";
         },
         {
           number: 4,
-          text: String.raw`For which values of $a$ is every solution of $x^2 - 3x + 2 \leqslant 0$ also a solution of $ax^2 - (3a + 1)x + 3 > 0$?`,
+          text: String.raw`For which values of the parameter $a$ is every solution of $x^2 - 3x + 2 \leqslant 0$ also a solution of $ax^2 - (3a + 1)x + 3 > 0$?`,
           href: "/en/practice/elementary/algebra/inequalities/",
         },
       ],
@@ -248,7 +248,7 @@ import Faq from "~/components/home/Faq.astro";
     {
       difficulty: "hard",
       title: "Olympiad level",
-      text: "A non-standard idea, a proof or an investigation in general form.",
+      text: "Look for a creative idea, construct a proof, or investigate the general case.",
       problems: [
         {
           number: 19,
@@ -264,8 +264,8 @@ import Faq from "~/components/home/Faq.astro";
     },
   ]}
   profile={{
-    title: "Every solved problem&nbsp;— adds to your progress",
-    text: "Mark a problem with the circle next to its number, and your profile shows how much you have solved in every section and topic. No sign-up: your progress is saved in your browser.",
+    title: "Every problem you solve counts",
+    text: "Select the circle next to a problem’s number to mark it as solved. Your profile shows how many problems you’ve solved in each subject and topic. Progress is saved in your browser, so you can track it without an account.",
     href: "/en/profile/",
     cta: "Open your profile",
   }}
@@ -275,9 +275,9 @@ import Faq from "~/components/home/Faq.astro";
   title="Still have questions? <span>Here are the answers</span>"
   contact={{
     title: "Didn’t find an answer?",
-    text: "Ask in our Telegram chat — people discuss both the platform and difficult problems there.",
+    text: "Ask in our Telegram chat, where you can discuss the platform and get help with challenging problems.",
     href: "https://t.me/leibnizcalculus/1",
-    cta: "Write in Telegram",
+    cta: "Ask on Telegram",
   }}
   askAi={{
     title: "Ask AI about Leibniz Calculus",
@@ -291,16 +291,16 @@ import Faq from "~/components/home/Faq.astro";
         {
           question: "Who is this platform for?",
           answer:
-            "The platform was developed for self-learners who want a systematic understanding of mathematics and to solve non-trivial problems, for school students preparing for olympiads, and for university students who want to truly understand math and develop mathematical thinking.",
+            "The platform was designed for independent learners who want to study mathematics systematically and solve nontrivial problems, school students preparing for math olympiads, and university students who want to understand mathematics and develop their mathematical thinking.",
         },
         {
           question: "Is it free?",
-          answer: "The platform is absolutely free and always will be.",
+          answer: "The platform is completely free and always will be.",
         },
         {
-          question: "Why should you give it a try?",
+          question: "Why should I try it?",
           answer:
-            "We don’t just rehash textbooks; we curate theory from the best Soviet, Russian, and international sources, and select medium- and high-difficulty problems — including olympiad problems that are hard to find in the public domain. We pay special attention to visualization, turning abstract mathematical concepts into clear, tangible images.",
+            "We go beyond textbook summaries by drawing on the best Soviet, Russian, and international sources and selecting intermediate and advanced problems, including olympiad problems that are hard to find in freely available collections. We put particular emphasis on visualization to make abstract mathematical ideas concrete.",
         },
       ],
     },
@@ -308,19 +308,19 @@ import Faq from "~/components/home/Faq.astro";
       title: "Learning process",
       questions: [
         {
-          question: "How long does it take to learn?",
+          question: "How long does it take?",
           answer:
-            "There are no deadlines — the platform functions as a database of theory and problems that you navigate at your own pace. Some people master a topic in a day, while others spend weeks working through it, gradually moving on to increasingly difficult problems.",
+            "There are no deadlines. The platform is a library of theory notes and problems that you can work through at your own pace. You might finish one topic in a day and spend weeks on another, gradually working up to more challenging problems.",
         },
         {
           question: "How should I study?",
           answer:
-            "We recommend first studying the theory for a topic, testing your understanding in practice, and then moving on to increasingly complex problems. Don’t skip medium-difficulty problems even if the topic seems clear: they reinforce crucial aspects and fill knowledge gaps that might surface when tackling harder problems.",
+            "The recommended approach is to start with the theory, check your understanding by solving problems, and then work up to harder problems. Even if the topic seems clear, work through the intermediate problems. They cover important details and help you spot gaps that might show up in harder problems.",
         },
         {
-          question: "Can I just solve problems without reading the theory?",
+          question: "Can I go straight to the problems?",
           answer:
-            "Yes, you can, if you are already familiar with the topic and just need practice. If you encounter difficulties, refer back to the theory: advanced problems often require precise knowledge of definitions and methods.",
+            "Yes, if you already know the topic and want more practice. If you get stuck, go back to the notes. Harder problems often require a precise understanding of definitions, theorem statements, and methods.",
         },
       ],
     },
@@ -330,17 +330,17 @@ import Faq from "~/components/home/Faq.astro";
         {
           question: "Why should I solve olympiad problems?",
           answer:
-            "Olympiad problems develop out-of-the-box thinking that standard school problems don’t train. These are the exact skills that will help you tackle rigorous university coursework and any situation where there isn’t a ready-made algorithmic solution.",
+            "Olympiad problems help you develop creative approaches beyond those you practice in routine school exercises. That skill comes in handy in demanding university courses and whenever a problem calls for a solution you have to devise yourself.",
         },
         {
           question: "Which olympiads are covered?",
           answer:
-            "The resource features problems and detailed solutions from major university, All-Russian, American, and international mathematical olympiads.",
+            "The platform features problems and worked solutions from math olympiads on Russia’s official list, as well as the All-Russian School Olympiad and math olympiads in the United States and around the world.",
         },
         {
-          question: "Who can I ask for help with a difficult problem?",
+          question: "Who can I ask for help with a challenging problem?",
           answer:
-            'You can discuss problem-solving methods and algorithms in our <a href="https://t.me/leibnizcalculus/1" target="_blank" rel="noopener noreferrer">Telegram chat</a>.',
+            'You can discuss ways to solve problems in our <a href="https://t.me/leibnizcalculus/1" target="_blank" rel="noopener noreferrer">Telegram chat</a>.',
         },
       ],
     },

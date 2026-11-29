@@ -1,6 +1,6 @@
 ---
 title: Profile
-description: Your dashboard — topic progress, solved problems, and a JSON backup of your progress.
+description: Track your progress by topic, see which problems you’ve solved, and back up your progress as a JSON file.
 template: splash
 pagefind: false
 head:
@@ -19,9 +19,9 @@ import ProgressDashboard from "~/components/ProgressDashboard.astro";
 
 <ProgressDashboard>
 <Aside type="caution" title="Your progress is stored only in this browser">
-The platform currently runs without a server or database, so your progress and name are saved only in this browser’s storage (localStorage). If you clear the site’s data or open the site in another browser or on another device, your progress won’t carry over.
+The platform currently runs without a backend or database, so your name and progress are saved only in this browser’s local storage (`localStorage`). Clearing the site’s data erases your progress. If you open the site in another browser or on another device, your progress stays in the original browser.
 
-Until the platform starts using a database, keeping your progress safe is up to you: download the JSON file from time to time. You can restore your progress from it with the “Load from file” button.
+Until the platform uses a database, you’re responsible for keeping a backup. Download a copy of your progress as a JSON file from time to time. To restore it, select **Load from file** and choose your backup.
 
 </Aside>
 </ProgressDashboard>
