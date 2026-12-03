@@ -16,7 +16,6 @@ import StatsTile from "~/components/home/bento/StatsTile.astro";
 import VisualizationTile from "~/components/home/bento/VisualizationTile.astro";
 import AiAssistantTile from "~/components/home/bento/AiAssistantTile.astro";
 import RoadmapTile from "~/components/home/bento/RoadmapTile.astro";
-import AudienceTile from "~/components/home/bento/AudienceTile.astro";
 import SubjectPath from "~/components/home/SubjectPath.astro";
 import PracticeShowcase from "~/components/home/PracticeShowcase.astro";
 import Faq from "~/components/home/Faq.astro";
@@ -24,40 +23,30 @@ import Faq from "~/components/home/Faq.astro";
 {/* The homepage: the hero comes from Hero.astro, then the blocks below. */}
 
 <BentoGrid>
-  <StatsTile
-    eyebrow="The platform by the numbers"
-    title="This is just the beginning"
-    stats={[
-      {
-        value: "subjects",
-        label: {
-          one: "branch of mathematics",
-          other: "branches of mathematics",
+  <div class="lc-bento-stack lc-bento-main" data-reveal-stagger="90">
+    <StatsTile
+      eyebrow="The platform by the numbers"
+      title="This is just the beginning"
+      stats={[
+        {
+          value: "subjects",
+          label: {
+            one: "branch of mathematics",
+            other: "branches of mathematics",
+          },
         },
-      },
-      { value: "notes", label: { one: "note", other: "notes" } },
-      { value: "labs", label: { one: "laboratory", other: "laboratories" } },
-      { value: "problems", label: { one: "problem", other: "problems" } },
-    ]}
-  />
-  <GraphTile
-    eyebrow="Laboratories"
-    title="Interactive graphs with adjustable parameters"
-    text="Shift or stretch the graph, or choose a different function. In the labs, you can make these changes yourself and watch the graph and formula update together."
-    href="/en/laboratories/overview/"
-    cta="Explore the labs"
-    label="Graph of y = a·f(x − h) + k on the coordinate plane"
-  />
-  <div class="lc-bento-stack" data-reveal-stagger="90">
-    <VisualizationTile
-      eyebrow="Visualizations"
-      title="Abstract ideas come to life"
-      text="Gradient descent approaches a function’s minimum one step at a time."
-      alt="Connected points trace a path down the surface of a function toward a valley."
+        { value: "notes", label: { one: "note", other: "notes" } },
+        { value: "labs", label: { one: "laboratory", other: "laboratories" } },
+        { value: "problems", label: { one: "problem", other: "problems" } },
+      ]}
     />
-    <AiAssistantTile
-      title="AI assistant"
-      text="Get help working through the theory and tackling difficult problems."
+    <GraphTile
+      eyebrow="Laboratories"
+      title="Interactive graphs with adjustable parameters"
+      text="Shift or stretch the graph, or choose a different function. In the labs, you can make these changes yourself and watch the graph and formula update together."
+      href="/en/laboratories/overview/"
+      cta="Explore the labs"
+      label="Graph of y = a·f(x − h) + k on the coordinate plane"
     />
   </div>
   <RoadmapTile
@@ -130,29 +119,18 @@ import Faq from "~/components/home/Faq.astro";
     ]}
     next="Advanced mathematics"
   />
-  <AudienceTile
-    eyebrow="Who it’s for"
-    lead="For"
-    label="Audience"
-    items={[
-      {
-        word: "self-learners",
-        text: "Start with the fundamentals and build up to more advanced ideas.",
-      },
-      {
-        word: "school students",
-        text: "Solve problems beyond the school curriculum and understand why formulas work.",
-      },
-      {
-        word: "tutors",
-        text: "Quickly find interesting, challenging problems suited to each student’s level.",
-      },
-      {
-        word: "parents",
-        text: "Brush up on topics you’ve forgotten so you can go beyond checking answers and explain the reasoning to your child.",
-      },
-    ]}
-  />
+  <div class="lc-bento-stack" data-reveal-stagger="90">
+    <VisualizationTile
+      eyebrow="Visualizations"
+      title="Abstract ideas come to life"
+      text="Gradient descent approaches a function’s minimum one step at a time."
+      alt="Connected points trace a path down the surface of a function toward a valley."
+    />
+    <AiAssistantTile
+      title="AI assistant"
+      text="Get help working through the theory and tackling difficult problems."
+    />
+  </div>
 </BentoGrid>
 
 <SubjectPath

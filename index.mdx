@@ -16,7 +16,6 @@ import StatsTile from "~/components/home/bento/StatsTile.astro";
 import VisualizationTile from "~/components/home/bento/VisualizationTile.astro";
 import AiAssistantTile from "~/components/home/bento/AiAssistantTile.astro";
 import RoadmapTile from "~/components/home/bento/RoadmapTile.astro";
-import AudienceTile from "~/components/home/bento/AudienceTile.astro";
 import SubjectPath from "~/components/home/SubjectPath.astro";
 import PracticeShowcase from "~/components/home/PracticeShowcase.astro";
 import Faq from "~/components/home/Faq.astro";
@@ -24,61 +23,56 @@ import Faq from "~/components/home/Faq.astro";
 {/* The homepage: the hero comes from Hero.astro, then the blocks below. */}
 
 <BentoGrid>
-  <StatsTile
-    eyebrow="Платформа в цифрах"
-    title="И это только начало"
-    stats={[
-      {
-        value: "subjects",
-        label: {
-          one: "раздел математики",
-          few: "раздела математики",
-          many: "разделов математики",
-          other: "раздела математики",
+  <div class="lc-bento-stack lc-bento-main" data-reveal-stagger="90">
+    <StatsTile
+      eyebrow="Платформа в цифрах"
+      title="И это только начало"
+      stats={[
+        {
+          value: "subjects",
+          label: {
+            one: "раздел математики",
+            few: "раздела математики",
+            many: "разделов математики",
+            other: "раздела математики",
+          },
         },
-      },
-      {
-        value: "notes",
-        label: {
-          one: "конспект",
-          few: "конспекта",
-          many: "конспектов",
-          other: "конспекта",
+        {
+          value: "notes",
+          label: {
+            one: "конспект",
+            few: "конспекта",
+            many: "конспектов",
+            other: "конспекта",
+          },
         },
-      },
-      {
-        value: "labs",
-        label: {
-          one: "лаборатория",
-          few: "лаборатории",
-          many: "лабораторий",
-          other: "лаборатории",
+        {
+          value: "labs",
+          label: {
+            one: "лаборатория",
+            few: "лаборатории",
+            many: "лабораторий",
+            other: "лаборатории",
+          },
         },
-      },
-      {
-        value: "problems",
-        label: { one: "задача", few: "задачи", many: "задач", other: "задачи" },
-      },
-    ]}
-  />
-  <GraphTile
-    eyebrow="Лаборатории"
-    title="Интерактивные графики с изменяемыми параметрами"
-    text="Сдвиг, растяжение, смена функции — график и формула меняются вместе. В лабораториях всем этим можно управлять самому."
-    href="/laboratories/overview/"
-    cta="Все лаборатории"
-    label="График функции y = a·f(x − h) + k на координатной плоскости"
-  />
-  <div class="lc-bento-stack" data-reveal-stagger="90">
-    <VisualizationTile
-      eyebrow="Визуализации"
-      title="Абстрактные идеи оживают"
-      text="Градиентный спуск шаг за шагом приближается к минимуму функции."
-      alt="На графике функции несколько соединённых точек спускаются по поверхности к впадине."
+        {
+          value: "problems",
+          label: {
+            one: "задача",
+            few: "задачи",
+            many: "задач",
+            other: "задачи",
+          },
+        },
+      ]}
     />
-    <AiAssistantTile
-      title="AI-ассистент"
-      text="Поддержка AI-ассистента при разборе теории и сложных задач"
+    <GraphTile
+      eyebrow="Лаборатории"
+      title="Интерактивные графики с изменяемыми параметрами"
+      text="Сдвиг, растяжение, смена функции — график и формула меняются вместе. В лабораториях всем этим можно управлять самому."
+      href="/laboratories/overview/"
+      cta="Все лаборатории"
+      label="График функции y = a·f(x − h) + k на координатной плоскости"
     />
   </div>
   <RoadmapTile
@@ -152,29 +146,18 @@ import Faq from "~/components/home/Faq.astro";
     ]}
     next="Высшая математика"
   />
-  <AudienceTile
-    eyebrow="Кому подойдёт"
-    lead="Для"
-    label="Аудитория"
-    items={[
-      {
-        word: "самообучающихся",
-        text: "Системно изучайте теорию с самых основ — от базовых понятий к сложным концепциям.",
-      },
-      {
-        word: "школьников",
-        text: "Решайте задачи за рамками школьной программы и понимайте, почему формулы работают.",
-      },
-      {
-        word: "репетиторов",
-        text: "Быстро находите интересные и сложные задачи под уровень конкретного ученика.",
-      },
-      {
-        word: "родителей",
-        text: "Вспоминайте забытые темы и объясняйте ребёнку логику решения, а не сверяйте ответы.",
-      },
-    ]}
-  />
+  <div class="lc-bento-stack" data-reveal-stagger="90">
+    <VisualizationTile
+      eyebrow="Визуализации"
+      title="Абстрактные идеи оживают"
+      text="Градиентный спуск шаг за шагом приближается к минимуму функции."
+      alt="На графике функции несколько соединённых точек спускаются по поверхности к впадине."
+    />
+    <AiAssistantTile
+      title="AI-ассистент"
+      text="Поддержка AI-ассистента при разборе теории и сложных задач"
+    />
+  </div>
 </BentoGrid>
 
 <SubjectPath
