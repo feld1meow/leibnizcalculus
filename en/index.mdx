@@ -13,7 +13,7 @@ hero:
 import BentoGrid from "~/components/home/bento/BentoGrid.astro";
 import GraphTile from "~/components/home/bento/GraphTile.astro";
 import StatsTile from "~/components/home/bento/StatsTile.astro";
-import MethodSteps from "~/components/home/MethodSteps.astro";
+import VisualizationTile from "~/components/home/bento/VisualizationTile.astro";
 import AiAssistantTile from "~/components/home/bento/AiAssistantTile.astro";
 import RoadmapTile from "~/components/home/bento/RoadmapTile.astro";
 import AudienceTile from "~/components/home/bento/AudienceTile.astro";
@@ -49,32 +49,11 @@ import Faq from "~/components/home/Faq.astro";
     label="Graph of y = a·f(x − h) + k on the coordinate plane"
   />
   <div class="lc-bento-stack" data-reveal-stagger="90">
-    <MethodSteps
+    <VisualizationTile
       eyebrow="Visualizations"
       title="Abstract ideas come to life"
-      text="Four views of the derivative, from its definition to a problem about common tangents."
-      steps={[
-        {
-          figure: "limit",
-          label:
-            "One point on the parabola approaches the point with x-coordinate x₀. As Δx approaches zero, the secant line approaches the tangent line at that point.",
-        },
-        {
-          figure: "tangent",
-          label:
-            "As the tangent line moves along the graph, its angle α with the x-axis changes. The derivative at the point of tangency equals the slope of the line, tan α.",
-        },
-        {
-          figure: "square",
-          label:
-            "Increasing the side length of a square from x to x + Δx adds two strips of area x·Δx each and a small square of area (Δx)². The small square’s contribution to the rate of change vanishes in the limit.",
-        },
-        {
-          figure: "common",
-          label:
-            "A tangent line moves along y = x² and stops at t = 1 and t = 3, where it is also tangent to y = −x² + 8x − 10. The two common tangents are y = 2x − 1 and y = 6x − 9.",
-        },
-      ]}
+      text="Gradient descent approaches a function’s minimum one step at a time."
+      alt="Connected points trace a path down the surface of a function toward a valley."
     />
     <AiAssistantTile
       title="AI assistant"

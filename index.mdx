@@ -13,7 +13,7 @@ hero:
 import BentoGrid from "~/components/home/bento/BentoGrid.astro";
 import GraphTile from "~/components/home/bento/GraphTile.astro";
 import StatsTile from "~/components/home/bento/StatsTile.astro";
-import MethodSteps from "~/components/home/MethodSteps.astro";
+import VisualizationTile from "~/components/home/bento/VisualizationTile.astro";
 import AiAssistantTile from "~/components/home/bento/AiAssistantTile.astro";
 import RoadmapTile from "~/components/home/bento/RoadmapTile.astro";
 import AudienceTile from "~/components/home/bento/AudienceTile.astro";
@@ -70,32 +70,11 @@ import Faq from "~/components/home/Faq.astro";
     label="График функции y = a·f(x − h) + k на координатной плоскости"
   />
   <div class="lc-bento-stack" data-reveal-stagger="90">
-    <MethodSteps
+    <VisualizationTile
       eyebrow="Визуализации"
       title="Абстрактные идеи оживают"
-      text="Четыре взгляда на производную — от определения до задачи об общих касательных."
-      steps={[
-        {
-          figure: "limit",
-          label:
-            "Секущая к параболе: точка на кривой приближается к точке x₀, приращение Δx стремится к нулю, и секущая становится касательной",
-        },
-        {
-          figure: "tangent",
-          label:
-            "Касательная скользит по графику функции и образует с осью абсцисс угол α; тангенс этого угла равен производной в точке касания",
-        },
-        {
-          figure: "square",
-          label:
-            "Квадрат со стороной x увеличивается на Δx: площадь прирастает двумя полосами x·Δx и маленьким квадратом Δx², которым можно пренебречь",
-        },
-        {
-          figure: "common",
-          label:
-            "Общие касательные к параболам y = x² и y = −x² + 8x − 10: касательная скользит по первой параболе и дважды останавливается, касаясь и второй, — при t = 1 и t = 3, то есть на прямых y = 2x − 1 и y = 6x − 9",
-        },
-      ]}
+      text="Градиентный спуск шаг за шагом приближается к минимуму функции."
+      alt="На графике функции несколько соединённых точек спускаются по поверхности к впадине."
     />
     <AiAssistantTile
       title="AI-ассистент"
