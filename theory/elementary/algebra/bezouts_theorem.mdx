@@ -6,6 +6,7 @@ lastUpdated: 2026-12-01
 
 import Aside from "@/components/user-components/Aside.astro";
 import Steps from "@/components/user-components/Steps.astro";
+import PracticeLink from "@/components/user-components/PracticeLink.astro";
 import Problem from "~/components/user-components/Problem.astro";
 
 При делении многочлена $P(x)$ на двучлен $x - a$ остаток — число:
@@ -524,7 +525,7 @@ $$
 
 Если открыть хранилище должны любые $k$ участников, берут многочлен степени $k - 1$: его однозначно определяют $k$ долей, а $k - 1$ долей согласуются с любым секретом. На практике все вычисления ведут с остатками по модулю большого простого числа — тогда по чужим долям нельзя даже оценить величину секрета, а следствия теоремы Безу остаются верными и для такой «арифметики остатков». Схема Шамира используется, например, в хранилище секретов HashiCorp Vault и при резервном копировании ключей криптокошельков.
 
-## Практика
+## Самопроверка<span id="практика" aria-hidden="true" />
 
 <Problem number="1" id="algebra-bezouts-theorem-theory-001">
 
@@ -669,3 +670,5 @@ $$
 </Fragment>
 
 </Problem>
+
+<PracticeLink />

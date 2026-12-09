@@ -6,6 +6,7 @@ lastUpdated: 2026-12-01
 
 import Aside from "@/components/user-components/Aside.astro";
 import Steps from "@/components/user-components/Steps.astro";
+import PracticeLink from "@/components/user-components/PracticeLink.astro";
 import Problem from "~/components/user-components/Problem.astro";
 
 When we divide a polynomial $P(x)$ by the binomial $x - a$, the remainder is a number:
@@ -523,7 +524,7 @@ has degree at most $2$ and passes through both shares. Its value $P_t(0) = 3 + 2
 
 To let any $k$ participants recover the secret, use a polynomial of degree $k - 1$. Any $k$ shares determine it, while $k - 1$ shares fit every possible secret. In practice the arithmetic is done modulo a large prime. The polynomial argument applies in this arithmetic too, and random coefficients ensure that fewer than $k$ shares reveal no information. Shamir’s scheme is used in systems such as HashiCorp Vault and to back up cryptocurrency wallet keys.
 
-## Practice
+## Self-check<span id="practice" aria-hidden="true" />
 
 <Problem number="1" id="algebra-bezouts-theorem-theory-001">
 
@@ -668,3 +669,5 @@ takes prescribed values $y_1$, $y_2$, and $y_3$ at $a$, $b$, and $c$ respectivel
 </Fragment>
 
 </Problem>
+
+<PracticeLink />
