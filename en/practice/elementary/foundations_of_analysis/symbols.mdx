@@ -1,0 +1,476 @@
+---
+title: Mathematical symbols
+description: "Problems on mathematical notation at three difficulty levels, with answers: quantifiers, negations, order of quantifiers, truth tables, knights and knaves, the Sheffer stroke, and functional completeness of connectives."
+lastUpdated: 2026-11-28
+---
+
+import Aside from "@/components/user-components/Aside.astro";
+import Problem from "~/components/user-components/Problem.astro";
+
+<Aside type="tip">
+  Before solving the problems, review the theory: mathematical symbols.
+</Aside>
+
+The problems are grouped by theory topic and arranged in increasing order of difficulty within each group.
+
+## Logical connectives
+
+Theory: Logical connectives.
+
+<Problem number="1" id="foundations-of-analysis-symbols-004" difficulty="easy">
+
+Use truth tables to show that $A \Rightarrow B$ is equivalent to $\neg B \Rightarrow \neg A$ but not to $B \Rightarrow A$.
+
+<Fragment slot="answer">
+
+The statements $A \Rightarrow B$ and $\neg B \Rightarrow \neg A$ are false in the same case: $A$ is true and $B$ is false. The statement $B \Rightarrow A$ is false in a different case: $A$ is false and $B$ is true.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="2" id="foundations-of-analysis-symbols-015" difficulty="easy">
+
+Use a truth table to prove that $A \Rightarrow (B \Rightarrow A)$ is true for all $A$ and $B$.
+
+<Fragment slot="answer">
+
+The implication is false only if $A$ is true and $B \Rightarrow A$ is false. But $B \Rightarrow A$ is false only when $A$ is false. So no row yields false.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="3" id="foundations-of-analysis-symbols-017" difficulty="easy">
+
+For the theorem “if a number is divisible by $6$, then it is divisible by $3$,” state the converse, the inverse, and the contrapositive. Which are true?
+
+<Fragment slot="answer">
+
+The converse, “if the number is divisible by $3$, then it is divisible by $6$,” is false ($9$). The inverse, “if it is not divisible by $6$, then it is not divisible by $3$,” is false ($9$). The contrapositive, “if it is not divisible by $3$, then it is not divisible by $6$,” is true and equivalent to the original theorem.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="4" id="foundations-of-analysis-symbols-018" difficulty="easy">
+
+Is condition $A$ necessary, sufficient, or both necessary and sufficient for $B$?
+
+a) $A$: $x > 2$; $B$: $x^2 > 4$.
+
+b) $A$: $x^2 = 1$; $B$: $x = 1$.
+
+c) $A$: $n$ is divisible by $4$; $B$: $n$ is even.
+
+<Fragment slot="answer">
+
+a) Sufficient but not necessary ($x = -3$). b) Necessary but not sufficient ($x = -1$). c) Sufficient but not necessary ($n = 2$).
+
+</Fragment>
+
+</Problem>
+
+<Problem number="5" id="foundations-of-analysis-symbols-005" difficulty="medium">
+
+Simplify $\neg\bigl(A \Rightarrow (B \lor \neg A)\bigr)$.
+
+<Fragment slot="answer">
+
+$A \land \neg B$. The implication $A \Rightarrow (B \lor \neg A)$ is equivalent to $\neg A \lor B \lor \neg A = \neg A \lor B$. By De Morgan's law its negation is $A \land \neg B$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="6" id="foundations-of-analysis-symbols-019" difficulty="medium">
+
+Prove the equivalences:
+
+a) $(A \Rightarrow B) \land (A \Rightarrow C) \equiv A \Rightarrow (B \land C)$.
+
+b) $(A \Rightarrow C) \land (B \Rightarrow C) \equiv (A \lor B) \Rightarrow C$.
+
+<Fragment slot="answer">
+
+Rewrite $X \Rightarrow Y$ as $\neg X \lor Y$. a) $(\neg A \lor B) \land (\neg A \lor C) = \neg A \lor (B \land C)$ by distributivity. b) $(\neg A \lor C) \land (\neg B \lor C) = (\neg A \land \neg B) \lor C = \neg(A \lor B) \lor C$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="7" id="foundations-of-analysis-symbols-020" difficulty="medium">
+
+Simplify $(A \land B) \lor (A \land \neg B) \lor (\neg A \land B)$.
+
+<Fragment slot="answer">
+
+$A \lor B$. The first two terms give $A$, and $A \lor (\neg A \land B) = A \lor B$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="8" id="foundations-of-analysis-symbols-011" difficulty="hard">
+
+The Sheffer stroke is defined by $A \uparrow B = \neg(A \land B)$. Express $\neg A$, $A \land B$, $A \lor B$, and $A \Rightarrow B$ using only this operation.
+
+<Fragment slot="answer">
+
+$\neg A = A \uparrow A$; $A \land B = (A \uparrow B) \uparrow (A \uparrow B)$; $A \lor B = (A \uparrow A) \uparrow (B \uparrow B)$; $A \Rightarrow B = A \uparrow (B \uparrow B)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="9" id="foundations-of-analysis-symbols-012" difficulty="hard">
+
+a) How many different Boolean functions of $n$ variables are there, that is, how many distinct truth tables with $n$ inputs?
+
+b) Prove that each of them can be written as a formula using only $\neg$, $\land$, and $\lor$.
+
+<Fragment slot="answer">
+
+a) $2^{2^n}$: the table has $2^n$ rows, and there are two choices for the value in each row.
+
+b) For each row in which the function is true, form a conjunction of $n$ variables. Use a variable unnegated if it is true in that row and negated if it is false. This conjunction is true only in its own row. The disjunction of all such conjunctions agrees with the function. The constant false function can be written as $A_1 \land \neg A_1$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="10" id="foundations-of-analysis-symbols-027" difficulty="hard">
+
+Express $A \lor B$ and $A \land B$ in terms of $\neg$ and $\Rightarrow$. Prove that every Boolean function can be written using only $\neg$ and $\Rightarrow$.
+
+<Fragment slot="answer">
+
+$A \lor B = \neg A \Rightarrow B$, $A \land B = \neg(A \Rightarrow \neg B)$. Every function can be written using $\neg$, $\land$, and $\lor$ in disjunctive normal form, and these can be replaced using the identities above.
+
+</Fragment>
+
+</Problem>
+
+## Quantifiers
+
+Theory: Quantifiers, order of quantifiers.
+
+<Problem number="11" id="foundations-of-analysis-symbols-001" difficulty="easy">
+
+Write the following using quantifiers and logical symbols:
+
+a) The equation $x^2 = a$ has a solution for every $a \geqslant 0$.
+
+b) The function $f$ is bounded on $D$.
+
+c) The positive integer $p$ is prime.
+
+<Fragment slot="answer">
+
+a) $\forall a \geqslant 0\ \exists x \in \mathbb{R}\colon x^2 = a$.
+
+b) $\exists M > 0\ \forall x \in D\colon |f(x)| \leqslant M$.
+
+c) $p > 1 \land \forall d \in \mathbb{N}\ \bigl(d \mid p \Rightarrow d = 1 \lor d = p\bigr)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="12" id="foundations-of-analysis-symbols-002" difficulty="easy">
+
+Which statements are true?
+
+a) $\forall x \in \mathbb{R}\ \exists y \in \mathbb{R}\colon x + y = 0$.
+
+b) $\exists y \in \mathbb{R}\ \forall x \in \mathbb{R}\colon x + y = 0$.
+
+c) $\forall x \in \mathbb{N}\ \exists y \in \mathbb{N}\colon y < x$.
+
+d) $\forall x \in \mathbb{R}\ \exists y \in \mathbb{R}\colon y^2 = x$.
+
+<Fragment slot="answer">
+
+a) True: $y = -x$. b) False. c) False: for $x = 1$ there is no such $y$. d) False: for $x = -1$ there is no such $y$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="13" id="foundations-of-analysis-symbols-013" difficulty="easy">
+
+Which statements are true?
+
+a) $\exists x \in \mathbb{R}\colon x^2 < x$.
+
+b) $\forall x \in \mathbb{R}\colon x^2 \geqslant x$.
+
+c) $\forall n \in \mathbb{N}\colon n^2 + n$ is even.
+
+d) $\exists n \in \mathbb{N}\colon n^2 + 1$ is divisible by $3$.
+
+<Fragment slot="answer">
+
+a) True: $x = \dfrac{1}{2}$. b) False. c) True: $n(n + 1)$ is the product of consecutive integers. d) False: a square leaves remainder $0$ or $1$ when divided by $3$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="14" id="foundations-of-analysis-symbols-014" difficulty="easy">
+
+Write the following using quantifiers and logical symbols:
+
+a) The set $A$ is a subset of $B$.
+
+b) The positive integers $a$ and $b$ have a common divisor greater than $1$.
+
+c) The function $f$ is strictly increasing on $I$.
+
+<Fragment slot="answer">
+
+a) $\forall x\,(x \in A \Rightarrow x \in B)$.
+
+b) $\exists d \in \mathbb{N}\,(d > 1 \land d \mid a \land d \mid b)$.
+
+c) $\forall x_1, x_2 \in I\,(x_1 < x_2 \Rightarrow f(x_1) < f(x_2))$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="15" id="foundations-of-analysis-symbols-008" difficulty="medium">
+
+Using only the quantifiers $\forall$ and $\exists$, logical connectives, and the symbol $=$, express the following:
+
+a) There is exactly one $x$ for which $P(x)$ holds.
+
+b) There are exactly two such $x$.
+
+<Fragment slot="answer">
+
+a) $\exists x\,\bigl(P(x) \land \forall y\,(P(y) \Rightarrow y = x)\bigr)$.
+
+b) $\exists x\,\exists y\,\bigl(x \neq y \land P(x) \land P(y) \land \forall z\,(P(z) \Rightarrow z = x \lor z = y)\bigr)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="16" id="foundations-of-analysis-symbols-023" difficulty="medium">
+
+Are the following statements equivalent?
+
+a) $\exists x\,\bigl(P(x) \land Q(x)\bigr)$ and $\exists x\, P(x) \land \exists x\, Q(x)$.
+
+b) $\forall x\,\bigl(P(x) \lor Q(x)\bigr)$ and $\forall x\, P(x) \lor \forall x\, Q(x)$.
+
+<Fragment slot="answer">
+
+No in both cases. Only the implication from left to right in a) and the implication from right to left in b) hold. For a counterexample on $\mathbb{Z}$, let $P(x)$ mean “$x$ is even” and $Q(x)$ mean “$x$ is odd.”
+
+</Fragment>
+
+</Problem>
+
+<Problem number="17" id="foundations-of-analysis-symbols-010" difficulty="hard">
+
+Compare the statements
+
+$$
+\begin{aligned}
+&\text{(a)}\ \ \forall \varepsilon > 0\ \exists \delta > 0\ \forall x\colon \\
+&\qquad |x - a| < \delta \Rightarrow |f(x) - f(a)| < \varepsilon, \\[1mm]
+&\text{(b)}\ \ \exists \delta > 0\ \forall \varepsilon > 0\ \forall x\colon \\
+&\qquad |x - a| < \delta \Rightarrow |f(x) - f(a)| < \varepsilon.
+\end{aligned}
+$$
+
+Describe all functions for which (b) holds and give an example of a function for which (a) holds but (b) fails.
+
+<Fragment slot="answer">
+
+Statement (a) defines continuity of $f$ at $a$. Statement (b) means $f$ is constant on some interval $(a - \delta;\, a + \delta)$: the number $|f(x) - f(a)|$ is smaller than every positive number and thus equals zero. For example, $f(x) = x$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="18" id="foundations-of-analysis-symbols-025" difficulty="hard">
+
+Let $f\colon \mathbb{R} \to \mathbb{R}$. Compare $\forall x\ \exists M\colon f(x) < M$ and $\exists M\ \forall x\colon f(x) < M$. Which holds for every function?
+
+<Fragment slot="answer">
+
+The first always holds: take $M = f(x) + 1$. The second says that the function is bounded above, and is false for $f(x) = x$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="19" id="foundations-of-analysis-symbols-029" difficulty="hard">
+
+Use quantifiers to state that the sequence $(a_n)$ has a limit, and prove that the limit is unique.
+
+<Fragment slot="answer">
+
+$\exists a\ \forall \varepsilon > 0\ \exists N\ \forall n > N\colon |a_n - a| < \varepsilon$. If $a$ and $b \neq a$ are limits, choose $\varepsilon = \dfrac{|a - b|}{2}$. For sufficiently large $n$ both bounds hold, hence $|a - b| \leqslant |a_n - a| + |a_n - b| < |a - b|$, a contradiction.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="20" id="foundations-of-analysis-symbols-030" difficulty="hard">
+
+A function $f$ is **uniformly continuous** on $\mathbb{R}$ if
+
+$$
+\begin{gathered}
+\forall \varepsilon > 0\ \exists \delta > 0\ \forall x, y\colon \\
+|x - y| < \delta \Rightarrow |f(x) - f(y)| < \varepsilon.
+\end{gathered}
+$$
+
+Write the negation of this statement and prove that $f(x) = x^2$ is not uniformly continuous on $\mathbb{R}$.
+
+<Fragment slot="answer">
+
+Negation: $\exists \varepsilon > 0\ \forall \delta > 0\ \exists x, y\colon |x - y| < \delta \land |f(x) - f(y)| \geqslant \varepsilon$. For $x^2$ take $\varepsilon = 1$, $x = \dfrac{1}{\delta}$, and $y = x + \dfrac{\delta}{2}$. Then $y^2 - x^2 = \dfrac{\delta}{2}(x + y) > \dfrac{\delta}{2} \cdot \dfrac{2}{\delta} = 1$.
+
+</Fragment>
+
+</Problem>
+
+## Negating statements
+
+Theory: Negating statements.
+
+<Problem number="21" id="foundations-of-analysis-symbols-003" difficulty="easy">
+
+The number $a$ is the limit of the sequence $(a_n)$ if
+
+$$
+\forall \varepsilon > 0\ \exists N \in \mathbb{N}\ \forall n > N\colon |a_n - a| < \varepsilon.
+$$
+
+Use symbols to say that $a$ is **not** the limit of the sequence $(a_n)$ without using the negation symbol.
+
+<Fragment slot="answer">
+
+$\exists \varepsilon > 0\ \forall N \in \mathbb{N}\ \exists n > N\colon |a_n - a| \geqslant \varepsilon$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="22" id="foundations-of-analysis-symbols-016" difficulty="easy">
+
+State the negation of “every student in the group passed at least one exam” in words and in symbols.
+
+<Fragment slot="answer">
+
+“There is a student who passed no exams”: $\exists s\ \forall e\colon \neg S(s, e)$, where $S(s, e)$ means “student $s$ passed exam $e$.”
+
+</Fragment>
+
+</Problem>
+
+<Problem number="23" id="foundations-of-analysis-symbols-007" difficulty="medium">
+
+A function $f$ is periodic if $\exists T \neq 0\ \forall x \in D(f)\colon x + T \in D(f) \land x - T \in D(f) \land f(x + T) = f(x)$. Use symbols to say that $f$ is not periodic without using the negation symbol.
+
+<Fragment slot="answer">
+
+$\forall T \neq 0\ \exists x \in D(f)\colon x + T \notin D(f) \lor x - T \notin D(f) \lor f(x + T) \neq f(x)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="24" id="foundations-of-analysis-symbols-022" difficulty="medium">
+
+Use quantifiers to say that $f$ attains a maximum on $D$, and give the negation of that statement.
+
+<Fragment slot="answer">
+
+$\exists x_0 \in D\ \forall x \in D\colon f(x) \leqslant f(x_0)$. Negation: $\forall x_0 \in D\ \exists x \in D\colon f(x) > f(x_0)$.
+
+</Fragment>
+
+</Problem>
+
+## Logic puzzles
+
+Theory: Propositions.
+
+<Problem number="25" id="foundations-of-analysis-symbols-006" difficulty="medium">
+
+On an island, knights always tell the truth and knaves always lie. An inhabitant $A$ says, “If I am a knight, then $B$ is a knight too.” Which are $A$ and $B$?
+
+<Fragment slot="answer">
+
+Both are knights. If $A$ were a knave, the statement would be false. But an implication is false only if its premise is true, that is, if $A$ is a knight. Therefore $A$ is a knight and the statement is true, so $B$ is a knight as well.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="26" id="foundations-of-analysis-symbols-021" difficulty="medium">
+
+Anya, Borya, and Vika are deciding whether to go to the movies. If Anya goes, Borya goes. Borya and Vika will not both go. At least one of the girls will go. Vika will go only if Anya goes. Who will go to the movies?
+
+<Fragment slot="answer">
+
+Anya and Borya. The conditions are $A \Rightarrow B$, $\neg(B \land C)$, $A \lor C$, and $C \Rightarrow A$. If $A$ is false, $C$ is true, but then $C \Rightarrow A$, a contradiction. Thus $A$ and $B$ are true, so $C$ is false.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="27" id="foundations-of-analysis-symbols-024" difficulty="medium">
+
+There are $10$ inhabitants of the island of knights and knaves seated around a circular table. Each says, “The person on my right is a knave.” How many knaves are at the table?
+
+<Fragment slot="answer">
+
+$5$. To the right of a knight sits a knave, and to the right of a knave sits a knight. Thus knights and knaves alternate.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="28" id="foundations-of-analysis-symbols-009" difficulty="hard">
+
+Three inhabitants of the island of knights and knaves make statements. $A$: “Exactly one of us is a knave.” $B$: “Exactly two of us are knaves.” $C$: “All three of us are knaves.” Who is a knight and who is a knave?
+
+<Fragment slot="answer">
+
+$B$ is a knight, and $A$ and $C$ are knaves. If $C$ were a knight, his own statement would make him a knave, so $C$ is a knave. The number of knaves is one, two, or three. Three is impossible because $C$ would have spoken the truth. With exactly one knave ($C$), $B$ would be lying. This leaves two knaves, $A$ and $C$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="29" id="foundations-of-analysis-symbols-026" difficulty="hard">
+
+Could an inhabitant of the island of knights and knaves say a) “I am a knave or $2 + 2 = 5$” or b) “I am a knave and $2 + 2 = 5$”?
+
+<Fragment slot="answer">
+
+a) No. The statement is equivalent to “I am a knave.” A knight cannot say this, and for a knave it would be true. b) Yes, a knave could say it. The statement is false because $2 + 2 \neq 5$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="30" id="foundations-of-analysis-symbols-028" difficulty="hard">
+
+Prove that there is no $x$ such that $\forall y\,\bigl(R(x, y) \Leftrightarrow \neg R(y, y)\bigr)$, regardless of the relation $R$. How does this relate to the barber paradox: “The barber shaves exactly those people who do not shave themselves”?
+
+<Fragment slot="answer">
+
+Substitute $y = x$: we get $R(x, x) \Leftrightarrow \neg R(x, x)$, a contradiction. If $R(x, y)$ means “$x$ shaves $y$,” the barber would be such a $x$, so no such barber exists. This is also the reasoning behind Russell's paradox.
+
+</Fragment>
+
+</Problem>

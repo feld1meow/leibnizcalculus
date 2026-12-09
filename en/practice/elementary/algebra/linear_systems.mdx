@@ -1,0 +1,466 @@
+---
+title: Methods for solving systems of linear equations
+description: "Three levels of linear-system problems with answers, covering cyclic systems, substitution, systems with a parameter, Gaussian elimination, word problems, and magic squares."
+lastUpdated: 2026-11-28
+---
+
+import Aside from "@/components/user-components/Aside.astro";
+import Problem from "~/components/user-components/Problem.astro";
+
+<Aside type="tip">
+  Before solving the problems, review Methods for solving systems of linear equations.
+
+</Aside>
+
+Problems are grouped by topic and arranged in increasing order of difficulty within each group.
+
+## Substitution, elimination, and changes of variables
+
+Theory: Substitution and elimination.
+
+<Problem number="1" id="algebra-linear-systems-014" difficulty="easy">
+
+Solve the system:
+
+$$
+\begin{cases}
+x_1 + x_2 = 1, \\
+x_2 + x_3 = 2, \\
+x_3 + x_4 = 3, \\
+x_4 + x_5 = 4, \\
+x_5 + x_1 = 5.
+\end{cases}
+$$
+
+<Fragment slot="answer">
+
+$\left(\dfrac{3}{2};\, -\dfrac{1}{2};\, \dfrac{5}{2};\, \dfrac{1}{2};\, \dfrac{7}{2}\right)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="2" id="algebra-linear-systems-011" difficulty="easy">
+
+Solve the system: $\begin{cases} \dfrac{6}{x + y} + \dfrac{5}{x - y} = 7, \\[2mm] \dfrac{3}{x + y} - \dfrac{2}{x - y} = -1. \end{cases}$
+
+<Fragment slot="answer">$(2;\, 1)$.</Fragment>
+
+</Problem>
+
+<Problem number="3" id="algebra-linear-systems-026" difficulty="easy">
+
+Find the area of the triangle bounded by the lines $x + y = 4$ and $x - y = 2$ and the vertical axis.
+
+<Fragment slot="answer">$9$.</Fragment>
+
+</Problem>
+
+## Gaussian elimination and systems in several variables
+
+Theory: Gaussian elimination.
+
+<Problem number="4" id="algebra-linear-systems-025" difficulty="easy">
+
+Solve the system using Gaussian elimination:
+
+$$
+\begin{cases}
+2x - y + 3z = 9, \\
+x + 2y - z = 2, \\
+3x + y + z = 8.
+\end{cases}
+$$
+
+<Fragment slot="answer">$(1;\, 2;\, 3)$.</Fragment>
+
+</Problem>
+
+<Problem number="5" id="algebra-linear-systems-034" difficulty="medium">
+
+Solve the system:
+
+$$
+\begin{cases}
+x_1 + 2x_2 + 3x_3 + 4x_4 = 30, \\
+4x_1 + x_2 + 2x_3 + 3x_4 = 24, \\
+3x_1 + 4x_2 + x_3 + 2x_4 = 22, \\
+2x_1 + 3x_2 + 4x_3 + x_4 = 24.
+\end{cases}
+$$
+
+<Fragment slot="answer">
+
+$(1;\, 2;\, 3;\, 4)$. Add all the equations to obtain $x_1 + x_2 + x_3 + x_4 = 10$. Subtract consecutive equations to determine each unknown.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="6" id="algebra-linear-systems-020" difficulty="hard">
+
+The numbers $x_1, x_2, \ldots, x_{100}$ are arranged in a circle.
+
+a) Each number equals the arithmetic mean of its two neighbors. Prove that all the numbers are equal.
+
+b) Can each number exceed the arithmetic mean of its two neighbors by $1$?
+
+<Fragment slot="answer">
+
+a) Let $x_k$ be the largest number. It equals the arithmetic mean of its neighbors, neither of which exceeds $x_k$. Hence both neighbors equal $x_k$. Repeating the argument around the circle shows that all the numbers are equal.
+
+b) No. Sum the equations $2x_k = x_{k-1} + x_{k+1} + 2$ over all $k$. If $S$ denotes the sum of all the numbers, then $2S = 2S + 200$, a contradiction.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="7" id="algebra-linear-systems-021" difficulty="hard">
+
+Solve the system of $n$ equations
+
+$$
+\begin{cases}
+x_1 + x_2 + x_3 = 0, \\
+x_2 + x_3 + x_4 = 0, \\
+\ldots \\
+x_{n-1} + x_n + x_1 = 0, \\
+x_n + x_1 + x_2 = 0
+\end{cases}
+$$
+
+for a) $n = 100$ and b) $n = 99$.
+
+<Fragment slot="answer">
+
+Subtract consecutive equations to obtain $x_k = x_{k+3}$, with indices taken cyclically.
+
+a) All the unknowns satisfy $x_k = 0$. Since $100$ is not divisible by $3$, taking steps of size $3$ visits every index. Hence all the numbers are equal and $3x_1 = 0$.
+
+b) $x_{3k+1} = s$, $x_{3k+2} = t$, and $x_{3k+3} = -s - t$ for $k = 0, 1, \ldots, 32$, where $s$ and $t$ are arbitrary.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="8" id="algebra-linear-systems-022" difficulty="hard">
+
+Nine numbers are entered in the cells of a $3 \times 3$ square so that every row, every column, and both diagonals have the same sum $S$.
+
+a) Prove that the number in the center is $\dfrac{S}{3}$.
+
+b) How many such squares can be filled with the numbers $1, 2, \ldots, 9$, using each number exactly once?
+
+<Fragment slot="answer">
+
+a) Add the sums for the middle row, middle column, and two diagonals. The center number $c$ is counted four times and every other number once, so $4S = 3S + 3c$, giving $c = \dfrac{S}{3}$.
+
+b) $8$. Here $S = 15$, the center is $5$, and all such squares are rotations or reflections of a single square.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="9" id="algebra-linear-systems-037" difficulty="hard">
+
+Solve the system:
+
+$$
+\begin{cases}
+x_1 + 2x_2 + 2x_3 + 2x_4 + 2x_5 = 1, \\
+x_1 + 3x_2 + 4x_3 + 4x_4 + 4x_5 = 2, \\
+x_1 + 3x_2 + 5x_3 + 6x_4 + 6x_5 = 3, \\
+x_1 + 3x_2 + 5x_3 + 7x_4 + 8x_5 = 4, \\
+x_1 + 3x_2 + 5x_3 + 7x_4 + 9x_5 = 5.
+\end{cases}
+$$
+
+<Fragment slot="answer">
+
+$(1;\, -1;\, 1;\, -1;\, 1)$. Starting with the second equation, subtract the preceding equation from each equation to obtain $x_2 + 2(x_3 + x_4 + x_5) = 1$, $x_3 + 2(x_4 + x_5) = 1$, $x_4 + 2x_5 = 1$, and $x_5 = 1$. Solve them starting from the last one.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="10" id="algebra-linear-systems-040" difficulty="hard">
+
+The coefficients of the system
+
+$$
+\begin{cases}
+a_{11} x + a_{12} y + a_{13} z = 0, \\
+a_{21} x + a_{22} y + a_{23} z = 0, \\
+a_{31} x + a_{32} y + a_{33} z = 0
+\end{cases}
+$$
+
+are such that the entries on the main diagonal are positive, the remaining entries are negative, and the coefficients of each equation have a positive sum. Prove that its only solution is $x = y = z = 0$.
+
+<Fragment slot="answer">
+
+Suppose $(x;\, y;\, z)$ is a nonzero solution. Reversing the signs of all the unknowns if necessary, we may assume that $x$ has the largest absolute value and that $x > 0$. Then $y \leqslant x$ and $z \leqslant x$. Since $a_{12} < 0$ and $a_{13} < 0$, we obtain $0 = a_{11}x + a_{12}y + a_{13}z \geqslant (a_{11} + a_{12} + a_{13})\,x > 0$, a contradiction.
+
+</Fragment>
+
+</Problem>
+
+## Number of solutions and systems with a parameter
+
+Theory: The theorem on the number of solutions, Cramer’s rule.
+
+<Problem number="11" id="algebra-linear-systems-013" difficulty="easy">
+
+For which values of the parameter $a$ does the system $\begin{cases} ax + y = a^2, \\ x + ay = 1 \end{cases}$ have infinitely many solutions?
+
+<Fragment slot="answer">$a = 1$.</Fragment>
+
+</Problem>
+
+<Problem number="12" id="algebra-linear-systems-024" difficulty="easy">
+
+For which values of the parameter $a$ does the system $\begin{cases} x + ay = 1, \\ ax + y = 2 \end{cases}$ have no solutions?
+
+<Fragment slot="answer">$a = \pm 1$.</Fragment>
+
+</Problem>
+
+<Problem number="13" id="algebra-linear-systems-016" difficulty="medium">
+
+Analyze the system for all values of the parameter $a$:
+
+$$
+\begin{cases}
+(a + 1)x + 8y = 4a, \\
+ax + (a + 3)y = 3a - 1.
+\end{cases}
+$$
+
+For which values of $a$ does it have one solution (find it), infinitely many solutions, or no solutions?
+
+<Fragment slot="answer">
+
+For $a \neq 1$ and $a \neq 3$, the unique solution is $\left(\dfrac{4(a - 2)}{a - 3};\, \dfrac{1 - a}{a - 3}\right)$. For $a = 1$, there are infinitely many solutions: $x = 2 - 4y$, with $y$ arbitrary. For $a = 3$, there are no solutions.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="14" id="algebra-linear-systems-017" difficulty="medium">
+
+Analyze the system for all values of the parameter $a$:
+
+$$
+\begin{cases}
+x + y + az = 1, \\
+x + ay + z = 1, \\
+ax + y + z = 1.
+\end{cases}
+$$
+
+<Fragment slot="answer">
+
+For $a \neq 1$ and $a \neq -2$, the unique solution is $x = y = z = \dfrac{1}{a + 2}$. For $a = 1$, there are infinitely many solutions: all triples satisfying $x + y + z = 1$. For $a = -2$, there are no solutions.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="15" id="algebra-linear-systems-019" difficulty="medium">
+
+For which values of the parameter $a$ does the system $\begin{cases} ax + y = 2, \\ x + ay = 2 \end{cases}$ have a unique solution that is a pair of integers?
+
+<Fragment slot="answer">$a \in \{-3;\, -2;\, 0\}$.</Fragment>
+
+</Problem>
+
+<Problem number="16" id="algebra-linear-systems-032" difficulty="medium">
+
+For which values of the parameter $a$ does the system $\begin{cases} x + y = 2, \\ ax - y = 1 \end{cases}$ have a solution satisfying $x > 0$ and $y > 0$?
+
+<Fragment slot="answer">
+
+$a > \dfrac{1}{2}$. For $a \neq -1$, the solution is $x = \dfrac{3}{a + 1}$ and $y = \dfrac{2a - 1}{a + 1}$. For $a = -1$, there are no solutions.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="17" id="algebra-linear-systems-035" difficulty="medium">
+
+Analyze the system for all values of the parameter $a$:
+
+$$
+\begin{cases}
+x + y + z = 1, \\
+x + 2y + az = 2, \\
+x + 4y + a^2 z = 4.
+\end{cases}
+$$
+
+<Fragment slot="answer">
+
+For $a \neq 1$ and $a \neq 2$, the unique solution is $(0;\, 1;\, 0)$. For $a = 1$, there are infinitely many solutions: $y = 1$ and $x = -z$. For $a = 2$, there are infinitely many solutions: $x = 0$ and $y + z = 1$. The determinant of the coefficient matrix is $(a - 1)(a - 2)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="18" id="algebra-linear-systems-023" difficulty="hard">
+
+Find all values of $a$ such that, for every value of $b$, there is a $c$ for which the system
+
+$$
+\begin{cases}
+2x + by = ac^2 + c, \\
+bx + 2y = c - 1
+\end{cases}
+$$
+
+has at least one solution.
+
+<Fragment slot="answer">
+
+$-1 \leqslant a < 0$. For $b \neq \pm 2$, the determinant $4 - b^2$ is nonzero, so a solution exists for every $c$. For $b = 2$, the system is consistent only if $ac^2 = -1$, which is possible only when $a < 0$. For $b = -2$, the equation $ac^2 + 2c - 1 = 0$ must have a root, so $a \geqslant -1$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="19" id="algebra-linear-systems-036" difficulty="hard">
+
+Suppose the system $\begin{cases} a_1 x + b_1 y = c_1, \\ a_2 x + b_2 y = c_2 \end{cases}$ satisfies $\Delta = \Delta_x = \Delta_y = 0$. Prove that if at least one of the coefficients $a_1, b_1, a_2, b_2$ is nonzero, the system has infinitely many solutions. Does the conclusion hold without this last condition?
+
+<Fragment slot="answer">
+
+Suppose, for example, that $a_1 \neq 0$ and $k = \dfrac{a_2}{a_1}$. From $\Delta = 0$ we get $b_2 = k b_1$, and from $\Delta_y = a_1 c_2 - a_2 c_1 = 0$ we get $c_2 = k c_1$. Hence the second equation is the first multiplied by $k$, and the first equation has infinitely many solutions. Without the condition, the claim is false: the system $0x + 0y = 1$, $0x + 0y = 0$ has all three determinants equal to zero but has no solutions.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="20" id="algebra-linear-systems-039" difficulty="hard">
+
+The coefficients of the system $\begin{cases} a_1 x + b_1 y = c_1, \\ a_2 x + b_2 y = c_2 \end{cases}$ are integers. Prove that its solution is integral for every integer pair $c_1$ and $c_2$ if and only if $\Delta = \pm 1$.
+
+<Fragment slot="answer">
+
+If $\Delta = \pm 1$, Cramer’s rule gives integers $x = \pm\Delta_x$ and $y = \pm\Delta_y$. Conversely, the solutions for $(c_1, c_2) = (1, 0)$ and $(0, 1)$ form the columns of the inverse of the coefficient matrix. Its entries are integers, so its determinant $\dfrac{1}{\Delta}$ is an integer. Therefore $\Delta = \pm 1$.
+
+</Fragment>
+
+</Problem>
+
+## Word problems
+
+Theory: Stages of modeling.
+
+<Problem number="21" id="algebra-linear-systems-015" difficulty="easy">
+
+Two pipes working together fill a pool in $6$ hours. The pool also fills if the first pipe alone runs for $4$ hours and then the second alone runs for $9$ hours. How many hours would each pipe take to fill the pool on its own?
+
+<Fragment slot="answer">
+  The first takes $10$ hours, and the second takes $15$ hours.
+</Fragment>
+
+</Problem>
+
+<Problem number="22" id="algebra-linear-systems-027" difficulty="easy">
+
+Dividing a two-digit number by the sum of its digits gives quotient $4$ and remainder $3$. Reversing the digits and dividing by their sum gives quotient $6$ and remainder $5$. Find the number.
+
+<Fragment slot="answer">$35$.</Fragment>
+
+</Problem>
+
+<Problem number="23" id="algebra-linear-systems-028" difficulty="easy">
+
+A boat travels $40$ km downstream and $32$ km upstream in $4$ hours. It also travels $60$ km downstream and $16$ km upstream in $4$ hours. Find the boat’s speed in still water and the speed of the current.
+
+<Fragment slot="answer">
+
+$18$ km/h and $2$ km/h. A useful substitution is $u = \dfrac{1}{v + c}$, $w = \dfrac{1}{v - c}$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="24" id="algebra-linear-systems-029" difficulty="easy">
+
+Mixing the $30\%$ and $60\%$ acid solutions and adding $10$ kg of pure water gives the $36\%$ acid solution. If $10$ kg of water were replaced with $10$ kg of the $50\%$ solution of the same acid, the result would be the $41\%$ solution. How many kilograms of the $30\%$ solution were used?
+
+<Fragment slot="answer">$60$ kg.</Fragment>
+
+</Problem>
+
+<Problem number="25" id="algebra-linear-systems-018" difficulty="medium">
+
+Three pencils, seven notebooks, and a pen cost $315$ rubles. Four pencils, ten notebooks, and a pen cost $420$ rubles. How much do one pencil, one notebook, and one pen cost together?
+
+<Fragment slot="answer">
+
+$105$ rubles. The individual prices are undetermined, but their sum is determined: $x + y + z = 3(3x + 7y + z) - 2(4x + 10y + z) = 3 \cdot 315 - 2 \cdot 420$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="26" id="algebra-linear-systems-030" difficulty="medium">
+
+The first and second pumps together fill a pool in $12$ hours, the second and third in $15$ hours, and the first and third in $20$ hours. How long do all three pumps take together? How long does each pump take by itself?
+
+<Fragment slot="answer">
+
+Together they take $10$ hours. The first takes $30$, the second $20$, and the third $60$ hours. Add the three equations for the rates.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="27" id="algebra-linear-systems-031" difficulty="medium">
+
+Adding the ages of each group of nine out of ten people gives $82$, $83$, $84$, $85$, $87$, $89$, $90$, $90$, $91$, and $92$. Find all ten ages.
+
+<Fragment slot="answer">
+
+$5$, $6$, $7$, $7$, $8$, $10$, $12$, $13$, $14$, $15$. Each age occurs in exactly nine sums, so the sum of all the ages is $\dfrac{873}{9} = 97$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="28" id="algebra-linear-systems-033" difficulty="medium">
+
+For $50$ rubles, someone bought $20$ stamps priced at $1$, $2$, and $4$ rubles, with at least one stamp of each price. How many stamps of each price could they have bought?
+
+<Fragment slot="answer">
+
+There are four possibilities (for the $1$-, $2$-, and $4$-ruble stamps, respectively): $(2;\, 12;\, 6)$, $(4;\, 9;\, 7)$, $(6;\, 6;\, 8)$, and $(8;\, 3;\, 9)$. The system $x + y + z = 20$, $x + 2y + 4z = 50$ gives $y = 30 - 3z$ and $x = 2z - 10$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="29" id="algebra-linear-systems-038" difficulty="hard">
+
+There are five weights. The sums of their masses in pairs, in grams, are $110$, $112$, $113$, $114$, $115$, $116$, $117$, $118$, $120$, and $121$. Find the mass of each weight.
+
+<Fragment slot="answer">
+
+$54$, $56$, $58$, $59$, and $62$ g. Each weight appears in four sums, so the total mass is $\dfrac{1156}{4} = 289$. The two smallest sums are $a + b$ and $a + c$, and the two largest are $c + e$ and $d + e$, where $a < b < c < d < e$. It follows that $c = 289 - 110 - 121 = 58$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="30" id="algebra-linear-systems-041" difficulty="hard">
+
+There are $13$ weights whose masses are integers. Removing any one of them leaves $12$ weights that can be divided between two balance pans, with $6$ weights on each pan, so that the scale balances. Prove that all the weights have the same mass.
+
+<Fragment slot="answer">
+
+The condition is preserved if we subtract the same number from every mass, or if all masses are even and we divide them by $2$. Subtract the smallest mass so that one weight has mass $0$. The total mass minus any one mass is even, so all masses have the same parity and are therefore even. Repeatedly divide by $2$. If any mass is nonzero this cannot continue indefinitely, a contradiction. Thus all the masses are zero after subtraction.
+
+</Fragment>
+
+</Problem>

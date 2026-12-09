@@ -1,0 +1,417 @@
+---
+title: Methods for solving absolute value equations
+description: "Three levels of absolute value equations with answers, covering equal absolute values, sums of distances, nested absolute values, absolute value properties, radicals, and equations with a parameter."
+lastUpdated: 2026-11-28
+---
+
+import Aside from "@/components/user-components/Aside.astro";
+import Problem from "~/components/user-components/Problem.astro";
+
+<Aside type="tip">
+  Before solving the problems, review Methods for solving absolute value equations.
+
+</Aside>
+
+Problems are grouped by topic and arranged in increasing order of difficulty within each group.
+
+## Absolute value equal to a number, an expression, or another absolute value
+
+Theory: Absolute value equal to a number, Equality of two absolute values, Absolute value equal to an expression.
+
+<Problem number="1" id="algebra-absolute-value-equations-001" difficulty="easy">
+
+Solve the equation $|x^2 - 5x + 4| = |x^2 - 4|$.
+
+<Fragment slot="answer">
+
+$0$; $\dfrac{8}{5}$; $\dfrac{5}{2}$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="2" id="algebra-absolute-value-equations-003" difficulty="easy">
+
+Solve the equation $x|x| - 4x + 3 = 0$.
+
+<Fragment slot="answer">
+
+$-2 - \sqrt{7}$; $1$; $3$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="3" id="algebra-absolute-value-equations-014" difficulty="easy">
+
+Solve the equation $|x^2 - 2x| = x$.
+
+<Fragment slot="answer">$0$; $1$; $3$.</Fragment>
+
+</Problem>
+
+<Problem number="4" id="algebra-absolute-value-equations-016" difficulty="easy">
+
+Solve the equation $|x^2 - 4x| = 4$.
+
+<Fragment slot="answer">
+
+$2$; $2 \pm 2\sqrt{2}$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="5" id="algebra-absolute-value-equations-007" difficulty="medium">
+
+Solve the equation
+
+$$
+\frac{|x - 2|}{|x - 1| - 1} = 1.
+$$
+
+<Fragment slot="answer">
+
+$(2;\, +\infty)$. The equation is equivalent to $|x - 1| - |x - 2| = 1$ provided $|x - 1| \neq 1$. The difference between the distances from $x$ to $1$ and $2$ equals $1$ when $x \geqslant 2$, and the denominator rules out $x = 2$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="6" id="algebra-absolute-value-equations-021" difficulty="medium">
+
+Solve the equation $|x^2 - 4| = |x| + 2$.
+
+<Fragment slot="answer">
+
+$\pm 1$; $\pm 3$. Replacing $x$ with $-x$ leaves the equation unchanged, so we only need to solve it for $x \geqslant 0$.
+
+</Fragment>
+
+</Problem>
+
+## The interval method
+
+Theory: The interval method.
+
+<Problem number="7" id="algebra-absolute-value-equations-017" difficulty="easy">
+
+Solve the equation $x^2 - 2|x - 1| - 2 = 0$.
+
+<Fragment slot="answer">
+
+$-1 - \sqrt{5}$; $2$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="8" id="algebra-absolute-value-equations-018" difficulty="easy">
+
+Solve the equation $|x - 1| - |x + 2| = 3$.
+
+<Fragment slot="answer">
+
+$(-\infty;\, -2]$. The difference between the distances from $x$ to $1$ and $-2$ is at most $3$ and equals $3$ exactly when $x \leqslant -2$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="9" id="algebra-absolute-value-equations-019" difficulty="medium">
+
+Solve the equation $x^2 + |x - 1| = 1 + |x|$.
+
+<Fragment slot="answer">
+
+$0$; $\sqrt{2}$.
+
+</Fragment>
+
+</Problem>
+
+## Sums of distances
+
+Theory: The geometric method.
+
+<Problem number="10" id="algebra-absolute-value-equations-002" difficulty="easy">
+
+Solve the equations:
+
+a) $|x - 1| + |x - 2| + |x - 3| + |x - 4| = 4$;
+
+b) $|x - 1| + |x - 2| + |x - 3| + |x - 4| = 6$;
+
+c) $|x - 1| + |x - 2| + |x - 3| + |x - 4| = 3$.
+
+<Fragment slot="answer">a) $[2;\, 3]$; b) $1$; $4$; c) no solutions.</Fragment>
+
+</Problem>
+
+<Problem number="11" id="algebra-absolute-value-equations-013" difficulty="easy">
+
+Solve the equation $|x - 3| + |x + 2| = 7$.
+
+<Fragment slot="answer">$-3$; $4$.</Fragment>
+
+</Problem>
+
+<Problem number="12" id="algebra-absolute-value-equations-006" difficulty="medium">
+
+Find the minimum value of $|x - 1| + |x - 2| + \ldots + |x - 100|$ and all $x$ for which it is attained.
+
+<Fragment slot="answer">$2500$ at $x \in [50;\, 51]$.</Fragment>
+
+</Problem>
+
+<Problem number="13" id="algebra-absolute-value-equations-030" difficulty="hard">
+
+Find the minimum value of the function
+
+$$
+\begin{gathered}
+f(x) = |x - 1| + |2x - 1| + {} \\
+{} + |3x - 1| + \ldots + |100x - 1|.
+\end{gathered}
+$$
+
+<Fragment slot="answer">
+
+$\dfrac{2920}{71}$, attained at $x = \dfrac{1}{71}$. The term $|kx - 1| = k\left|x - \dfrac{1}{k}\right|$ is the distance to $\dfrac{1}{k}$ weighted by $k$. The minimum occurs at the weighted median, where the total weight is split in half: $71 + 72 + \ldots + 100 \geqslant 2525$, while $72 + \ldots + 100 < 2525$.
+
+</Fragment>
+
+</Problem>
+
+## Properties of absolute value
+
+Theory: Using the properties of absolute value.
+
+<Problem number="14" id="algebra-absolute-value-equations-015" difficulty="easy">
+
+Solve the equation $|3x - 5| = 5 - 3x$.
+
+<Fragment slot="answer">
+
+$\left(-\infty;\, \dfrac{5}{3}\right]$. The equality $|a| = -a$ holds if and only if $a \leqslant 0$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="15" id="algebra-absolute-value-equations-005" difficulty="medium">
+
+Solve the equation $|x^2 - 4| + |x^2 - 9| = 5$.
+
+<Fragment slot="answer">
+
+$[-3;\, -2] \cup [2;\, 3]$. Since $(x^2 - 4) - (x^2 - 9) = 5$, the equation has the form $|a| + |b| = |a - b|$, which holds if and only if $ab \leqslant 0$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="16" id="algebra-absolute-value-equations-022" difficulty="medium">
+
+Solve the equation $|2x + 1| - |x - 3| = |x + 4|$.
+
+<Fragment slot="answer">
+
+$(-\infty;\, -4] \cup [3;\, +\infty)$. Since $2x + 1 = (x + 4) + (x - 3)$, the equation has the form $|u + v| = |u| + |v|$, which holds if and only if $uv \geqslant 0$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="17" id="algebra-absolute-value-equations-023" difficulty="medium">
+
+Solve the equation $|x^2 - 3x + 2| + |x^2 - 5x + 6| = 2x - 4$.
+
+<Fragment slot="answer">
+
+$[2;\, 3]$. The right-hand side equals $(x^2 - 3x + 2) - (x^2 - 5x + 6)$, and $|a| + |b| = a - b$ if and only if $a \geqslant 0$ and $b \leqslant 0$.
+
+</Fragment>
+
+</Problem>
+
+## Substitution and nested absolute values
+
+Theory: Substitution, Nested absolute values.
+
+<Problem number="18" id="algebra-absolute-value-equations-004" difficulty="easy">
+
+Solve the equation $\bigl|\,\bigl||x| - 3\bigr| - 1\bigr| = 2$.
+
+<Fragment slot="answer">$-6$; $0$; $6$.</Fragment>
+
+</Problem>
+
+<Problem number="19" id="algebra-absolute-value-equations-020" difficulty="medium">
+
+Solve the equation $\bigl|x - |4 - x|\bigr| - 2x = 4$.
+
+<Fragment slot="answer">$0$.</Fragment>
+
+</Problem>
+
+<Problem number="20" id="algebra-absolute-value-equations-009" difficulty="hard">
+
+Solve the equation
+
+$$
+\sqrt{x + 2\sqrt{x - 1}} + \sqrt{x - 2\sqrt{x - 1}} = 2.
+$$
+
+<Fragment slot="answer">
+
+$[1;\, 2]$. The radicands are perfect squares: $x \pm 2\sqrt{x - 1} = \left(\sqrt{x - 1} \pm 1\right)^2$, so the equation becomes $\sqrt{x - 1} + 1 + \left|\sqrt{x - 1} - 1\right| = 2$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="21" id="algebra-absolute-value-equations-012" difficulty="hard">
+
+Let $f_0(x) = |x|$ and $f_k(x) = |f_{k-1}(x) - 1|$ for $k \geqslant 1$. That is,
+
+$$
+f_n(x) = \Bigl|\ldots\bigl|\,\bigl||x| - 1\bigr| - 1\bigr| \ldots - 1\Bigr|
+$$
+
+(one is subtracted $n$ times). How many roots does $f_{2026}(x) = \dfrac{1}{2}$ have?
+
+<Fragment slot="answer">
+
+$4054$. By induction, $f_n(x) = \dfrac{1}{2}$ if and only if $|x|$ is one of the numbers $\dfrac{1}{2}, \dfrac{3}{2}, \ldots, n + \dfrac{1}{2}$. Each of these $n + 1$ values gives two roots, for a total of $2n + 2$.
+
+</Fragment>
+
+</Problem>
+
+## The graphical method and equations with a parameter
+
+Theory: The graphical method.
+
+<Problem number="22" id="algebra-absolute-value-equations-008" difficulty="medium">
+
+For which values of the parameter $a$ does $|x + 3| - 1 = |2x - a|$ have exactly one root?
+
+<Fragment slot="answer">
+
+$a \in \{-8;\, -4\}$. The graph of $y = |2x - a|$ is steeper than the graph of $y = |x + 3| - 1$, so they intersect exactly once only when the vertex $\left(\dfrac{a}{2};\, 0\right)$ of the first graph lies on the second.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="23" id="algebra-absolute-value-equations-024" difficulty="medium">
+
+How many roots does $\bigl|x^2 - 6|x| + 8\bigr| = a$ have for each value of the parameter $a$?
+
+<Fragment slot="answer">
+
+- for $a < 0$, none;
+- for $a = 0$, $4$;
+- for $0 < a < 1$, $8$;
+- for $a = 1$, $6$;
+- for $1 < a < 8$, $4$;
+- for $a = 8$, $3$;
+- for $a > 8$, $2$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="24" id="algebra-absolute-value-equations-010" difficulty="hard">
+
+For which values of the parameter $a$ does $|x + 1| + |x - 2| + |x - a| = 6$ have exactly one root?
+
+<Fragment slot="answer">
+
+$a \in \{-4;\, 5\}$. The left-hand side is the sum of the distances from $x$ to three points. It decreases and then increases, with no constant interval, so there is exactly one root only when its minimum is $6$. This minimum is the distance between the outermost of the points $-1$, $2$, and $a$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="25" id="algebra-absolute-value-equations-011" difficulty="hard">
+
+For which values of the parameter $a$ does $|x^2 - 4x + 3| = ax$ have exactly three roots?
+
+<Fragment slot="answer">
+
+$a = 4 - 2\sqrt{3}$. When $a > 0$, the line $y = ax$ always intersects the outer branches of the graph twice. It intersects the arc $y = -(x^2 - 4x + 3)$ on $[1;\, 3]$ twice when $0 < a < 4 - 2\sqrt{3}$ and once, at tangency, when $a = 4 - 2\sqrt{3}$. When $a \leqslant 0$, there are at most two roots.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="26" id="algebra-absolute-value-equations-025" difficulty="hard">
+
+Solve $|x| + |x - 2a| = 2$ for all values of the parameter $a$.
+
+<Fragment slot="answer">
+
+For $|a| < 1$, $x = a \pm 1$; for $a = 1$, $x \in [0;\, 2]$; for $a = -1$, $x \in [-2;\, 0]$; for $|a| > 1$, there are no roots. The left-hand side is the sum of the distances from $x$ to $0$ and $2a$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="27" id="algebra-absolute-value-equations-026" difficulty="hard">
+
+For which values of the parameter $a$ does $|x - 1| + |x + 1| = ax + 3$ have exactly one root?
+
+<Fragment slot="answer">
+
+$a \in (-\infty;\, -2] \cup [2;\, +\infty)$. The line $y = ax + 3$ passes through $(0;\, 3)$, and the graph of the left-hand side consists of the horizontal segment $y = 2$ on $[-1;\, 1]$ and two rays with slopes $\pm 2$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="28" id="algebra-absolute-value-equations-027" difficulty="hard">
+
+Find the area enclosed by $|x| + |y| + |x + y| = 2$.
+
+<Fragment slot="answer">
+
+$3$. The boundary is a hexagon with vertices $(1;\, 0)$, $(0;\, 1)$, $(-1;\, 1)$, $(-1;\, 0)$, $(0;\, -1)$, and $(1;\, -1)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="29" id="algebra-absolute-value-equations-028" difficulty="hard">
+
+For which values of the parameter $a$ does $a|x + 1| + (1 - a)|x - 1| + 2 = 0$ have exactly two roots?
+
+<Fragment slot="answer">
+
+$a \in (-\infty;\, -1) \cup (2;\, +\infty)$. The left-hand side is piecewise linear with slopes $-1$, $2a - 1$, and $1$ on three intervals. Its values are $4 - 2a$ at $-1$ and $2a + 2$ at $1$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="30" id="algebra-absolute-value-equations-029" difficulty="hard">
+
+Find all values of $a$ for which the equation
+
+$$
+\begin{gathered}
+x^2 - |x - a + 6| = {} \\
+{} = |x + a - 6| - (a - 6)^2
+\end{gathered}
+$$
+
+has exactly one root.
+
+<Fragment slot="answer">
+
+$a \in \{4;\, 8\}$. With $b = a - 6$, the equation becomes $x^2 + b^2 = |x - b| + |x + b|$ and is unchanged by replacing $x$ with $-x$. Its only possible unique root is therefore $x = 0$, which gives $b^2 = 2|b|$. The value $b = 0$ gives three roots, while $b = \pm 2$ gives exactly one.
+
+</Fragment>
+
+</Problem>

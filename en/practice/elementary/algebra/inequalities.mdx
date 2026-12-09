@@ -1,0 +1,447 @@
+---
+title: Inequalities
+description: "Three levels of inequality problems with answers, covering the interval method with repeated roots, absolute values, substitution, inequalities with a parameter, AM–GM, and proofs."
+lastUpdated: 2026-11-28
+---
+
+import Aside from "@/components/user-components/Aside.astro";
+import Problem from "~/components/user-components/Problem.astro";
+
+<Aside type="tip">
+  Before solving the problems, review Inequalities.
+
+</Aside>
+
+Problems are grouped by topic and arranged in increasing order of difficulty within each group.
+
+## Quadratic inequalities
+
+Theory: Quadratic inequalities, Systems and unions of inequalities.
+
+<Problem number="1" id="algebra-inequalities-003" difficulty="easy">
+
+Solve the inequality $(x^2 - x - 1)(x^2 - x - 7) < -5$.
+
+<Fragment slot="answer">$(-2;\, -1) \cup (2;\, 3)$.</Fragment>
+
+</Problem>
+
+<Problem number="2" id="algebra-inequalities-016" difficulty="easy">
+
+Solve the system of inequalities $\begin{cases} x^2 - 5x + 4 \leqslant 0, \\ x^2 - 4 > 0. \end{cases}$
+
+<Fragment slot="answer">$(2;\, 4]$.</Fragment>
+
+</Problem>
+
+<Problem number="3" id="algebra-inequalities-005" difficulty="medium">
+
+For which values of the parameter $a$ does $ax^2 + (a - 1)x + a - 1 < 0$ hold for every $x$?
+
+<Fragment slot="answer">
+
+$a < -\dfrac{1}{3}$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="4" id="algebra-inequalities-021" difficulty="medium">
+
+For which values of the parameter $a$ is every solution of $x^2 - 3x + 2 \leqslant 0$ also a solution of $ax^2 - (3a + 1)x + 3 > 0$?
+
+<Fragment slot="answer">
+
+$a < \dfrac{1}{2}$. Factor the second trinomial: $(ax - 1)(x - 3)$. On $[1;\, 2]$, the factor $x - 3$ is negative, so $ax < 1$ must hold for every $x \in [1;\, 2]$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="5" id="algebra-inequalities-012" difficulty="hard">
+
+For which values of the parameter $a$ does the system of inequalities
+
+$$
+\begin{cases}
+x^2 + 2x + a \leqslant 0, \\
+x^2 - 4x - 6a \leqslant 0
+\end{cases}
+$$
+
+have exactly one solution?
+
+<Fragment slot="answer">
+
+$a \in \{0;\, 1\}$. In the $(x;\, a)$ plane, the system describes the region between the parabolas $a = \dfrac{x^2 - 4x}{6}$ and $a = -x^2 - 2x$. The horizontal line $a = \text{const}$ meets the region in exactly one point only at its highest point $(-1;\, 1)$ or its lowest point $(0;\, 0)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="6" id="algebra-inequalities-028" difficulty="hard">
+
+For which values of the parameter $a$ does $x^2 - (a + 2)x + 2a < 0$ have exactly three integer solutions?
+
+<Fragment slot="answer">
+
+$a \in [-2;\, -1) \cup (5;\, 6]$. The inequality is equivalent to $(x - a)(x - 2) < 0$, whose solutions lie between $a$ and $2$. When $a > 2$, the interval must contain exactly $3$, $4$, and $5$. When $a < 2$, it must contain exactly $1$, $0$, and $-1$.
+
+</Fragment>
+
+</Problem>
+
+## The interval method
+
+Theory: The interval method.
+
+<Problem number="7" id="algebra-inequalities-001" difficulty="easy">
+
+Solve the inequality
+
+$$
+\frac{(x + 3)^2 (x - 1)^3}{(x - 4)(x + 1)^2} \geqslant 0.
+$$
+
+<Fragment slot="answer">
+
+$(-\infty;\, -1) \cup (-1;\, 1] \cup (4;\, +\infty)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="8" id="algebra-inequalities-013" difficulty="easy">
+
+Solve the inequality $x^4 - 5x^2 + 4 \leqslant 0$.
+
+<Fragment slot="answer">$[-2;\, -1] \cup [1;\, 2]$.</Fragment>
+
+</Problem>
+
+<Problem number="9" id="algebra-inequalities-014" difficulty="easy">
+
+Solve the inequality
+
+$$
+\frac{2x - 1}{x + 3} \geqslant 1.
+$$
+
+<Fragment slot="answer">
+
+$(-\infty;\, -3) \cup [4;\, +\infty)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="10" id="algebra-inequalities-007" difficulty="medium">
+
+Solve the inequality for all values of the parameter $a$:
+
+$$
+\frac{(x - a)(x - 2)}{x + 1} \leqslant 0.
+$$
+
+<Fragment slot="answer">
+
+- for $a < -1$: $x \in (-\infty;\, a] \cup (-1;\, 2]$;
+- for $a = -1$: $x \in (-\infty;\, -1) \cup (-1;\, 2]$;
+- for $-1 < a < 2$: $x \in (-\infty;\, -1) \cup [a;\, 2]$;
+- for $a = 2$: $x \in (-\infty;\, -1) \cup \{2\}$;
+- for $a > 2$: $x \in (-\infty;\, -1) \cup [2;\, a]$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="11" id="algebra-inequalities-019" difficulty="medium">
+
+Solve the inequality $(x - 1)(x - 2)^2 (x - 3)^3 (x - 4)^4 \leqslant 0$.
+
+<Fragment slot="answer">
+
+$[1;\, 3] \cup \{4\}$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="12" id="algebra-inequalities-020" difficulty="medium">
+
+Solve the inequality
+
+$$
+\frac{1}{x - 2} + \frac{1}{x - 1} \geqslant \frac{1}{x}.
+$$
+
+<Fragment slot="answer">
+
+$[-\sqrt{2};\, 0) \cup (1;\, \sqrt{2}] \cup (2;\, +\infty)$. Using a common denominator gives $\dfrac{x^2 - 2}{x(x - 1)(x - 2)} \geqslant 0$.
+
+</Fragment>
+
+</Problem>
+
+## Absolute value inequalities
+
+Theory: Absolute value inequalities.
+
+<Problem number="13" id="algebra-inequalities-002" difficulty="easy">
+
+Solve the inequality $|x^2 - 5x| < 6$.
+
+<Fragment slot="answer">$(-1;\, 2) \cup (3;\, 6)$.</Fragment>
+
+</Problem>
+
+<Problem number="14" id="algebra-inequalities-015" difficulty="easy">
+
+Solve the inequality $|2x - 3| > x$.
+
+<Fragment slot="answer">$(-\infty;\, 1) \cup (3;\, +\infty)$.</Fragment>
+
+</Problem>
+
+<Problem number="15" id="algebra-inequalities-006" difficulty="medium">
+
+Solve the inequality $|x^2 - 2x - 3| < 3x - 3$.
+
+<Fragment slot="answer">$(2;\, 5)$.</Fragment>
+
+</Problem>
+
+<Problem number="16" id="algebra-inequalities-009" difficulty="hard">
+
+For which values of the parameter $a$ does $x^2 + 2|x - a| \geqslant a^2$ hold for every $x$?
+
+<Fragment slot="answer">$-1 \leqslant a \leqslant 1$.</Fragment>
+
+</Problem>
+
+## Proving inequalities
+
+Theory: Proving inequalities.
+
+<Problem number="17" id="algebra-inequalities-004" difficulty="easy">
+
+Prove that for any positive numbers $a$, $b$, and $c$,
+
+$$
+(a + b)(b + c)(c + a) \geqslant 8abc.
+$$
+
+<Fragment slot="answer">
+
+By AM–GM, $a + b \geqslant 2\sqrt{ab}$, $b + c \geqslant 2\sqrt{bc}$, and $c + a \geqslant 2\sqrt{ca}$. Multiply the inequalities, whose two sides are positive, to obtain $(a + b)(b + c)(c + a) \geqslant 8\sqrt{a^2 b^2 c^2} = 8abc$. Equality holds when $a = b = c$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="18" id="algebra-inequalities-017" difficulty="easy">
+
+Prove that for any numbers $a$, $b$, and $c$,
+
+$$
+a^2 + b^2 + c^2 + 3 \geqslant 2(a + b + c).
+$$
+
+<Fragment slot="answer">
+
+The inequality is equivalent to $(a - 1)^2 + (b - 1)^2 + (c - 1)^2 \geqslant 0$. Equality holds when $a = b = c = 1$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="19" id="algebra-inequalities-023" difficulty="medium">
+
+Prove that for all positive $a$ and $b$,
+
+$$
+a^3 + b^3 \geqslant a^2 b + ab^2,
+$$
+
+and deduce that $\dfrac{a^3 + b^3}{2} \geqslant \left(\dfrac{a + b}{2}\right)^3$.
+
+<Fragment slot="answer">
+
+The difference $a^3 + b^3 - a^2 b - ab^2 = (a + b)(a - b)^2$ is nonnegative. For the second inequality, multiply it by $8$ to obtain $4a^3 + 4b^3 \geqslant a^3 + b^3 + 3(a^2 b + ab^2)$, which is the first inequality multiplied by $3$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="20" id="algebra-inequalities-010" difficulty="hard">
+
+Prove that for any positive numbers $a$, $b$, and $c$,
+
+$$
+\frac{a}{b + c} + \frac{b}{c + a} + \frac{c}{a + b} \geqslant \frac{3}{2}.
+$$
+
+<Fragment slot="answer">
+
+Add $1$ to each fraction and set $u = b + c$, $v = c + a$, and $w = a + b$. Then $a + b + c = \dfrac{u + v + w}{2}$, and the inequality becomes
+
+$$
+\frac{u + v + w}{2} \left(\frac{1}{u} + \frac{1}{v} + \frac{1}{w}\right) \geqslant \frac{9}{2}.
+$$
+
+This follows from AM–GM: $u + v + w \geqslant 3\sqrt[3]{uvw}$ and $\dfrac{1}{u} + \dfrac{1}{v} + \dfrac{1}{w} \geqslant \dfrac{3}{\sqrt[3]{uvw}}$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="21" id="algebra-inequalities-011" difficulty="hard">
+
+Prove the inequality
+
+$$
+\frac{1}{2} \cdot \frac{3}{4} \cdot \frac{5}{6} \cdot \ldots \cdot \frac{99}{100} < \frac{1}{10}.
+$$
+
+<Fragment slot="answer">
+
+Denote the product by $P$ and consider $Q = \dfrac{2}{3} \cdot \dfrac{4}{5} \cdot \ldots \cdot \dfrac{100}{101}$. Each factor $P$ is less than the corresponding factor $Q$ because $\dfrac{2k - 1}{2k} < \dfrac{2k}{2k + 1}$. Hence $P^2 < PQ = \dfrac{1}{101} < \dfrac{1}{100}$, so $P < \dfrac{1}{10}$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="22" id="algebra-inequalities-025" difficulty="hard">
+
+Positive numbers $a$, $b$, and $c$ satisfy $a + b + c = 1$. Prove that
+
+$$
+\left(\frac{1}{a} - 1\right)\left(\frac{1}{b} - 1\right)\left(\frac{1}{c} - 1\right) \geqslant 8.
+$$
+
+<Fragment slot="answer">
+
+Since $\dfrac{1}{a} - 1 = \dfrac{b + c}{a}$, the inequality becomes $(a + b)(b + c)(c + a) \geqslant 8abc$, which follows from AM–GM.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="23" id="algebra-inequalities-026" difficulty="hard">
+
+Prove that for all positive $a$, $b$, and $c$,
+
+$$
+\frac{a^2}{b} + \frac{b^2}{c} + \frac{c^2}{a} \geqslant a + b + c.
+$$
+
+<Fragment slot="answer">
+
+By AM–GM, $\dfrac{a^2}{b} + b \geqslant 2a$, $\dfrac{b^2}{c} + c \geqslant 2b$, and $\dfrac{c^2}{a} + a \geqslant 2c$. Add these inequalities.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="24" id="algebra-inequalities-027" difficulty="hard">
+
+Prove that for every positive integer $n \geqslant 2$,
+
+$$
+1 + \frac{1}{\sqrt{2}} + \frac{1}{\sqrt{3}} + \ldots + \frac{1}{\sqrt{n}} > \sqrt{n}.
+$$
+
+<Fragment slot="answer">
+
+Each of the $n$ terms is at least $\dfrac{1}{\sqrt{n}}$, and the first term is strictly greater. Therefore the sum is greater than $n \cdot \dfrac{1}{\sqrt{n}} = \sqrt{n}$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="25" id="algebra-inequalities-029" difficulty="hard">
+
+Positive numbers $a$, $b$, and $c$ satisfy $abc = 1$. Prove that $a^2 + b^2 + c^2 \geqslant a + b + c$.
+
+<Fragment slot="answer">
+
+Let $s = a + b + c$. By AM–GM, $s \geqslant 3\sqrt[3]{abc} = 3$. Also $a^2 + b^2 + c^2 \geqslant \dfrac{s^2}{3}$, since the difference is $\dfrac{(a - b)^2 + (b - c)^2 + (c - a)^2}{3}$. Therefore $a^2 + b^2 + c^2 \geqslant \dfrac{s}{3} \cdot s \geqslant s$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="26" id="algebra-inequalities-030" difficulty="hard">
+
+Prove that for every real $x$,
+
+$$
+x^8 - x^5 + x^2 - x + 1 > 0.
+$$
+
+<Fragment slot="answer">
+
+When $x \leqslant 0$, every term except $1$ is nonnegative. When $0 < x < 1$, write the expression as $x^8 + x^2(1 - x^3) + (1 - x) > 0$. When $x \geqslant 1$, write it as $x^5(x^3 - 1) + x(x - 1) + 1 > 0$.
+
+</Fragment>
+
+</Problem>
+
+## Maximum and minimum values
+
+Theory: The arithmetic mean–geometric mean inequality (AM–GM).
+
+<Problem number="27" id="algebra-inequalities-018" difficulty="easy">
+
+Find the minimum of $x + \dfrac{4}{x - 1}$ for $x > 1$.
+
+<Fragment slot="answer">
+
+$5$, attained at $x = 3$. Write the expression as $(x - 1) + \dfrac{4}{x - 1} + 1$ and apply AM–GM.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="28" id="algebra-inequalities-008" difficulty="medium">
+
+Find the minimum of $x^2 + y^2 + z^2$ given that $x + 2y + 3z = 14$.
+
+<Fragment slot="answer">
+
+$14$, attained at $x = 1$, $y = 2$, and $z = 3$. The inequality $(x - 1)^2 + (y - 2)^2 + (z - 3)^2 \geqslant 0$ implies $x^2 + y^2 + z^2 \geqslant 2(x + 2y + 3z) - 14 = 14$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="29" id="algebra-inequalities-022" difficulty="medium">
+
+Find the maximum of $x(1 - x)^2$ for $0 < x < 1$.
+
+<Fragment slot="answer">
+
+$\dfrac{4}{27}$, attained at $x = \dfrac{1}{3}$. Apply AM–GM to $2x$, $1 - x$, and $1 - x$:
+
+$$
+\begin{gathered}
+2x(1 - x)^2 \leqslant {} \\
+{} \leqslant \left(\frac{2x + (1 - x) + (1 - x)}{3}\right)^3 = \frac{8}{27}.
+\end{gathered}
+$$
+
+</Fragment>
+
+</Problem>
+
+<Problem number="30" id="algebra-inequalities-024" difficulty="medium">
+
+Find the maximum of $3x + 4y$ subject to $x^2 + y^2 = 1$.
+
+<Fragment slot="answer">
+
+$5$, attained at $x = \dfrac{3}{5}$ and $y = \dfrac{4}{5}$. The inequality $(4x - 3y)^2 \geqslant 0$ implies $(3x + 4y)^2 \leqslant (3^2 + 4^2)(x^2 + y^2) = 25$.
+
+</Fragment>
+
+</Problem>

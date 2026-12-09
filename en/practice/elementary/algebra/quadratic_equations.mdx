@@ -1,0 +1,403 @@
+---
+title: Methods for solving quadratic equations
+description: "Three levels of quadratic equations with answers, covering substitution, reciprocal equations, Vieta’s formulas, root locations, equations with a parameter, and integer roots."
+lastUpdated: 2026-11-28
+---
+
+import Aside from "@/components/user-components/Aside.astro";
+import Problem from "~/components/user-components/Problem.astro";
+
+<Aside type="tip">
+  Before solving the problems, review Methods for solving quadratic equations.
+
+</Aside>
+
+Problems are grouped by topic and arranged in increasing order of difficulty within each group.
+
+## The quadratic formula and the discriminant
+
+Theory: The quadratic formula.
+
+<Problem number="1" id="algebra-quadratic-equations-004" difficulty="easy">
+
+For which values of the parameter $a$ does $(a - 2)x^2 - 2ax + 2a - 3 = 0$ have exactly one root?
+
+<Fragment slot="answer">
+
+$a \in \{1;\, 2;\, 6\}$. Remember the case $a = 2$, when the equation becomes linear.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="2" id="algebra-quadratic-equations-013" difficulty="easy">
+
+Solve the equation $x^2 - (\sqrt{3} + 1)x + \sqrt{3} = 0$.
+
+<Fragment slot="answer">
+
+$1$; $\sqrt{3}$. By the converse of Vieta’s formulas, the sum of the roots is $\sqrt{3} + 1$ and their product is $\sqrt{3}$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="3" id="algebra-quadratic-equations-010" difficulty="hard">
+
+Prove that if $a$, $b$, and $c$ are odd integers, then $ax^2 + bx + c = 0$ has no rational roots.
+
+<Fragment slot="answer">
+
+Suppose $\dfrac{p}{q}$ is a root written in lowest terms. Then $ap^2 + bpq + cq^2 = 0$. The integers $p$ and $q$ cannot both be even. If both are odd, all three terms are odd and their sum is odd. If one is even, exactly one term is odd and the sum is again odd. An odd integer cannot equal zero, a contradiction.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="4" id="algebra-quadratic-equations-027" difficulty="hard">
+
+Let $a$, $b$, and $c$ be the side lengths of a triangle. Prove that $b^2 x^2 + (b^2 + c^2 - a^2)x + c^2 = 0$ has no real roots.
+
+<Fragment slot="answer">
+
+Factor the discriminant:
+
+$$
+\begin{gathered}
+D = (b^2 + c^2 - a^2)^2 - 4b^2c^2 = \\
+= \bigl((b - c)^2 - a^2\bigr)\bigl((b + c)^2 - a^2\bigr).
+\end{gathered}
+$$
+
+By the triangle inequality, $|b - c| < a < b + c$, so the first factor is negative and the second is positive. Thus $D < 0$.
+
+</Fragment>
+
+</Problem>
+
+## Vieta’s formulas
+
+Theory: Vieta’s formulas.
+
+<Problem number="5" id="algebra-quadratic-equations-002" difficulty="easy">
+
+Let $x_1$ and $x_2$ be the roots of $x^2 - 3x - 5 = 0$. Without finding the roots, evaluate $x_1^3 + x_2^3$ and construct a quadratic equation with roots $x_1^2$ and $x_2^2$.
+
+<Fragment slot="answer">
+
+$x_1^3 + x_2^3 = 72$; $y^2 - 19y + 25 = 0$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="6" id="algebra-quadratic-equations-014" difficulty="easy">
+
+Without solving $x^2 - 5x + 3 = 0$, find a monic quadratic equation whose roots are $2$ greater than the roots of the given equation.
+
+<Fragment slot="answer">$y^2 - 9y + 17 = 0$.</Fragment>
+
+</Problem>
+
+<Problem number="7" id="algebra-quadratic-equations-017" difficulty="easy">
+
+For which values of $p$ is one root of $x^2 - px + 6 = 0$ one and a half times the other?
+
+<Fragment slot="answer">$p = \pm 5$.</Fragment>
+
+</Problem>
+
+<Problem number="8" id="algebra-quadratic-equations-008" difficulty="medium">
+
+For which value of the parameter $a$ is the sum of the squares of the roots of $x^2 - ax + 3a - 5 = 0$ smallest? If the equation has one root, take $x_1 = x_2$.
+
+<Fragment slot="answer">
+
+$a = 2$, with a minimum sum of $2$. The parabola $x_1^2 + x_2^2 = a^2 - 6a + 10$ has its vertex at $a = 3$, but when $a = 3$ the equation has no roots. Roots exist only when $a \leqslant 2$ or $a \geqslant 10$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="9" id="algebra-quadratic-equations-019" difficulty="medium">
+
+The roots $x_1$ and $x_2$ of $x^2 - 3ax + a^2 = 0$ satisfy $x_1^2 + x_2^2 = 1{,}75$. Find $a$.
+
+<Fragment slot="answer">
+
+$a = \pm\dfrac{1}{2}$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="10" id="algebra-quadratic-equations-021" difficulty="medium">
+
+For which values of $a$ do $x^2 + ax + 1 = 0$ and $x^2 + x + a = 0$ have at least one common root?
+
+<Fragment slot="answer">
+
+$a = -2$. Subtract the equations to obtain $(a - 1)(x - 1) = 0$. When $a = 1$, the equations coincide but have no roots. The case $x = 1$ gives $a = -2$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="11" id="algebra-quadratic-equations-009" difficulty="hard">
+
+Find all values of $a$ for which $x^2 + ax + 2a = 0$ has roots and all of them are integers.
+
+<Fragment slot="answer">
+
+$a \in \{-1;\, 0;\, 8;\, 9\}$. By Vieta’s formulas, $x_1 x_2 + 2(x_1 + x_2) = 0$, that is, $(x_1 + 2)(x_2 + 2) = 4$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="12" id="algebra-quadratic-equations-025" difficulty="hard">
+
+Find all pairs of numbers $p$ and $q$ for which the roots of $x^2 + px + q = 0$ are $p$ and $q$ themselves.
+
+<Fragment slot="answer">
+
+$(0;\, 0)$ and $(1;\, -2)$. By Vieta’s formulas, $p + q = -p$ and $pq = q$.
+
+</Fragment>
+
+</Problem>
+
+## Substitution
+
+Theory: Substitution.
+
+<Problem number="13" id="algebra-quadratic-equations-001" difficulty="easy">
+
+Solve the equation $(x + 1)(x + 2)(x + 3)(x + 4) = 120$.
+
+<Fragment slot="answer">$-6$; $1$.</Fragment>
+
+</Problem>
+
+<Problem number="14" id="algebra-quadratic-equations-016" difficulty="easy">
+
+Solve the equation
+
+$$
+\frac{x^2 + 1}{x} + \frac{x}{x^2 + 1} = \frac{5}{2}.
+$$
+
+<Fragment slot="answer">
+
+$1$. Substitute $t = \dfrac{x^2 + 1}{x}$ to obtain $t + \dfrac{1}{t} = \dfrac{5}{2}$, so $t = 2$ or $t = \dfrac{1}{2}$. The second value gives no roots.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="15" id="algebra-quadratic-equations-006" difficulty="medium">
+
+Solve the equation $(x^2 - 6x)^2 - 2(x - 3)^2 = 81$.
+
+<Fragment slot="answer">
+
+$3$; $3 \pm 2\sqrt{5}$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="16" id="algebra-quadratic-equations-007" difficulty="medium">
+
+Solve the equation $2x^4 + 3x^3 - 16x^2 + 3x + 2 = 0$.
+
+<Fragment slot="answer">
+
+$\dfrac{1}{2}$; $2$; $-2 \pm \sqrt{3}$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="17" id="algebra-quadratic-equations-024" difficulty="medium">
+
+Solve the equation
+
+$$
+\frac{x^2}{3} + \frac{48}{x^2} = 10\left(\frac{x}{3} - \frac{4}{x}\right).
+$$
+
+<Fragment slot="answer">
+
+$-2$; $6$; $3 \pm \sqrt{21}$. Use the substitution $t = \dfrac{x}{3} - \dfrac{4}{x}$. The left-hand side is $3t^2 + 8$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="18" id="algebra-quadratic-equations-011" difficulty="hard">
+
+Solve the equation
+
+$$
+x^2 + \frac{9x^2}{(x + 3)^2} = 27.
+$$
+
+<Fragment slot="answer">
+
+$\dfrac{3 \pm 3\sqrt{5}}{2}$. Complete the square on the left-hand side to obtain $\left(x - \dfrac{3x}{x + 3}\right)^2 + \dfrac{6x^2}{x + 3} = 27$, then substitute $t = \dfrac{x^2}{x + 3}$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="19" id="algebra-quadratic-equations-026" difficulty="hard">
+
+Solve the equation $(x + 3)^4 + (x + 5)^4 = 16$.
+
+<Fragment slot="answer">
+
+$-5$; $-3$. The substitution $y = x + 4$ makes the equation symmetric: $(y - 1)^4 + (y + 1)^4 = 16$, or $y^4 + 6y^2 - 7 = 0$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="20" id="algebra-quadratic-equations-030" difficulty="hard">
+
+Solve the equation $x^4 - 10x^2 - x + 20 = 0$.
+
+<Fragment slot="answer">
+
+$\dfrac{-1 \pm \sqrt{17}}{2}$; $\dfrac{1 \pm \sqrt{21}}{2}$. Set $a = 5$ and treat $a^2 - (2x^2 + 1)a + x^4 - x = 0$ as a quadratic in $a$. Its discriminant is $(2x + 1)^2$, so $a = x^2 + x + 1$ or $a = x^2 - x$.
+
+</Fragment>
+
+</Problem>
+
+## Root locations and equations with a parameter
+
+Theory: The quadratic formula, The graphical method.
+
+<Problem number="21" id="algebra-quadratic-equations-005" difficulty="medium">
+
+Consider $x^2 - 2ax + a + 2 = 0$. For which values of the parameter $a$ does each of the following hold?
+
+a) The equation has roots, and all of them exceed $1$.
+
+b) One root exceeds $1$ and the other is less than $1$.
+
+<Fragment slot="answer">a) $2 \leqslant a < 3$; b) $a > 3$.</Fragment>
+
+</Problem>
+
+<Problem number="22" id="algebra-quadratic-equations-022" difficulty="medium">
+
+For which values of the parameter $a$ does exactly one root of $x^2 - (2a + 1)x + a^2 + a - 2 = 0$ lie in the interval $(0;\, 3)$?
+
+<Fragment slot="answer">
+
+$a \in (-2;\, 1) \cup (1;\, 4)$. The discriminant is $9$, and the roots are $a - 1$ and $a + 2$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="23" id="algebra-quadratic-equations-023" difficulty="medium">
+
+For which values of the parameter $a$ does $(a + 1)x^2 - 2(a - 1)x + a = 0$ have two distinct positive roots?
+
+<Fragment slot="answer">
+
+$a < -1$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="24" id="algebra-quadratic-equations-012" difficulty="hard">
+
+Let $f(x) = x^2 + a$. For which values of the parameter $a$ does $f(f(x)) = x$ have exactly four distinct roots?
+
+<Fragment slot="answer">
+
+$a < -\dfrac{3}{4}$. The roots of $f(x) = x$ are also roots of $f(f(x)) = x$, so the polynomial $f(f(x)) - x$ is divisible by $x^2 - x + a$:
+
+$$
+\begin{gathered}
+f(f(x)) - x = (x^2 + a)^2 + a - x = \\
+= (x^2 - x + a)(x^2 + x + a + 1).
+\end{gathered}
+$$
+
+Each factor must have two roots, and the factors must have no roots in common.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="25" id="algebra-quadratic-equations-028" difficulty="hard">
+
+For which values of the parameter $a$ does $x^4 + (1 - 2a)x^2 + a^2 - 1 = 0$ have exactly two roots?
+
+<Fragment slot="answer">
+
+$a \in (-1;\, 1) \cup \left\{\dfrac{5}{4}\right\}$. For $t = x^2$, the quadratic must have one positive and one negative root (product $a^2 - 1 < 0$) or one double positive root ($D = 5 - 4a = 0$).
+
+</Fragment>
+
+</Problem>
+
+<Problem number="26" id="algebra-quadratic-equations-029" difficulty="hard">
+
+For which values of the parameter $a$ does $(x^2 - 2x - a)(x^2 - 4x + a) = 0$ have exactly three distinct roots?
+
+<Fragment slot="answer">
+
+$a \in \{-1;\, 0;\, 3;\, 4\}$. There are three roots when the factors have a common root (then $x = a$, so $a = 0$ or $a = 3$) or when one factor has a double root ($a = -1$ or $a = 4$).
+
+</Fragment>
+
+</Problem>
+
+## Word problems
+
+Theory: Stages of modeling.
+
+<Problem number="27" id="algebra-quadratic-equations-003" difficulty="easy">
+
+Two workers finish a job together in $12$ days. Working alone, the first would finish the entire job $10$ days sooner than the second. How many days would each worker take alone?
+
+<Fragment slot="answer">
+  The first takes $20$ days, and the second takes $30$ days.
+</Fragment>
+
+</Problem>
+
+<Problem number="28" id="algebra-quadratic-equations-015" difficulty="easy">
+
+A rectangle has perimeter $34$ cm and diagonal $13$ cm. Find its side lengths.
+
+<Fragment slot="answer">
+
+$5$ cm and $12$ cm. Here $a + b = 17$ and $a^2 + b^2 = 169$, so $ab = 60$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="29" id="algebra-quadratic-equations-018" difficulty="easy">
+
+An object is thrown straight upward from a height of $35$ m. After $t$ seconds its height is $h(t) = 35 + 30t - 5t^2$ m. For how many seconds was it at least $60$ m high?
+
+<Fragment slot="answer">$4$ seconds, from $t = 1$ to $t = 5$.</Fragment>
+
+</Problem>
+
+<Problem number="30" id="algebra-quadratic-equations-020" difficulty="medium">
+
+Two cyclists start at the same time from two points $30$ km apart and ride toward each other. They meet after one hour. The first reaches the destination $50$ minutes before the second. Find their speeds.
+
+<Fragment slot="answer">$18$ km/h and $12$ km/h.</Fragment>
+
+</Problem>

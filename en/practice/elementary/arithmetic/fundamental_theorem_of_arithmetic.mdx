@@ -1,0 +1,381 @@
+---
+title: Fundamental theorem of arithmetic
+description: "Problems on the fundamental theorem of arithmetic at three difficulty levels, with answers: the number and product of divisors, GCD and LCM, prime exponents in factorials, perfect powers, and equations in positive integers."
+lastUpdated: 2026-11-28
+---
+
+import Aside from "@/components/user-components/Aside.astro";
+import Problem from "~/components/user-components/Problem.astro";
+
+<Aside type="tip">
+  Before solving the problems, review the theory: the fundamental theorem of
+  arithmetic.
+</Aside>
+
+The problems are grouped by theory topic and arranged in increasing order of difficulty within each group.
+
+## Divisors of a positive integer
+
+Theory: Divisors of a positive integer.
+
+<Problem number="1" id="arithmetic-fundamental-theorem-001" difficulty="easy">
+
+How many positive divisors does $10!$ have? How many are perfect squares?
+
+<Fragment slot="answer">
+
+There are $270$ divisors, of which $30$ are perfect squares. Here $10! = 2^8 \cdot 3^4 \cdot 5^2 \cdot 7$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="2" id="arithmetic-fundamental-theorem-013" difficulty="easy">
+
+Find the sum of all positive divisors of $360$.
+
+<Fragment slot="answer">
+
+$1170 = (1 + 2 + 4 + 8)(1 + 3 + 9)(1 + 5)$. When the product is expanded, each divisor of $2^a 3^b 5^c$ occurs exactly once.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="3" id="arithmetic-fundamental-theorem-014" difficulty="easy">
+
+How many positive divisors of $2^{10} \cdot 3^6$ are divisible by $6$ but not by $36$?
+
+<Fragment slot="answer">$15$.</Fragment>
+
+</Problem>
+
+<Problem number="4" id="arithmetic-fundamental-theorem-005" difficulty="medium">
+
+The product of all positive divisors of $n$ is $2^{30} \cdot 3^{15}$. Find $n$.
+
+<Fragment slot="answer">
+
+$n = 144$. Pairing the divisors $d$ and $\dfrac{n}{d}$ gives a product of $n$ in each pair. Thus the product of all divisors is $n^{\tau(n)/2}$, where $\tau(n)$ is the number of divisors.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="5" id="arithmetic-fundamental-theorem-006" difficulty="medium">
+
+Find the smallest positive integer with exactly $100$ positive divisors.
+
+<Fragment slot="answer">
+
+$45\,360 = 2^4 \cdot 3^4 \cdot 5 \cdot 7$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="6" id="arithmetic-fundamental-theorem-024" difficulty="medium">
+
+A positive integer is called **perfect** if it equals the sum of all its positive divisors other than itself, for example, $6 = 1 + 2 + 3$. Prove that if $p = 2^{k+1} - 1$ is prime, then $2^k p$ is perfect.
+
+<Fragment slot="answer">
+
+The sum of all positive divisors of $2^k p$ is $(1 + 2 + \ldots + 2^k)(1 + p) = (2^{k+1} - 1) \cdot 2^{k+1} = 2 \cdot 2^k p$. Removing the number itself leaves $2^k p$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="7" id="arithmetic-fundamental-theorem-011" difficulty="hard">
+
+Find all positive integers that are $3$ times their number of positive divisors.
+
+<Fragment slot="answer">
+
+$9$, $18$, $24$. In every divisor pair $d$ and $\dfrac{n}{d}$, one number is at most $\sqrt{n}$, so there are at most $2\sqrt{n}$ divisors. Therefore $n \leqslant 6\sqrt{n}$, or $n \leqslant 36$, and it remains to check the multiples of $3$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="8" id="arithmetic-fundamental-theorem-026" difficulty="hard">
+
+How many pairs of positive integers $(x;\, y)$ satisfy $\dfrac{1}{x} + \dfrac{1}{y} = \dfrac{1}{12}$?
+
+<Fragment slot="answer">
+
+$15$. The equation is equivalent to $(x - 12)(y - 12) = 144$, and both factors are positive. The number of pairs is the number of positive divisors of $144 = 2^4 \cdot 3^2$.
+
+</Fragment>
+
+</Problem>
+
+## GCD and LCM
+
+Theory: GCD and LCM.
+
+<Problem number="9" id="arithmetic-fundamental-theorem-002" difficulty="easy">
+
+Find all pairs of positive integers $a \leqslant b$ such that $\text{GCD}(a, b) = 12$ and $\text{LCM}(a, b) = 360$.
+
+<Fragment slot="answer">
+
+$(12;\, 360)$, $(24;\, 180)$, $(36;\, 120)$, $(60;\, 72)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="10" id="arithmetic-fundamental-theorem-015" difficulty="easy">
+
+Find all positive integers $n$ such that $\text{LCM}(n, 24) = 72$.
+
+<Fragment slot="answer">$9$, $18$, $36$, $72$.</Fragment>
+
+</Problem>
+
+<Problem number="11" id="arithmetic-fundamental-theorem-023" difficulty="medium">
+
+Find $\text{GCD}(2^{100} - 1,\, 2^{120} - 1)$.
+
+<Fragment slot="answer">
+
+$2^{20} - 1$. If $m > n$, then $\text{GCD}(2^m - 1, 2^n - 1) = \text{GCD}(2^{m - n} - 1, 2^n - 1)$ because $2^m - 1 = 2^{m - n}(2^n - 1) + (2^{m - n} - 1)$. This is the Euclidean algorithm applied to the exponents.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="12" id="arithmetic-fundamental-theorem-025" difficulty="hard">
+
+The positive integers $a$ and $b$ satisfy $\text{GCD}(a, b) + \text{LCM}(a, b) = a + b$. Prove that one divides the other.
+
+<Fragment slot="answer">
+
+Let $d = \text{GCD}(a, b)$, $a = dx$, and $b = dy$, where $x$ and $y$ are coprime. Then $\text{LCM}(a, b) = dxy$ and $1 + xy = x + y$, or $(x - 1)(y - 1) = 0$. Hence $x = 1$ or $y = 1$.
+
+</Fragment>
+
+</Problem>
+
+## Exponents of prime factors
+
+Theory: Statement of the theorem.
+
+<Problem number="13" id="arithmetic-fundamental-theorem-003" difficulty="easy">
+
+a) How many trailing zeros are there in the decimal representation of $2026!$?
+
+b) Find the largest positive integer $k$ for which $30!$ is divisible by $12^k$.
+
+<Fragment slot="answer">a) $505$; b) $13$.</Fragment>
+
+</Problem>
+
+<Problem number="14" id="arithmetic-fundamental-theorem-004" difficulty="easy">
+
+Find the smallest positive integer $n$ for which $\dfrac{n}{2}$ is a square, $\dfrac{n}{3}$ is a cube, and $\dfrac{n}{5}$ is a fifth power of a positive integer.
+
+<Fragment slot="answer">
+
+$n = 2^{15} \cdot 3^{10} \cdot 5^6$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="15" id="arithmetic-fundamental-theorem-016" difficulty="easy">
+
+The square of a positive integer $n$ is divisible by $12$. Must $n$ be divisible by $12$? Must it be divisible by $6$?
+
+<Fragment slot="answer">
+
+Not necessarily by $12$: $n = 6$. It must be divisible by $6$ because the primes $2$ and $3$ divide $n^2$ and therefore also $n$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="16" id="arithmetic-fundamental-theorem-017" difficulty="easy">
+
+What is the highest power of two that divides the product $101 \cdot 102 \cdot \ldots \cdot 200$?
+
+<Fragment slot="answer">
+
+$2^{100}$. The product equals $\dfrac{200!}{100!}$, and the exponents of two in $200!$ and $100!$ are $197$ and $97$, respectively.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="17" id="arithmetic-fundamental-theorem-018" difficulty="easy">
+
+Prove that $\lg 2$ is irrational.
+
+<Fragment slot="answer">
+
+If $\lg 2 = \dfrac{p}{q}$ for positive integers $p$ and $q$, then $10^p = 2^q$, or $2^p \cdot 5^p = 2^q$. The left-hand side has a factor of $5$ and the right-hand side does not, contradicting uniqueness of prime factorization.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="18" id="arithmetic-fundamental-theorem-012" difficulty="hard">
+
+Prove that for $n \geqslant 2$, the number $1 + \dfrac{1}{2} + \dfrac{1}{3} + \ldots + \dfrac{1}{n}$ is not an integer.
+
+<Fragment slot="answer">
+
+Let $2^k$ be the largest power of two at most $n$. Among $1, \ldots, n$, only $2^k$ is divisible by $2^k$. Multiply the sum by $M = 2^{k - 1} \cdot m$, where $m$ is the product of all odd numbers from $1$ to $n$. Every term except $\dfrac{M}{2^k} = \dfrac{m}{2}$ becomes an integer, while $\dfrac{m}{2}$ is not an integer. Thus $M$ times the sum is not an integer, which would be impossible if the sum were an integer.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="19" id="arithmetic-fundamental-theorem-027" difficulty="hard">
+
+Choose $n + 1$ numbers from $1, 2, \ldots, 2n$. Prove that among the chosen numbers there are two such that one divides the other.
+
+<Fragment slot="answer">
+
+Write each number as $2^k m$ with $m$ odd. There are only $n$ possible odd values of $m$ from $1$ to $2n$, so two of the chosen numbers have the same $m$. The number with the smaller exponent of two divides the other.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="20" id="arithmetic-fundamental-theorem-028" difficulty="hard">
+
+Prove that a positive integer cannot be written as the sum of two or more consecutive positive integers if and only if it is a power of two.
+
+<Fragment slot="answer">
+
+The sum of $k \geqslant 2$ numbers starting at $a$ is $N = \dfrac{k(2a + k - 1)}{2}$. The factors $k$ and $2a + k - 1$ have opposite parity and are both greater than $1$, so $2N$ has an odd divisor greater than $1$ and $N$ is not a power of two. Conversely, if $N$ has an odd divisor $m > 1$, then $2N = uv$, where $u < v$ have opposite parity and $u \geqslant 2$. Then $k = u$ and $a = \dfrac{v - u + 1}{2}$ give the desired representation.
+
+</Fragment>
+
+</Problem>
+
+## Divisibility and equations in positive integers
+
+Theory: Euclid's lemma.
+
+<Problem number="21" id="arithmetic-fundamental-theorem-007" difficulty="medium">
+
+Prove that the product of three consecutive positive integers is not a perfect square.
+
+<Fragment slot="answer">
+
+Let $n(n + 1)(n + 2) = k^2$. The number $n + 1$ is coprime to both $n$ and $n + 2$, hence to their product. If the product of two coprime numbers is a square, the fundamental theorem of arithmetic implies that each is a square. But $n(n + 2) = (n + 1)^2 - 1$ lies strictly between $n^2$ and $(n + 1)^2$ and thus cannot be a square.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="22" id="arithmetic-fundamental-theorem-008" difficulty="medium">
+
+Solve $3^x - 2^y = 1$ in positive integers.
+
+<Fragment slot="answer">
+
+$(1;\, 1)$ and $(2;\, 3)$. For $y \geqslant 2$ we have $3^x \equiv 1 \pmod 4$, so $x = 2m$ is even and $(3^m - 1)(3^m + 1) = 2^y$. The two factors are powers of two that differ by $2$, namely $2$ and $4$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="23" id="arithmetic-fundamental-theorem-019" difficulty="medium">
+
+Find all pairs of positive integers $m$ and $n$ such that $2^m - 2^n = 1984$.
+
+<Fragment slot="answer">
+
+$m = 11$, $n = 6$. Here $2^n (2^{m - n} - 1) = 2^6 \cdot 31$, and the second factor is odd.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="24" id="arithmetic-fundamental-theorem-020" difficulty="medium">
+
+Prove that for every prime $p > 3$, the number $p^2 - 1$ is divisible by $24$.
+
+<Fragment slot="answer">
+
+$p^2 - 1 = (p - 1)(p + 1)$. These are consecutive even numbers, and one is divisible by $4$, so their product is divisible by $8$. One of $p - 1$, $p$, and $p + 1$ is divisible by $3$, and it is not $p$. Since $8$ and $3$ are coprime, the product is divisible by $24$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="25" id="arithmetic-fundamental-theorem-021" difficulty="medium">
+
+The number $2^{48} - 1$ is divisible by two positive integers between $60$ and $70$. Find them.
+
+<Fragment slot="answer">
+
+$63$ and $65$. Factor using the difference of squares: $2^{48} - 1 = (2^{24} + 1)(2^{12} + 1)(2^6 + 1)(2^6 - 1)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="26" id="arithmetic-fundamental-theorem-022" difficulty="medium">
+
+Prove that $2026$ cannot be expressed as the difference of the squares of two integers. In how many ways can $2025$ be expressed in this form if both integers are positive?
+
+<Fragment slot="answer">
+
+The integers $a - b$ and $a + b$ have the same parity, so their product is either odd or divisible by $4$, whereas $2026$ leaves remainder $2$ when divided by $4$. For $2025 = 3^4 \cdot 5^2$ there are $7$ ways, one for every pair of divisors of $d < \dfrac{2025}{d}$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="27" id="arithmetic-fundamental-theorem-009" difficulty="hard">
+
+Find all positive integers $n$ for which $2^8 + 2^{11} + 2^n$ is a perfect square.
+
+<Fragment slot="answer">
+
+$n = 12$. Since $2^8 + 2^{11} = 48^2$, we obtain $(k - 48)(k + 48) = 2^n$. Both factors are powers of two with difference $96 = 2^5 \cdot 3$, so $k - 48 = 32$ and $k + 48 = 128$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="28" id="arithmetic-fundamental-theorem-010" difficulty="hard">
+
+Find all pairs of positive integers $a < b$ such that $a^b = b^a$.
+
+<Fragment slot="answer">
+
+$(2;\, 4)$. For each prime $p$ the exponents satisfy $b \cdot v_p(a) = a \cdot v_p(b)$, where $v_p$ is the exponent of $p$ in the factorization. Therefore $v_p(b) \geqslant v_p(a)$ and $a$ divides $b$. With $b = ta$ and $t \geqslant 2$, we obtain $a^{t - 1} = t$, and $2^{t - 1} \leqslant t$ holds only for $t = 2$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="29" id="arithmetic-fundamental-theorem-029" difficulty="hard">
+
+Find all pairs of coprime positive integers $a$ and $b$ for which $\dfrac{a}{b} + \dfrac{14b}{9a}$ is an integer.
+
+<Fragment slot="answer">
+
+$(1;\, 3)$, $(2;\, 3)$, $(7;\, 3)$, $(14;\, 3)$. The number equals $\dfrac{9a^2 + 14b^2}{9ab}$. Since $a$ divides $14b^2$ and is coprime to $b$, $a$ divides $14$. Since $9b$ divides $9a^2 + 14b^2$, $b$ divides $9$ and $9$ divides $14b^2$, so $3 \mid b$. The case $b = 9$ leads to $3 \mid a$, so $b = 3$. It remains to check the divisors of $14$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="30" id="arithmetic-fundamental-theorem-030" difficulty="hard">
+
+Find all positive integers $n$ for which $2^n - 1$ is divisible by $n$.
+
+<Fragment slot="answer">
+
+Only $n = 1$. Suppose $n > 1$ and let $p$ be the smallest prime divisor of $n$. Then $p$ is odd. Let $d$ be the least positive integer for which $2^d - 1$ is divisible by $p$. Then $d$ divides $n$, and by Fermat's little theorem, $p - 1$. All prime divisors of $p - 1$ are less than $p$ and therefore do not divide $n$. Thus $d = 1$ and $p$ divides $2 - 1 = 1$, a contradiction.
+
+</Fragment>
+
+</Problem>
