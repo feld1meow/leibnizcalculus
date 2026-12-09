@@ -1,0 +1,227 @@
+---
+title: Natural numbers, zero, and the number line
+description: "15 problems with solutions on counting, the sequence of natural numbers, zero, indexing, and the number line."
+lastUpdated: 2026-12-09
+---
+
+import Problem from "~/components/user-components/Problem.astro";
+
+## Counting and the sequence of natural numbers
+
+Theory: [Natural numbers](/theory/elementary/arithmetic/natural_numbers/#натуральные-числа) and [the sequence of natural numbers](/theory/elementary/arithmetic/natural_numbers/#натуральный-ряд).
+
+<Problem number="1" id="arithmetic-natural-numbers-001" difficulty="easy">
+
+There are $11$ books on a shelf. The atlas is fourth from the left. What is its position when counted from the right?
+
+<Fragment slot="answer">
+
+Three books are to the left of the atlas. This leaves $11-3-1=7$ books to its right. Counting from the right puts those seven books before the atlas, so it is **eighth**.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="2" id="arithmetic-natural-numbers-002" difficulty="easy">
+
+Seven consecutive natural numbers are written in increasing order. The fourth is $28$. Find the full list.
+
+<Fragment slot="answer">
+
+The three numbers immediately before $28$ are $25$, $26$, and $27$. The three immediately after it are $29$, $30$, and $31$. The list is $25,\;26,\;27,\;28,\;29,\;30,\;31$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="3" id="arithmetic-natural-numbers-003" difficulty="medium">
+
+A stack contains one ticket for each number from $38$ to $64$, inclusive, except that tickets numbered $45$ through $49$ are missing. During a check, ticket $56$ was counted twice and every other ticket in the stack was counted once. What total did the check give, and how many tickets are actually in the stack?
+
+<Fragment slot="answer">
+
+There are $64-38+1=27$ numbers from $38$ to $64$, inclusive. Five tickets are missing, with numbers $45,\;46,\;47,\;48,\;49$, so the stack contains $27-5=22$ tickets. Counting ticket $56$ twice gave a total of $22+1=23$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="4" id="arithmetic-natural-numbers-004" difficulty="hard">
+
+Anya stands ninth from the left in a line, and Boris stands twelfth from the right. Exactly three people stand between them. How many people could be in the line? Find all possibilities.
+
+<Fragment slot="answer">
+
+Anya and Boris are four positions apart. If Boris is to Anya's right, he is thirteenth from the left. There are eleven people to his right, giving $13+11=24$ people in all.
+
+If Boris is to Anya's left, he is fifth from the left. In that case there are $5+11=16$ people in all. In both cases Boris is twelfth from the right and exactly three people stand between him and Anya. These are the only two possible orders.
+
+**Answer:** $16$ or $24$ people.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="5" id="arithmetic-natural-numbers-005" difficulty="hard">
+
+There is one card at each position in an infinite row. The positions are numbered consecutively from one, and each card initially bears its position number. Rearrange the cards so that every position is occupied again and each card moves exactly one position to the left or right. Is such a rearrangement possible? Is it unique?
+
+<Fragment slot="answer">
+
+Swap cards $1$ and $2$, then $3$ and $4$, then $5$ and $6$, and continue in this pattern. Every card moves exactly one position, and the pairs cover the entire row.
+
+Only card $2$ can move to the first position, and card $1$ can move only to the second. The first two positions and cards are now accounted for. Only card $4$ can move to the third position, and card $3$ can move only to the fourth. The same argument applies at the first position after any pair already placed. Any given card's position is determined after finitely many such steps, so the rearrangement is unique.
+
+</Fragment>
+
+</Problem>
+
+## Zero and where counting starts
+
+Theory: [Zero](/theory/elementary/arithmetic/natural_numbers/#число-нуль).
+
+<Problem number="6" id="arithmetic-natural-numbers-006" difficulty="easy">
+
+A folder contains $20$ photos. A program assigns index $0$ to the first photo and increases the index by one for each subsequent photo. What is the index of the fourteenth photo? Which photo has index $19$?
+
+<Fragment slot="answer">
+
+Position numbers and indices increase together, but the first photo has position number $1$ and index $0$. The fourteenth photo therefore has index $14-1=13$, and index $19$ belongs to the twentieth photo.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="7" id="arithmetic-natural-numbers-007" difficulty="medium">
+
+A sensor took $12$ measurements at four-second intervals. The first measurement was taken at time $0$ and given index $0$. The entries with original indices $0$ and $3$ were removed from the log. The remaining entries were kept in order and reindexed from zero.
+
+At what time was the measurement with new index $5$ taken? What is the new index of the entry with original index $6$?
+
+<Fragment slot="answer">
+
+After the deletions, the log begins with the entries whose original indices are $1,\;2,\;4,\;5,\;6,\;7$. The sixth entry gets new index $5$. Its original index is $7$, so seven four-second intervals had passed since time $0$. The measurement was taken at $28$ seconds.
+
+The entry with original index $6$ is now fifth in the log, so it gets new index $4$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="8" id="arithmetic-natural-numbers-008" difficulty="medium">
+
+Eight numbered boxes hold parts. Six boxes have been checked and contain $11$ parts in total. Two of those six boxes are empty. Boxes 7 and 8 have yet to be checked, and each can hold at most four parts. After all eight boxes are checked, the total is $16$ parts. How many parts could boxes 7 and 8 have contained? List all possibilities.
+
+<Fragment slot="answer">
+
+The last two boxes contained $16-11=5$ parts altogether. Checking an empty box gives a count of zero. Before a box is checked, its count is unknown. In this case neither of the last two boxes could be empty, since the other box would then have to hold five parts.
+
+Box 7 could contain anywhere from one to four parts. For each of these counts, box 8 holds enough to bring the total to five. The possible pairs are $(1,4)$, $(2,3)$, $(3,2)$, and $(4,1)$, with the first number referring to box 7.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="9" id="arithmetic-natural-numbers-009" difficulty="hard">
+
+A log originally had $12$ entries, indexed from $0$ to $11$. Three entries were deleted. The remaining entries were kept in order and reindexed from zero. The entry originally at index $3$ moved to index $2$, and the entry originally at index $7$ moved to index $5$. In how many ways could the deleted entries have been chosen?
+
+<Fragment slot="answer">
+
+Three entries originally preceded entry $3$. Two remain before it, since its new index is $2$. Exactly one of entries $0,\;1,\;2$ was deleted.
+
+There were originally three entries between entries $3$ and $7$. Two remain between their new indices $2$ and $5$. Exactly one of entries $4,\;5,\;6$ was deleted.
+
+The third deletion is among entries $8,\;9,\;10,\;11$. Any choice of one entry from each group produces the specified indices. For each of the three choices in the first group, there are three choices in the second and four in the third. This gives $3\cdot 3\cdot 4=36$ ways.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="10" id="arithmetic-natural-numbers-010" difficulty="hard">
+
+A display starts at $0$. One button adds one to the displayed number, and the other resets the display to zero. Over $12$ button presses, the display shows $0$ after exactly three presses, and it shows $5$ after the last press. The number immediately before the first and second resets is the same, and the number immediately before the third reset is one greater. Which of the twelve presses were resets?
+
+<Fragment slot="answer">
+
+Each reset produces zero, and adding one to zero or a positive number produces a positive number. So three presses were resets and nine added one. Five of the additions came after the last reset, leaving four before it.
+
+The display just before each reset shows how many times one was added since the previous reset or since the start. The first two counts are equal, and the third is one greater. Subtracting that extra one leaves three equal groups with three additions in total. There was therefore one addition before each of the first two resets, and two additions between the second and third resets.
+
+The resets were the second, fourth, and seventh presses. That leaves five presses after the seventh, as required.
+
+</Fragment>
+
+</Problem>
+
+## The number line
+
+Theory: [The number line](/theory/elementary/arithmetic/natural_numbers/#координатная-прямая).
+
+<Problem number="11" id="arithmetic-natural-numbers-011" difficulty="easy">
+
+Points $A(8)$ and $B(17)$ are marked on the number line. How many points with natural-number coordinates lie strictly between $A$ and $B$? How many unit segments make up the whole segment $AB$?
+
+<Fragment slot="answer">
+
+The coordinates of the points strictly between $A$ and $B$ run from $9$ through $16$, so there are eight such points. Moving from $8$ to $17$ takes $17-8=9$ steps of one unit segment each. The endpoints belong to those segments but are excluded from the count of points strictly between $A$ and $B$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="12" id="arithmetic-natural-numbers-012" difficulty="easy">
+
+The point with coordinate $4$ on a number line is $12$ cm from the origin. How far is the point with coordinate $7$ from the origin?
+
+<Fragment slot="answer">
+
+Four unit segments cover $12$ cm, so each unit segment is $3$ cm long. There are seven such segments from the origin to the point with coordinate $7$. The distance is $21$ cm.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="13" id="arithmetic-natural-numbers-013" difficulty="medium">
+
+Six equally spaced marks are placed from left to right on a number line. The positive direction is to the right. The second mark has coordinate $9$, and the fifth has coordinate $21$. Find all six coordinates and the distance in unit segments from the origin to the first mark.
+
+<Fragment slot="answer">
+
+Three equal gaps separate the second and fifth marks. They span $21-9=12$ unit segments in all, so each gap spans four.
+
+The first mark is four units to the left of the second, giving coordinate $5$. Successive additions of four give $5,\;9,\;13,\;17,\;21,\;25$. The first mark is five unit segments from the origin.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="14" id="arithmetic-natural-numbers-014" difficulty="medium">
+
+Two number scales are placed on top of each other with their origins and positive directions aligned. A unit segment is $2$ cm long on the first scale and $3$ cm long on the second. Both scales show all natural-number coordinates within $20$ cm of the origin. Which marks coincide? Give their coordinates on both scales.
+
+<Fragment slot="answer">
+
+The second scale has marks at distances $3,\;6,\;9,\;12,\;15,\;18$ cm from the origin. On the first scale, the distances are obtained by adding twos. Of the listed distances, $6$, $12$, and $18$ cm are reached in this way.
+
+These distances span $3$, $6$, and $9$ unit segments on the first scale and $2$, $4$, and $6$ on the second. The coordinate pairs are $(3,2)$, $(6,4)$, and $(9,6)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="15" id="arithmetic-natural-numbers-015" difficulty="hard">
+
+Eight marks are placed on the number line from $0$ to $18$, including both endpoints. Each gap between adjacent marks is either $2$ or $3$ unit segments long. Two gaps of length $2$ cannot occur consecutively. In how many ways can the marks be placed?
+
+<Fragment slot="answer">
+
+Eight marks create seven gaps. If every gap had length $2$, the total length would be $14$. To reach $18$, exactly four gaps must be one unit longer. So four gaps have length $3$ and three have length $2$.
+
+Start with the four long gaps in order. There are five places to insert a short gap: one at each end and three between the long gaps. At most one short gap can go in each place. Choosing the three occupied places is equivalent to choosing the two empty ones. If the earlier empty place is first, there are four choices for the later one. If it is second, there are three choices, then two, then one. This gives $4+3+2+1=10$ ways.
+
+Each order of gap lengths determines exactly one placement: start at zero and lay out the gaps in that order.
+
+</Fragment>
+
+</Problem>
