@@ -12,11 +12,11 @@ Theory: [Natural numbers](/theory/elementary/arithmetic/natural_numbers/#нат�
 
 <Problem number="1" id="arithmetic-natural-numbers-001" difficulty="easy">
 
-There are $11$ books on a shelf. The atlas is fourth from the left. What is its position when counted from the right?
+Three books to the left of an atlas and two to its right were removed from a shelf. Afterward the atlas was eighth from the left and fifth from the right. How many books were originally on the shelf, and what was the atlas's original position from the right?
 
 <Fragment slot="answer">
 
-Three books are to the left of the atlas. This leaves $11-3-1=7$ books to its right. Counting from the right puts those seven books before the atlas, so it is **eighth**.
+After the removals, seven books remained to the left of the atlas and four to its right. There were originally $7+3=10$ books on its left and $4+2=6$ on its right. Including the atlas, there were $10+1+6=17$ books. The six books on the right came before the atlas when counted from that end, so it was seventh from the right.
 
 </Fragment>
 
@@ -24,11 +24,11 @@ Three books are to the left of the atlas. This leaves $11-3-1=7$ books to its ri
 
 <Problem number="2" id="arithmetic-natural-numbers-002" difficulty="easy">
 
-Seven consecutive natural numbers are written in increasing order. The fourth is $28$. Find the full list.
+Four consecutive entries were crossed out of an increasing list of consecutive natural numbers. Three entries remained before the crossed-out block and two after it. The first entry after the block is $31$. Reconstruct the full list.
 
 <Fragment slot="answer">
 
-The three numbers immediately before $28$ are $25$, $26$, and $27$. The three immediately after it are $29$, $30$, and $31$. The list is $25,\;26,\;27,\;28,\;29,\;30,\;31$.
+The four entries immediately before $31$ were crossed out: $27,\;28,\;29,\;30$. The three entries before them were $24,\;25,\;26$. The remaining entries after the block are $31$ and its successor, $32$. So the original list contained every number from $24$ through $32$.
 
 </Fragment>
 
@@ -36,11 +36,15 @@ The three numbers immediately before $28$ are $25$, $26$, and $27$. The three im
 
 <Problem number="3" id="arithmetic-natural-numbers-003" difficulty="medium">
 
-A stack contains one ticket for each number from $38$ to $64$, inclusive, except that tickets numbered $45$ through $49$ are missing. During a check, ticket $56$ was counted twice and every other ticket in the stack was counted once. What total did the check give, and how many tickets are actually in the stack?
+A stack held tickets numbered from $38$ through $64$ in order, with one ticket per number. Two blocks of consecutive tickets were removed. When the remaining tickets were counted from the beginning, ticket $51$ was eighth and ticket $61$ was fourteenth. In how many ways could the two removed blocks have been chosen?
 
 <Fragment slot="answer">
 
-There are $64-38+1=27$ numbers from $38$ to $64$, inclusive. Five tickets are missing, with numbers $45,\;46,\;47,\;48,\;49$, so the stack contains $27-5=22$ tickets. Counting ticket $56$ twice gave a total of $22+1=23$.
+Ticket $51$ was originally fourteenth, since $51-38+1=14$. Six tickets must have been removed before it. Ticket $61$ was originally twenty-fourth, so ten tickets were removed before it. This leaves four removals strictly between tickets $51$ and $61$.
+
+Ticket $51$ was kept, so neither removed block can include it. The blocks must therefore consist of six consecutive tickets from $38$ through $50$ and four consecutive tickets from $52$ through $60$.
+
+The first block can start at any number from $38$ through $45$, and the second at any number from $52$ through $57$. Each of the eight choices for the first block can be paired with any of the six for the second. This gives $8\cdot6=48$ ways.
 
 </Fragment>
 
@@ -48,15 +52,15 @@ There are $64-38+1=27$ numbers from $38$ to $64$, inclusive. Five tickets are mi
 
 <Problem number="4" id="arithmetic-natural-numbers-004" difficulty="hard">
 
-Anya stands ninth from the left in a line, and Boris stands twelfth from the right. Exactly three people stand between them. How many people could be in the line? Find all possibilities.
+There are $21$ people in a line. Each writes on a card either their position counted from the left or their position counted from the right. Exactly two of the numbers from $1$ through $21$ do not appear on any card. How many different sequences of numbers can the cards show when read from left to right? Can both $4$ and $18$ be missing?
 
 <Fragment slot="answer">
 
-Anya and Boris are four positions apart. If Boris is to Anya's right, he is thirteenth from the left. There are eleven people to his right, giving $13+11=24$ people in all.
+The fourth person from the left and the fourth person from the right each have the same two choices: $4$ and $18$. Together they can write both numbers or repeat one and leave the other out. At least one of $4$ and $18$ must appear.
 
-If Boris is to Anya's left, he is fifth from the left. In that case there are $5+11=16$ people in all. In both cases Boris is twelfth from the right and exactly three people stand between him and Anya. These are the only two possible orders.
+The same holds for the other pairs of positions at equal distances from opposite ends. The ten pairs have disjoint sets of two numbers, and the middle person must write $11$. Exactly two pairs must therefore repeat a number. There are $10\cdot9/2=45$ ways to choose those two pairs, and each chosen pair has two choices for which number to repeat.
 
-**Answer:** $16$ or $24$ people.
+Each of the other eight pairs writes both its numbers and can assign them to the two positions in either order. These choices are independent and produce different sequences when read from left to right. The total is $45\cdot2\cdot2\cdot256=46{,}080$, where $256$ counts the eight independent choices between two options.
 
 </Fragment>
 
@@ -64,13 +68,19 @@ If Boris is to Anya's left, he is fifth from the left. In that case there are $5
 
 <Problem number="5" id="arithmetic-natural-numbers-005" difficulty="hard">
 
-There is one card at each position in an infinite row. The positions are numbered consecutively from one, and each card initially bears its position number. Rearrange the cards so that every position is occupied again and each card moves exactly one position to the left or right. Is such a rearrangement possible? Is it unique?
+An infinite row of positions is numbered from one, with a card bearing its position number at each place. The cards are rearranged so that every position is occupied again and each card moves exactly $d$ places to the left or right, for the same natural number $d$.
+
+After the rearrangement, the first $24$ positions contain the same set of cards as before. The same is true of the first $36$ positions, but not of the first six. Find all possible values of $d$ and describe the rearrangement for each.
 
 <Fragment slot="answer">
 
-Swap cards $1$ and $2$, then $3$ and $4$, then $5$ and $6$, and continue in this pattern. Every card moves exactly one position, and the pairs cover the entire row.
+None of the first $d$ cards can move left, because there are no positions for them there. They must fill the next $d$ positions. Each of the first $d$ positions must then receive the card $d$ places to its right. The first two groups of $d$ cards therefore swap, preserving their order within each group.
 
-Only card $2$ can move to the first position, and card $1$ can move only to the second. The first two positions and cards are now accounted for. Only card $4$ can move to the third position, and card $3$ can move only to the fourth. The same argument applies at the first position after any pair already placed. Any given card's position is determined after finitely many such steps, so the rearrangement is unique.
+The first $2d$ cards and positions are now accounted for. The same argument applies to the rest of the row. For a given $d$, the rearrangement is unique and consists of swapping the two halves of every successive block of $2d$ positions.
+
+An initial part of the row keeps its set of cards exactly when it ends at a block boundary. If it ends within the first half of a block, including between its two halves, the first card of that block moves past the end. If the initial part includes some but not all of the second half, the last card of the first half moves to the last position in the block, also past the end.
+
+The block length $2d$ must be an even number that fits exactly into both $24$ and $36$. The candidates are $2$, $4$, $6$, and $12$. Lengths $2$ and $6$ also fit exactly into six positions, contrary to the stated observation. That leaves $d=2$ and $d=6$. In these cases the rearrangement swaps the halves of each block of four and twelve positions, respectively.
 
 </Fragment>
 
@@ -82,11 +92,13 @@ Theory: [Zero](/theory/elementary/arithmetic/natural_numbers/#число-нул�
 
 <Problem number="6" id="arithmetic-natural-numbers-006" difficulty="easy">
 
-A folder contains $20$ photos. A program assigns index $0$ to the first photo and increases the index by one for each subsequent photo. What is the index of the fourteenth photo? Which photo has index $19$?
+A folder contains $20$ photos that a program indexes from zero. The photo with original index $5$ and all subsequent photos were copied to a new folder in the same order. The viewer numbers photos in the new folder starting from one. What number does it show for the fourteenth photo from the original folder? What was the original index of the photo it shows as twelfth?
 
 <Fragment slot="answer">
 
-Position numbers and indices increase together, but the first photo has position number $1$ and index $0$. The fourteenth photo therefore has index $14-1=13$, and index $19$ belongs to the twentieth photo.
+The photo with original index $5$ was sixth in the original folder and became first in the new one. Five photos before it were skipped, so the original fourteenth photo is now ninth.
+
+The twelfth photo in the new folder was originally number $12+5=17$. Its original index is one less than its position number, giving $16$.
 
 </Fragment>
 
@@ -94,15 +106,13 @@ Position numbers and indices increase together, but the first photo has position
 
 <Problem number="7" id="arithmetic-natural-numbers-007" difficulty="medium">
 
-A sensor took $12$ measurements at four-second intervals. The first measurement was taken at time $0$ and given index $0$. The entries with original indices $0$ and $3$ were removed from the log. The remaining entries were kept in order and reindexed from zero.
-
-At what time was the measurement with new index $5$ taken? What is the new index of the entry with original index $6$?
+A sensor took $12$ measurements at four-second intervals, starting at time $0$. The first entry was deleted, followed by two more entries that had been neighbors in the original log. The remaining entries were kept in order and reindexed from zero. New index $0$ belongs to the measurement taken at four seconds, and new index $3$ to the measurement taken at twenty-four seconds. At what times could the measurement with new index $2$ have been taken?
 
 <Fragment slot="answer">
 
-After the deletions, the log begins with the entries whose original indices are $1,\;2,\;4,\;5,\;6,\;7$. The sixth entry gets new index $5$. Its original index is $7$, so seven four-second intervals had passed since time $0$. The measurement was taken at $28$ seconds.
+Index the original entries from zero. Four seconds corresponds to original index $1$, and twenty-four seconds to original index $6$. Only two of the entries with original indices $2,\;3,\;4,\;5$ remain, since there are only two places between new indices $0$ and $3$. Both additional deletions came from those four entries.
 
-The entry with original index $6$ is now fifth in the log, so it gets new index $4$.
+The possible pairs of deleted indices are $(2,3)$, $(3,4)$, and $(4,5)$. In the first two cases, the last remaining entry before original index $6$ is entry $5$. In the third case, it is entry $3$. That entry gets new index $2$, so the measurement could have been taken at $20$ or $12$ seconds.
 
 </Fragment>
 
@@ -110,13 +120,17 @@ The entry with original index $6$ is now fifth in the log, so it gets new index 
 
 <Problem number="8" id="arithmetic-natural-numbers-008" difficulty="medium">
 
-Eight numbered boxes hold parts. Six boxes have been checked and contain $11$ parts in total. Two of those six boxes are empty. Boxes 7 and 8 have yet to be checked, and each can hold at most four parts. After all eight boxes are checked, the total is $16$ parts. How many parts could boxes 7 and 8 have contained? List all possibilities.
+Boxes 1 through 4 were checked and found to contain $11$ parts in total. Two of those boxes were empty. Boxes 5 through 8 were then checked, bringing the total across all eight boxes to $19$.
+
+Among boxes 5 through 8, exactly one is empty, none contains more than five parts, and one nonempty box contains twice as many parts as another nonempty box. Box 8 holds strictly more parts than any other box in this group. How many different lists of counts, in box order from 5 through 8 satisfy these conditions?
 
 <Fragment slot="answer">
 
-The last two boxes contained $16-11=5$ parts altogether. Checking an empty box gives a count of zero. Before a box is checked, its count is unknown. In this case neither of the last two boxes could be empty, since the other box would then have to hold five parts.
+Boxes 5 through 8 contain $19-11=8$ parts altogether. The two nonempty boxes involved in the doubling condition can hold one and two parts or two and four parts. If the smaller count were any greater, its double would exceed five.
 
-Box 7 could contain anywhere from one to four parts. For each of these counts, box 8 holds enough to bring the total to five. The possible pairs are $(1,4)$, $(2,3)$, $(3,2)$, and $(4,1)$, with the first number referring to box 7.
+In the first case, the third nonempty box holds $8-1-2=5$ parts. Box 8 must hold the five parts. The counts $0,\;1,\;2$ can be assigned to the remaining boxes in six ways: three choices for the empty box and two for the box with one part.
+
+In the second case, the nonempty boxes hold $2,\;4,\;2$ parts. Box 8 must hold the four parts. Among the remaining boxes, only the choice of which box is empty matters, giving three more ways. There are $6+3=9$ possible lists of counts.
 
 </Fragment>
 
@@ -124,15 +138,19 @@ Box 7 could contain anywhere from one to four parts. For each of these counts, b
 
 <Problem number="9" id="arithmetic-natural-numbers-009" difficulty="hard">
 
-A log originally had $12$ entries, indexed from $0$ to $11$. Three entries were deleted. The remaining entries were kept in order and reindexed from zero. The entry originally at index $3$ moved to index $2$, and the entry originally at index $7$ moved to index $5$. In how many ways could the deleted entries have been chosen?
+A log originally had $19$ entries indexed from $0$ to $18$. Six entries were deleted, and any two deleted original indices differ by at least three. The remaining entries were reindexed from zero in the same order. Original index $5$ became new index $3$, and original index $11$ became new index $7$. In how many ways could the deleted entries have been chosen?
 
 <Fragment slot="answer">
 
-Three entries originally preceded entry $3$. Two remain before it, since its new index is $2$. Exactly one of entries $0,\;1,\;2$ was deleted.
+Two entries were deleted before original index $5$, since it moved to index $3$. Four were deleted before original index $11$. So there are two deletions in each of three groups of original indices: $0$ through $4$, $6$ through $10$, and $12$ through $18$.
 
-There were originally three entries between entries $3$ and $7$. Two remain between their new indices $2$ and $5$. Exactly one of entries $4,\;5,\;6$ was deleted.
+In the middle group, the required separation permits only $(6,9)$, $(6,10)$, and $(7,10)$. Once this pair is chosen, the outer groups can be counted independently. They are separated by more than three positions, and the chosen middle pair determines the restrictions on each neighboring group.
 
-The third deletion is among entries $8,\;9,\;10,\;11$. Any choice of one entry from each group produces the specified indices. For each of the three choices in the first group, there are three choices in the second and four in the third. This gives $3\cdot 3\cdot 4=36$ ways.
+- For $(6,9)$, the only pair on the left is $(0,3)$. On the right, every index from $12$ through $18$ is available. Two of them can be chosen at least three apart in $4+3+2+1=10$ ways, by taking the smaller index from $12$ through $15$.
+- For $(6,10)$, the only pair on the left is again $(0,3)$. On the right, the available indices run from $13$ through $18$. This gives $3+2+1=6$ choices.
+- For $(7,10)$, the choices on the left are $(0,3)$, $(0,4)$, and $(1,4)$. On the right, the same six choices remain available.
+
+**Answer:** $10+6+3\cdot6=34$ ways.
 
 </Fragment>
 
@@ -140,15 +158,23 @@ The third deletion is among entries $8,\;9,\;10,\;11$. Any choice of one entry f
 
 <Problem number="10" id="arithmetic-natural-numbers-010" difficulty="hard">
 
-A display starts at $0$. One button adds one to the displayed number, and the other resets the display to zero. Over $12$ button presses, the display shows $0$ after exactly three presses, and it shows $5$ after the last press. The number immediately before the first and second resets is the same, and the number immediately before the third reset is one greater. Which of the twelve presses were resets?
+A display starts at $0$. One button adds one and the other resets the number to zero. Exactly four of $27$ presses were resets, and the final press left $4$ on the display. Just before the first reset, the number was positive. Just before each later reset, the number was at least two greater than it was just before the previous reset. Which of the twenty-seven presses could have been the four resets? Find all possibilities.
 
 <Fragment slot="answer">
 
-Each reset produces zero, and adding one to zero or a positive number produces a positive number. So three presses were resets and nine added one. Five of the additions came after the last reset, leaving four before it.
+Of the $27$ presses, four were resets and the last four added one. This leaves $19$ additions before the fourth reset. The numbers immediately before the resets show how those additions were distributed across the four blocks.
 
-The display just before each reset shows how many times one was added since the previous reset or since the start. The first two counts are equal, and the third is one greater. Subtracting that extra one leaves three equal groups with three additions in total. There was therefore one addition before each of the first two resets, and two additions between the second and third resets.
+The smallest permissible numbers before the resets are $1,\;3,\;5,\;7$. They sum to $16$, so three further additions must be distributed. The amounts added to these four minimum values cannot decrease, because otherwise the difference between two successive values would fall below two.
 
-The resets were the second, fourth, and seventh presses. That leaves five presses after the seventh, as required.
+If the last extra amount is three, the others are zero. If it is two, the second-to-last extra amount must be one. If it is one, exactly the last three extra amounts are one. The possible numbers just before the resets are $(1,3,5,10)$, $(1,3,6,9)$, and $(1,4,6,8)$.
+
+Each number counts the additions since the start or since the previous reset. Allowing one press for each reset itself gives these positions:
+
+- $2,\;6,\;12,\;23$
+- $2,\;6,\;13,\;23$
+- $2,\;7,\;14,\;23$
+
+In every case four additions remain after the fourth reset, as required.
 
 </Fragment>
 
@@ -160,11 +186,13 @@ Theory: [The number line](/theory/elementary/arithmetic/natural_numbers/#коо�
 
 <Problem number="11" id="arithmetic-natural-numbers-011" difficulty="easy">
 
-Points $A(8)$ and $B(17)$ are marked on the number line. How many points with natural-number coordinates lie strictly between $A$ and $B$? How many unit segments make up the whole segment $AB$?
+Every natural-number coordinate from $8$ through $17$ is marked blue, and every one from $14$ through $23$ is marked green. All marks that received both colors are removed. How many marks remain? How long is the largest gap between successive remaining marks?
 
 <Fragment slot="answer">
 
-The coordinates of the points strictly between $A$ and $B$ run from $9$ through $16$, so there are eight such points. Moving from $8$ to $17$ takes $17-8=9$ steps of one unit segment each. The endpoints belong to those segments but are excluded from the count of points strictly between $A$ and $B$.
+The marks from $14$ through $17$ received both colors. After their removal, the marks from $8$ through $13$ and from $18$ through $23$ remain. Each group contains six marks, for a total of twelve.
+
+Within each group the gap is one unit segment. Between the groups, the marks at $13$ and $18$ are now successive. Their gap of $18-13=5$ unit segments is the largest.
 
 </Fragment>
 
@@ -172,11 +200,13 @@ The coordinates of the points strictly between $A$ and $B$ run from $9$ through 
 
 <Problem number="12" id="arithmetic-natural-numbers-012" difficulty="easy">
 
-The point with coordinate $4$ on a number line is $12$ cm from the origin. How far is the point with coordinate $7$ from the origin?
+On one number scale the mark at $4$ is $12$ cm to the right of the origin. The zero of a second scale is placed at that mark, and the second scale has a unit segment of $2$ cm. Both scales increase to the right. At what point do both scales show the same natural-number coordinate?
 
 <Fragment slot="answer">
 
-Four unit segments cover $12$ cm, so each unit segment is $3$ cm long. There are seven such segments from the origin to the point with coordinate $7$. The distance is $21$ cm.
+The unit segment of the first scale is $3$ cm. The second scale begins $12$ cm to the right of the first. Moving from zero to one on both scales advances the first mark by $3$ cm and the second by $2$ cm. This reduces their separation by $1$ cm.
+
+Each move to the next coordinate works the same way. The marks meet after twelve such steps, at coordinate $12$ on both scales. That point is $36$ cm from the origin of the first scale.
 
 </Fragment>
 
@@ -184,13 +214,15 @@ Four unit segments cover $12$ cm, so each unit segment is $3$ cm long. There are
 
 <Problem number="13" id="arithmetic-natural-numbers-013" difficulty="medium">
 
-Six equally spaced marks are placed from left to right on a number line. The positive direction is to the right. The second mark has coordinate $9$, and the fifth has coordinate $21$. Find all six coordinates and the distance in unit segments from the origin to the first mark.
+Eight equally spaced marks with natural-number coordinates are placed from left to right on a number line. Two of the marks are at $12$ and $24$. At least two marks are before $12$, at least one is strictly between $12$ and $24$, and at least one is after $24$. The leftmost mark has coordinate less than $6$. Find the gap between consecutive marks and the coordinates of the first and last marks.
 
 <Fragment slot="answer">
 
-Three equal gaps separate the second and fifth marks. They span $21-9=12$ unit segments in all, so each gap spans four.
+The eight marks form seven gaps. At least two are before $12$ and at least one is after $24$, so there can be two, three, or four gaps from $12$ to $24$. That segment has length $12$, so the possible gap lengths are $6$, $4$, and $3$.
 
-The first mark is four units to the left of the second, giving coordinate $5$. Successive additions of four give $5,\;9,\;13,\;17,\;21,\;25$. The first mark is five unit segments from the origin.
+With a gap of $6$, two steps left from $12$ already reach zero, which is excluded. With a gap of $3$, two steps left are insufficient to get strictly below $6$. But three steps left and four gaps between $12$ and $24$ would use all seven gaps, leaving no mark after $24$.
+
+With a gap of $4$, exactly two steps left from $12$ give a permissible first mark at $4$. Three gaps lie between $12$ and $24$, leaving two after $24$. The last mark has coordinate $32$.
 
 </Fragment>
 
@@ -198,13 +230,15 @@ The first mark is four units to the left of the second, giving coordinate $5$. S
 
 <Problem number="14" id="arithmetic-natural-numbers-014" difficulty="medium">
 
-Two number scales are placed on top of each other with their origins and positive directions aligned. A unit segment is $2$ cm long on the first scale and $3$ cm long on the second. Both scales show all natural-number coordinates within $20$ cm of the origin. Which marks coincide? Give their coordinates on both scales.
+The unit segments of two scales are $4$ cm and $6$ cm long, respectively. The second scale's zero is $2$ cm to the right of the first scale's zero. Both scales increase to the right. They are visible through a window that starts at the first scale's zero and has a whole-number length in centimeters. Marks at the right boundary are visible. The window contains exactly twelve points where marks with natural-number coordinates on the two scales coincide. What lengths can the window have?
 
 <Fragment slot="answer">
 
-The second scale has marks at distances $3,\;6,\;9,\;12,\;15,\;18$ cm from the origin. On the first scale, the distances are obtained by adding twos. Of the listed distances, $6$, $12$, and $18$ cm are reached in this way.
+The first few natural-number marks of the second scale are at distances of $8$, $14$, $20$, and $26$ cm from the first scale's zero. The first coincidence is at $8$ cm. Advancing one step on the second scale gives a shift of $6$ cm, which is one step on the first scale plus $2$ cm. Advancing two steps on the second scale gives exactly three steps on the first.
 
-These distances span $3$, $6$, and $9$ unit segments on the first scale and $2$, $4$, and $6$ on the second. The coordinate pairs are $(3,2)$, $(6,4)$, and $(9,6)$.
+Coincidences therefore occur at every other mark on the second scale, $12$ cm apart. The twelfth coincidence is at $8+11\cdot12=140$ cm and the thirteenth at $152$ cm. The right boundary must include the twelfth coincidence and exclude the thirteenth.
+
+**Answer:** any whole number of centimeters from $140$ through $151$.
 
 </Fragment>
 
@@ -212,15 +246,19 @@ These distances span $3$, $6$, and $9$ unit segments on the first scale and $2$,
 
 <Problem number="15" id="arithmetic-natural-numbers-015" difficulty="hard">
 
-Eight marks are placed on the number line from $0$ to $18$, including both endpoints. Each gap between adjacent marks is either $2$ or $3$ unit segments long. Two gaps of length $2$ cannot occur consecutively. In how many ways can the marks be placed?
+Place thirteen marks on the number line from $0$ to $32$, including marks at $0$, $14$, and $32$. Each gap between consecutive marks is either two or three unit segments long. Two gaps of length two cannot occur consecutively. In how many ways can the marks be placed?
 
 <Fragment slot="answer">
 
-Eight marks create seven gaps. If every gap had length $2$, the total length would be $14$. To reach $18$, exactly four gaps must be one unit longer. So four gaps have length $3$ and three have length $2$.
+Thirteen marks form twelve gaps. If all gaps had length three, their total length would be $36$. Thus exactly four gaps have length two.
 
-Start with the four long gaps in order. There are five places to insert a short gap: one at each end and three between the long gaps. At most one short gap can go in each place. Choosing the three occupied places is equivalent to choosing the two empty ones. If the earlier empty place is first, there are four choices for the later one. If it is second, there are three choices, then two, then one. This gives $4+3+2+1=10$ ways.
+To the left of $14$ there must be one or four short gaps, since only those choices leave a length that can be filled with gaps of length three. Four short gaps would leave only two long gaps, whereas at least three are needed to separate four short ones. So the left side has one short and four long gaps, and the right side has three short and four long gaps.
 
-Each order of gap lengths determines exactly one placement: start at zero and lay out the gaps in that order.
+Four long gaps provide five slots for short gaps, one at each end and three in between. On the left, the one short gap can go into any of the five slots. On the right, three of the five slots must be occupied. Its two empty slots can be chosen in $4+3+2+1=10$ ways.
+
+Of the $5\cdot10=50$ combinations, exclude those where both gaps touching $14$ are short. The short gap on the left must then occupy the last slot. On the right, one short gap occupies the first slot and the other two occupy any two of the four remaining slots. This gives $3+2+1=6$ forbidden combinations.
+
+Each remaining sequence of gaps gives one placement of the marks. **Answer:** $50-6=44$ ways.
 
 </Fragment>
 
