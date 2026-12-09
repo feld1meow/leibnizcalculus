@@ -8,7 +8,7 @@ import Aside from "@/components/user-components/Aside.astro";
 import Steps from "@/components/user-components/Steps.astro";
 import Problem from "~/components/user-components/Problem.astro";
 
-When we [divide a polynomial](/theory/elementary/algebra/bezouts_theorem/polynomial_division/) $P(x)$ by the binomial $x - a$, the remainder is a number:
+When we divide a polynomial $P(x)$ by the binomial $x - a$, the remainder is a number:
 
 $$
 P(x) = (x - a)\,Q(x) + r.
@@ -26,7 +26,7 @@ $$
 P(x) = (x - a)\,Q(x) + P(a).
 $$
 
-Take $P(x) = x^3 - 3x^2 + 5x - 1$. The note on [polynomial long division](/theory/elementary/algebra/bezouts_theorem/polynomial_division/#деление-уголком) divides it by $x - 2$. Evaluating gives $P(2) = 2^3 - 3 \cdot 2^2 + 5 \cdot 2 - 1 = 5$. We get the same remainder in a single substitution.
+Take $P(x) = x^3 - 3x^2 + 5x - 1$. Long division by $x - 2$ leaves a remainder of $5$. Evaluating gives $P(2) = 2^3 - 3 \cdot 2^2 + 5 \cdot 2 - 1 = 5$. We get the same remainder in a single substitution.
 
 The advantage is even clearer for high-degree polynomials. Find the remainders when $P(x) = x^{100} - 3x^{51} + 2$ is divided by $x - 1$ and by $x + 1$. Long division would involve powers up to $100$. The theorem gives both remainders by substitution:
 
@@ -284,7 +284,7 @@ $$
 
 If $Q_1 \neq Q_2$, the left-hand side has degree $1 + \deg(Q_1 - Q_2) \geqslant 1$. The right-hand side is constant, so equality is impossible. Thus $Q_1 = Q_2$, and the remaining equality gives $r_1 = r_2$. $\blacksquare$
 
-The quotient and remainder are therefore unique. Long division, [Horner’s method](/theory/elementary/algebra/bezouts_theorem/horners_method/), and inspection all give the same remainder $P(a)$.
+The quotient and remainder are therefore unique. Long division, Horner’s method, and inspection all give the same remainder $P(a)$.
 
 ## Consequences
 
@@ -326,11 +326,10 @@ Two points with different horizontal coordinates determine a unique nonvertical 
 
 ### Roots and factorization
 
-By Corollary 1, each root found reduces the degree of the equation $P(x) = 0$ by one. Three notes show how to do this in practice:
+By Corollary 1, each root found reduces the degree of the equation $P(x) = 0$ by one.
 
-- [Horner’s method](/theory/elementary/algebra/bezouts_theorem/horners_method/) gives a quick way to divide by $x - a$ and evaluate $P(a)$.
-- [Integer roots of a polynomial](/theory/elementary/algebra/bezouts_theorem/integer_roots/) narrows down the search for roots.
-- [Higher-degree equations](/theory/elementary/algebra/bezouts_theorem/higher_degree_equations/) shows how to solve the remaining equation.
+- Horner’s method gives a quick way to divide by $x - a$ and evaluate $P(a)$.
+- For a polynomial with integer coefficients, any nonzero integer root divides the constant term. Once you find a root, divide out the corresponding linear factor and work with the quotient.
 
 ## Applications
 
@@ -382,7 +381,7 @@ Suppose a vault code must be shared among five people so that any three can reco
 
 </Steps>
 
-Take $s = 5$ and $P(x) = x^2 + 2x + 5$. The shares are $(1, 8)$, $(2, 13)$, $(3, 20)$, $(4, 29)$, and $(5, 40)$. People $1$, $2$, and $4$ recover $s + ux + vx^2$ by solving a [system of linear equations](/theory/elementary/algebra/linear_systems/cramer_and_gauss/#метод-гаусса):
+Take $s = 5$ and $P(x) = x^2 + 2x + 5$. The shares are $(1, 8)$, $(2, 13)$, $(3, 20)$, $(4, 29)$, and $(5, 40)$. People $1$, $2$, and $4$ recover $s + ux + vx^2$ by solving a system of linear equations:
 
 $$
 \begin{cases}
