@@ -133,7 +133,7 @@ import Faq from "~/components/home/Faq.astro";
 
 <SubjectPath
   title="<span>From arithmetic to</span> calculus"
-  description="Topics build on one another so you can learn without gaps. Choose a branch of mathematics to get started."
+  description="Study mathematics step by step and build a solid foundation."
   labels={{
     levels: "Level",
     subjects: "Branches",
@@ -154,14 +154,13 @@ import Faq from "~/components/home/Faq.astro";
 
 <PracticeShowcase
   title="Plenty of problems <span>for every topic</span>"
-  description="Put the theory to work right away. Every note includes problems, and the Practice section offers three levels of difficulty for each topic."
+  description="Reinforce what you learn with problems at three difficulty levels for every topic."
   problems={{ one: "problem", other: "problems" }}
   totalCaption="with answers, and more on the way"
   levels={[
     {
       difficulty: "easy",
       title: "Textbook level",
-      text: "Work out which method to use, then put it into practice.",
       problems: [
         {
           number: 13,
@@ -178,7 +177,6 @@ import Faq from "~/components/home/Faq.astro";
     {
       difficulty: "medium",
       title: "Advanced exam level",
-      text: "Like problems on competitive university entrance exams, these ask you to combine ideas, work with parameters, and check cases carefully.",
       problems: [
         {
           number: 7,
@@ -195,7 +193,6 @@ import Faq from "~/components/home/Faq.astro";
     {
       difficulty: "hard",
       title: "Olympiad level",
-      text: "Look for a creative idea, construct a proof, or investigate the general case.",
       problems: [
         {
           number: 19,
@@ -212,7 +209,6 @@ import Faq from "~/components/home/Faq.astro";
   ]}
   profile={{
     title: "Every problem you solve counts",
-    text: "Select the circle next to a problem’s number to mark it as solved. Your profile shows how many problems you’ve solved in each subject and topic. Progress is saved in your browser, so you can track it without an account.",
     href: "/en/profile/",
     cta: "Open your profile",
   }}
