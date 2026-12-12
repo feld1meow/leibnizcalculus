@@ -1,0 +1,747 @@
+---
+title: "Представление данных"
+description: "30 задач с решениями по теме «Представление данных»."
+lastUpdated: 2026-12-12
+---
+
+import Problem from "~/components/user-components/Problem.astro";
+
+## Таблицы и столбчатые диаграммы
+
+Теория: [Таблицы и столбчатые диаграммы](/theory/elementary/arithmetic/data_representation/)
+
+<Problem number="1" id="arithmetic-data-representation-001" difficulty="easy">
+
+По таблице объедините первые два и последние два отдела в категории. Постройте диаграмму с шагом 10 заказов.
+
+| Отдел  |   A |   B |   C |   D |
+| ------ | --: | --: | --: | --: |
+| Заказы |  32 |  48 |  26 |  54 |
+
+<Fragment slot="answer">
+
+Суммы $32+48=80$ и $26+54=80$. Оба столбца имеют высоту 8 шагов; итог 160.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="2" id="arithmetic-data-representation-002" difficulty="easy">
+
+В понедельник зарегистрировали 45 событий, во вторник на 15 больше, в среду вдвое меньше, чем во вторник. Составьте таблицу и определите высоты столбцов при шаге 5.
+
+<Fragment slot="answer">
+
+Значения: 45, 60, 30; высоты 9, 12, 6 шагов соответственно. Всего $135$ событий.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="3" id="arithmetic-data-representation-003" difficulty="easy">
+
+На диаграмме трёх непересекающихся категорий высоты 3, 7 и 5 делений. Всего 180 объектов. Восстановите таблицу.
+
+<Fragment slot="answer">
+
+Всего 15 делений; одно соответствует $180:15=12$. Значения 36, 84, 60.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="4" id="arithmetic-data-representation-004" difficulty="easy">
+
+В таблице по складам A и B указаны приходы 120 и 85, расходы 45 и 30. Начальных запасов нет. Какие значения нужно изобразить для остатков? На сколько отличаются высоты при шаге 5?
+
+<Fragment slot="answer">
+
+Остатки $120-45=75$ и $85-30=55$. Высоты 15 и 11 делений, разность 4 деления.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="5" id="arithmetic-data-representation-005" difficulty="easy">
+
+В первом отчёте столбец A высотой 6 делений при шаге 20, во втором B высотой 9 делений при шаге 10. Кто больше и на сколько?
+
+<Fragment slot="answer">
+
+A = 120, B = 90. A больше на 30; высоты в разных масштабах непосредственно несопоставимы.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="6" id="arithmetic-data-representation-006" difficulty="easy">
+
+На диаграмме показано количество деталей трёх типов. Сколько деталей останется, если исключить самый многочисленный тип? Сколько нужно добавить к меньшей категории, чтобы она сравнялась со второй по величине?
+
+<figure>
+  <svg
+    viewBox="0 0 360 178"
+    role="img"
+    aria-label="Столбчатая диаграмма: A — 32, B — 48, C — 72"
+  >
+    <line
+      x1="42"
+      y1="145.0"
+      x2="344"
+      y2="145.0"
+      stroke="currentColor"
+      stroke-opacity="0.25"
+    />
+    <text x="34" y="149.0" text-anchor="end" font-size="12" fill="currentColor">
+      {"0"}
+    </text>
+    <line
+      x1="42"
+      y1="121.0"
+      x2="344"
+      y2="121.0"
+      stroke="currentColor"
+      stroke-opacity="0.25"
+    />
+    <text x="34" y="125.0" text-anchor="end" font-size="12" fill="currentColor">
+      {"16"}
+    </text>
+    <line
+      x1="42"
+      y1="97.0"
+      x2="344"
+      y2="97.0"
+      stroke="currentColor"
+      stroke-opacity="0.25"
+    />
+    <text x="34" y="101.0" text-anchor="end" font-size="12" fill="currentColor">
+      {"32"}
+    </text>
+    <line
+      x1="42"
+      y1="73.0"
+      x2="344"
+      y2="73.0"
+      stroke="currentColor"
+      stroke-opacity="0.25"
+    />
+    <text x="34" y="77.0" text-anchor="end" font-size="12" fill="currentColor">
+      {"48"}
+    </text>
+    <line
+      x1="42"
+      y1="49.0"
+      x2="344"
+      y2="49.0"
+      stroke="currentColor"
+      stroke-opacity="0.25"
+    />
+    <text x="34" y="53.0" text-anchor="end" font-size="12" fill="currentColor">
+      {"64"}
+    </text>
+    <line
+      x1="42"
+      y1="25.0"
+      x2="344"
+      y2="25.0"
+      stroke="currentColor"
+      stroke-opacity="0.25"
+    />
+    <text x="34" y="29.0" text-anchor="end" font-size="12" fill="currentColor">
+      {"80"}
+    </text>
+    <line x1="42" y1="25" x2="42" y2="145" stroke="currentColor" />
+    <line x1="42" y1="145" x2="344" y2="145" stroke="currentColor" />
+    <text x="42" y="15" text-anchor="start" font-size="12" fill="currentColor">
+      {"Количество, шт."}
+    </text>
+    <rect
+      x="65"
+      y="97.0"
+      width="40"
+      height="48.0"
+      fill="currentColor"
+      fill-opacity="0.14"
+      stroke="currentColor"
+    />
+    <text
+      x="85"
+      y="163"
+      text-anchor="middle"
+      font-size="12"
+      fill="currentColor"
+    >
+      {"A"}
+    </text>
+    <text
+      x="85"
+      y="93.0"
+      text-anchor="middle"
+      font-size="12"
+      fill="currentColor"
+    >
+      {"32"}
+    </text>
+    <rect
+      x="135"
+      y="73.0"
+      width="40"
+      height="72.0"
+      fill="currentColor"
+      fill-opacity="0.14"
+      stroke="currentColor"
+    />
+    <text
+      x="155"
+      y="163"
+      text-anchor="middle"
+      font-size="12"
+      fill="currentColor"
+    >
+      {"B"}
+    </text>
+    <text
+      x="155"
+      y="69.0"
+      text-anchor="middle"
+      font-size="12"
+      fill="currentColor"
+    >
+      {"48"}
+    </text>
+    <rect
+      x="205"
+      y="37.0"
+      width="40"
+      height="108.0"
+      fill="currentColor"
+      fill-opacity="0.14"
+      stroke="currentColor"
+    />
+    <text
+      x="225"
+      y="163"
+      text-anchor="middle"
+      font-size="12"
+      fill="currentColor"
+    >
+      {"C"}
+    </text>
+    <text
+      x="225"
+      y="33.0"
+      text-anchor="middle"
+      font-size="12"
+      fill="currentColor"
+    >
+      {"72"}
+    </text>
+  </svg>
+  <figcaption>Число деталей по категориям; шкала начинается с нуля.</figcaption>
+</figure>
+
+<Fragment slot="answer">
+
+Значения 32, 48, 72. Остаётся $32+48=80$. К меньшей категории нужно добавить $48-32=16$ деталей.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="7" id="arithmetic-data-representation-007" difficulty="easy">
+
+В таблице три категории: 27, 36 и неизвестная. Последняя на 9 меньше суммы первых двух. Выберите наибольший шаг шкалы из 3, 6, 9, 12, при котором все столбцы заканчиваются на делениях.
+
+<Fragment slot="answer">
+
+Последняя $27+36-9=54$. Все три делятся на 9, а на 12 не делится 27. Шаг 9; высоты 3, 4, 6.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="8" id="arithmetic-data-representation-008" difficulty="easy">
+
+В отчёте по двум дням были 70 и 90 заявок. Затем выяснилось, что 10 заявок второго дня относятся к первому. Исправьте диаграмму с шагом 10 и сравните дни.
+
+<Fragment slot="answer">
+
+После переноса 80 и 80. Столбцы по 8 делений; сумма 160 не изменилась.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="9" id="arithmetic-data-representation-009" difficulty="easy">
+
+На диаграмме число исправных устройств равно 8 делениям, неисправных — 2. Одна отметка означает 15 устройств. После ремонта 15 устройств из второй группы перейдут в первую. Найдите новые высоты.
+
+<Fragment slot="answer">
+
+Исходно 120 и 30; после ремонта 135 и 15. Высоты 9 и 1 деление.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="10" id="arithmetic-data-representation-010" difficulty="easy">
+
+В таблице три маршрута имеют 24, 40 и 56 отправлений. Для двух первых маршрутов данные объединили. Сравните новые столбцы при шаге 8.
+
+<Fragment slot="answer">
+
+$24+40=64$, второй столбец 56. Высоты 8 и 7; первая категория больше на 8 отправлений.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="11" id="arithmetic-data-representation-011" difficulty="medium">
+
+Три столбца имеют целочисленные высоты в делениях. Второй выше первого на 2 деления, третий вдвое выше первого. Всего 140 объектов, шаг 10. Восстановите данные.
+
+<Fragment slot="answer">
+
+Сумма высот 14. Убираем 2 лишних деления второго; остаётся 12, то есть четыре высоты первого. Первый 3, второй 5, третий 6; данные 30, 50, 60.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="12" id="arithmetic-data-representation-012" difficulty="medium">
+
+Восстановите пропуски таблицы. Сколько деталей в первой смене второго цеха?
+
+| Цех   | Смена 1 | Смена 2 | Всего |
+| ----- | ------: | ------: | ----: |
+| A     |      55 |       ? |    90 |
+| B     |       ? |       ? |   110 |
+| Всего |     120 |      80 |   200 |
+
+<Fragment slot="answer">
+
+Первый цех: 55 и 35. Вторая строка: $120-55=65$ и $80-35=45$. Проверка $65+45=110$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="13" id="arithmetic-data-representation-013" difficulty="medium">
+
+Две диаграммы одной таблицы имеют шаги 12 и 18. На первой столбец A заканчивается на 9-м делении, B — на 6-м. На второй указаны только целые деления. Какие высоты должны быть у A и B? Может ли столбец C высотой 5 делений на первой диаграмме окончиться на делении второй?
+
+<Fragment slot="answer">
+
+A = 108, B = 72, значит 6 и 4 деления. C = 60; $60=18\cdot3+6$, поэтому нет.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="14" id="arithmetic-data-representation-014" difficulty="medium">
+
+Четыре категории дают суммарно 90 объектов. A и B вместе 48, B и C вместе 42, A и D вместе 48. Найдите C и D или объясните, почему данных недостаточно.
+
+<Fragment slot="answer">
+
+Из равенства $A+B=A+D$ следует $B=D$. Из суммы и $A+D=48$ следует $B+C=42$, что повторяет условие. Например, $(A,B,C,D)=(30,18,24,18)$ и $(28,20,22,20)$; единственного ответа нет.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="15" id="arithmetic-data-representation-015" difficulty="medium">
+
+На диаграмме отображены высоты в делениях, но отсутствует числовое значение шага. Разность наибольшего и наименьшего значения равна 27 объектам. После объединения двух меньших категорий какой столбец выше и на сколько?
+
+<figure>
+  <svg
+    viewBox="0 0 360 178"
+    role="img"
+    aria-label="Высоты столбцов: A — 4 деления, B — 5, C — 7"
+  >
+    <line
+      x1="42"
+      y1="145.0"
+      x2="344"
+      y2="145.0"
+      stroke="currentColor"
+      stroke-opacity="0.25"
+    />
+    <text x="34" y="149.0" text-anchor="end" font-size="12" fill="currentColor">
+      {"0"}
+    </text>
+    <line
+      x1="42"
+      y1="127.86"
+      x2="344"
+      y2="127.86"
+      stroke="currentColor"
+      stroke-opacity="0.25"
+    />
+    <text
+      x="34"
+      y="131.86"
+      text-anchor="end"
+      font-size="12"
+      fill="currentColor"
+    >
+      {"1"}
+    </text>
+    <line
+      x1="42"
+      y1="110.71"
+      x2="344"
+      y2="110.71"
+      stroke="currentColor"
+      stroke-opacity="0.25"
+    />
+    <text
+      x="34"
+      y="114.71"
+      text-anchor="end"
+      font-size="12"
+      fill="currentColor"
+    >
+      {"2"}
+    </text>
+    <line
+      x1="42"
+      y1="93.57"
+      x2="344"
+      y2="93.57"
+      stroke="currentColor"
+      stroke-opacity="0.25"
+    />
+    <text x="34" y="97.57" text-anchor="end" font-size="12" fill="currentColor">
+      {"3"}
+    </text>
+    <line
+      x1="42"
+      y1="76.43"
+      x2="344"
+      y2="76.43"
+      stroke="currentColor"
+      stroke-opacity="0.25"
+    />
+    <text x="34" y="80.43" text-anchor="end" font-size="12" fill="currentColor">
+      {"4"}
+    </text>
+    <line
+      x1="42"
+      y1="59.29"
+      x2="344"
+      y2="59.29"
+      stroke="currentColor"
+      stroke-opacity="0.25"
+    />
+    <text x="34" y="63.29" text-anchor="end" font-size="12" fill="currentColor">
+      {"5"}
+    </text>
+    <line
+      x1="42"
+      y1="42.14"
+      x2="344"
+      y2="42.14"
+      stroke="currentColor"
+      stroke-opacity="0.25"
+    />
+    <text x="34" y="46.14" text-anchor="end" font-size="12" fill="currentColor">
+      {"6"}
+    </text>
+    <line
+      x1="42"
+      y1="25.0"
+      x2="344"
+      y2="25.0"
+      stroke="currentColor"
+      stroke-opacity="0.25"
+    />
+    <text x="34" y="29.0" text-anchor="end" font-size="12" fill="currentColor">
+      {"7"}
+    </text>
+    <line x1="42" y1="25" x2="42" y2="145" stroke="currentColor" />
+    <line x1="42" y1="145" x2="344" y2="145" stroke="currentColor" />
+    <text x="42" y="15" text-anchor="start" font-size="12" fill="currentColor">
+      {"Высота, дел."}
+    </text>
+    <rect
+      x="65"
+      y="76.43"
+      width="40"
+      height="68.57"
+      fill="currentColor"
+      fill-opacity="0.14"
+      stroke="currentColor"
+    />
+    <text
+      x="85"
+      y="163"
+      text-anchor="middle"
+      font-size="12"
+      fill="currentColor"
+    >
+      {"A"}
+    </text>
+    <text
+      x="85"
+      y="72.43"
+      text-anchor="middle"
+      font-size="12"
+      fill="currentColor"
+    >
+      {"4"}
+    </text>
+    <rect
+      x="135"
+      y="59.29"
+      width="40"
+      height="85.71"
+      fill="currentColor"
+      fill-opacity="0.14"
+      stroke="currentColor"
+    />
+    <text
+      x="155"
+      y="163"
+      text-anchor="middle"
+      font-size="12"
+      fill="currentColor"
+    >
+      {"B"}
+    </text>
+    <text
+      x="155"
+      y="55.29"
+      text-anchor="middle"
+      font-size="12"
+      fill="currentColor"
+    >
+      {"5"}
+    </text>
+    <rect
+      x="205"
+      y="25.0"
+      width="40"
+      height="120.0"
+      fill="currentColor"
+      fill-opacity="0.14"
+      stroke="currentColor"
+    />
+    <text
+      x="225"
+      y="163"
+      text-anchor="middle"
+      font-size="12"
+      fill="currentColor"
+    >
+      {"C"}
+    </text>
+    <text
+      x="225"
+      y="21.0"
+      text-anchor="middle"
+      font-size="12"
+      fill="currentColor"
+    >
+      {"7"}
+    </text>
+  </svg>
+  <figcaption>
+    Высоты столбцов в делениях; число объектов на деление неизвестно.
+  </figcaption>
+</figure>
+
+<Fragment slot="answer">
+
+Шаг $27:3=9$. Объединённый столбец $9\cdot9=81$, другой $7\cdot9=63$. Разность 18.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="16" id="arithmetic-data-representation-016" difficulty="medium">
+
+В таблице по дням A, B, C всего 150 событий; A вдвое больше B. После переноса 15 событий из A в C все три значения стали равны. Восстановите исходные данные или докажите невозможность.
+
+<Fragment slot="answer">
+
+При равенстве каждый день содержит 50. До переноса A = 65, B = 50, C = 35. Но 65 не равно $2\cdot50$. Условия несовместимы.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="17" id="arithmetic-data-representation-017" difficulty="medium">
+
+В двух таблицах по разным периодам указаны 40 и 60 обращений. Первый период длился 2 дня, второй 5 дней; в пределах каждого периода число обращений ежедневно одинаково. Постройте сравнение на один день и объясните отличие.
+
+<Fragment slot="answer">
+
+$40:2=20$, $60:5=12$. Второй общий столбец выше, но при сравнении за день первый выше на 8. При шаге 4 высоты 5 и 3.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="18" id="arithmetic-data-representation-018" difficulty="medium">
+
+Четыре столбца соответствуют 10, 20, 30 и 40 объектам. Один столбец ошибочно увеличен вдвое, а общий итог отчёта стал 130. Найдите ошибку и исправленную высоту при шаге 5.
+
+<Fragment slot="answer">
+
+Исходный итог 100, избыток 30. Удвоили 30, получив 60. Нужно заменить 12 делений на 6.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="19" id="arithmetic-data-representation-019" difficulty="medium">
+
+Столбцы A, B, C имеют высоты 2, 5 и 8 шагов. Между A и C перенесли 18 объектов из C в A; после этого все высоты совпали. Найдите шаг и исходные значения.
+
+<Fragment slot="answer">
+
+Для выравнивания A должен вырасти с 2 до 5 шагов, то есть на 3. Шаг $18:3=6$. Значения 12, 30, 48.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="20" id="arithmetic-data-representation-020" difficulty="medium">
+
+В таблице по трём отделам за два периода итоги отделов 50, 70, 90; в первом периоде каждый отдел дал на 10 меньше, чем во втором. Восстановите таблицу и итоги периодов.
+
+<Fragment slot="answer">
+
+Для каждого отдела вычитаем 10 из итога и делим на 2: 20, 30, 40. Второй период 30, 40, 50. Итоги 90 и 120.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="21" id="arithmetic-data-representation-021" difficulty="hard">
+
+Три разных положительных столбца имеют высоты в целых делениях. Сумма высот 21, наибольшая высота вдвое больше наименьшей. Найдите все наборы.
+
+<Fragment slot="answer">
+
+Пусть минимум $m$, максимум $2m$, средняя высота $21-3m$. Для её строгого расположения между крайними нужны $m<21-3m<2m$, то есть $4m<21$ и $5m>21$. Единственное натуральное $m=5$. Средняя высота 6, максимум 10. Набор (5,6,10) действительно подходит.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="22" id="arithmetic-data-representation-022" difficulty="hard">
+
+Четыре столбца имеют различные положительные целые высоты, сумма равна 18, максимум не превышает 7. Найдите все наборы в порядке возрастания.
+
+<Fragment slot="answer">
+
+Четыре высоты с максимумом не больше 5 дают не более $2+3+4+5=14$. При максимуме 6 остальные дают 12; наибольшая сумма трёх различных чисел из 1–5 равна $3+4+5=12$, значит (3,4,5,6). При максимуме 7 три меньших дают 11. Если наименьшее 1, остальные в сумме 10: (4,6); если 2, остальные в сумме 9: (3,6) или (4,5); если 3, остальные не меньше 4 и 5, сумма не меньше 9, а нужно 8. Итого (1,4,6,7), (2,3,6,7), (2,4,5,7), (3,4,5,6).
+
+</Fragment>
+
+</Problem>
+
+<Problem number="23" id="arithmetic-data-representation-023" difficulty="hard">
+
+Сколькими способами можно заполнить таблицу положительными попарно различными целыми числами? Итоговые значения не считаются ячейками, на которые распространяется условие различия.
+
+|       |   C |   D | Всего |
+| ----- | --: | --: | ----: |
+| A     |   ? |   ? |    15 |
+| B     |   ? |   ? |    17 |
+| Всего |  16 |  16 |    32 |
+
+<Fragment slot="answer">
+
+Пусть верхняя левая ячейка $a$. Остальные: $15-a$, $16-a$, $a+1$. Положительность даёт $1\le a\le14$. Равенство возможно при $a=8$ (первая и третья) или $a=7$ (вторая и четвёртая); остальные пары либо отличаются на 1, либо требовали бы нечётное число разделить пополам. Итого 12 способов.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="24" id="arithmetic-data-representation-024" difficulty="hard">
+
+На двух диаграммах одной таблицы шаги 4 и 6. Три различных положительных значения оканчиваются на целых делениях обеих шкал. Всего 120 объектов. Найдите все наборы значений без учёта порядка.
+
+<Fragment slot="answer">
+
+Общее значение должно быть кратно 12: кратные 4 идут по 4, и среди трёх последовательных таких кратных только одно делится на 6. Делим значения на 12; получаем три различных положительных числа с суммой 10. Если минимум 1, остальные дают 9: пары (2,7), (3,6), (4,5). Если минимум 2, остальные дают 8: (3,5). Если минимум не меньше 3, сумма не меньше 3+4+5=12. Умножаем на 12: (12,24,84), (12,36,72), (12,48,60), (24,36,60).
+
+</Fragment>
+
+</Problem>
+
+<Problem number="25" id="arithmetic-data-representation-025" difficulty="hard">
+
+Пять непересекающихся категорий имеют различные положительные целые высоты. Всего 25 делений. Докажите, что максимальная высота не может быть меньше 7, и найдите все наборы с максимальной высотой 7.
+
+<Fragment slot="answer">
+
+При максимуме 6 сумма не превосходит $2+3+4+5+6=20$, значит нужен максимум не меньше 7. При максимуме 7 сумма пяти самых больших равна $3+4+5+6+7=25$. Чтобы получить 25, необходимо взять именно эти пять высот: замена любой на меньшую уменьшит сумму. Единственный набор 3,4,5,6,7.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="26" id="arithmetic-data-representation-026" difficulty="hard">
+
+В отчёте три столбца A, B, C, сумма 84. При переносе одного и того же положительного числа объектов из A в B, затем из B в C все значения становятся равными. Найдите все исходные тройки, если A и C различаются не более чем на 10 объектов.
+
+<Fragment slot="answer">
+
+Итог каждого 28. При переносе $k$ средний B не меняется, A уменьшается на $k$, C увеличивается на $k$. Исходные $(28+k,28,28-k)$; разность $2k\le10$, значит $k=1,2,3,4,5$. Все пять вариантов допустимы.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="27" id="arithmetic-data-representation-027" difficulty="hard">
+
+В таблице $2\times2$ с фиксированными итогами строк и столбцов верхняя левая ячейка увеличилась на 7. Докажите, что сумма произведений чисел в двух диагоналях (сумма $ad+bc$ для строк $(a,b)$ и $(c,d)$) не обязательно сохраняется. Приведите две допустимые таблицы с одинаковыми итогами и разными такими суммами.
+
+<Fragment slot="answer">
+
+При сохранении итогов верхняя правая и нижняя левая уменьшаются на 7, нижняя правая увеличивается на 7. Например, исходная таблица имеет все ячейки 10; новая — строки (17,3), (3,17). Все итоги равны 20. Сумма произведений была $10\cdot10+10\cdot10=200$, стала $17\cdot17+3\cdot3=298$. Значит, итоги не определяют эту сумму.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="28" id="arithmetic-data-representation-028" difficulty="hard">
+
+У четырёх столбцов положительные целые высоты. Если убрать любой один, сумма оставшихся не меньше 12. Докажите, что исходная сумма не меньше 16, и приведите пример равенства.
+
+<Fragment slot="answer">
+
+Сложим четыре условия: каждое значение учитывается трижды, так что утроенная сумма не меньше 48, сумма не меньше 16. Четыре высоты по 4 дают равенство.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="29" id="arithmetic-data-representation-029" difficulty="hard">
+
+В четырёх категориях A, B, C, D положительные целые количества. A+B=30, B+C=34, C+D=40. Сумма всех четырёх 70, A меньше B и D меньше C. Найдите все варианты.
+
+<Fragment slot="answer">
+
+Пусть B=$b$. Тогда A=$30-b$, C=$34-b$, D=$6+b$. Из $A<B$ следует $b\ge16$, из $D<C$ следует $b\le13$. Несовместимо, решений нет.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="30" id="arithmetic-data-representation-030" difficulty="hard">
+
+Пять столбцов содержат суммарно 50 объектов; значения положительны, различны и кратны 2. Докажите, что хотя бы один столбец не меньше 14, и найдите пример, где максимум ровно 14.
+
+<Fragment slot="answer">
+
+Если все меньше 14, пять наибольших допустимых значений — 4, 6, 8, 10, 12, сумма 40. При максимуме 14 пять наибольших — 6, 8, 10, 12, 14, сумма 50. Этот набор реализует границу.
+
+</Fragment>
+
+</Problem>
