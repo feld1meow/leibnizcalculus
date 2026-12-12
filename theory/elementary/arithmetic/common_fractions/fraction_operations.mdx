@@ -1,0 +1,268 @@
+---
+title: "Арифметические операции с обыкновенными дробями"
+description: "Сложение, вычитание, умножение и деление дробей, смешанные числа и проверка результатов."
+lastUpdated: 2026-12-12
+---
+
+import PracticeLink from "@/components/user-components/PracticeLink.astro";
+import Problem from "~/components/user-components/Problem.astro";
+
+В формулах ниже $a,c$ — неотрицательные целые числа, $b,d$ — положительные целые числа. Дроби можно приводить к общему знаменателю и сравнивать. Теперь расширим четыре арифметические операции на неотрицательные дробные числа. Для вычитания пока требуем, чтобы уменьшаемое было не меньше вычитаемого.
+
+## Сложение и вычитание
+
+Древнеегипетская арифметика оперировала целыми числами и единичными дробями; вычисления часто требовали переразложения долей. В трактате аль-Уклидиси X века систематически рассматриваются арифметические операции с дробями. Современные правила используют единый принцип изменения размера долей и избегают необходимости работать только с единичными дробями.
+
+Складывать и вычитать можно количества долей одинакового размера. Поэтому
+
+$$
+\frac ab+\frac cb=\frac{a+c}{b},\qquad \frac ab-\frac cb=\frac{a-c}{b}\quad(a\ge c).
+$$
+
+При разных знаменателях приводим дроби к общему знаменателю. В частности,
+
+$$
+\frac ab+\frac cd=\frac{ad+bc}{bd},\qquad \frac ab-\frac cd=\frac{ad-bc}{bd}\quad(ad\ge bc).
+$$
+
+Рассмотрим сложение половины и трети одной и той же единицы. Разделив единицу на шестые доли, получим
+
+$$
+\frac12+\frac13=\frac36+\frac26=\frac56.
+$$
+
+<figure>
+  <svg viewBox="0 0 360 146" class="mx-auto h-auto w-full max-w-lg" role="img" aria-label="Половина и треть одной единицы разделены на шестые доли: три шестых плюс две шестых дают пять шестых. Доли второго слагаемого отмечены диагоналями.">
+    <rect x="100" y="12" width="40" height="24" fill="currentColor" fill-opacity="0.20" />
+    <rect x="140" y="12" width="40" height="24" fill="currentColor" fill-opacity="0.20" />
+    <rect x="180" y="12" width="40" height="24" fill="currentColor" fill-opacity="0.20" />
+    <rect x="100" y="12" width="240" height="24" fill="none" stroke="currentColor" stroke-width="1" />
+    <path d="M140 12 V36" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="3 3" />
+    <path d="M180 12 V36" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="3 3" />
+    <path d="M220 12 V36" fill="none" stroke="currentColor" stroke-width="1" />
+    <path d="M260 12 V36" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="3 3" />
+    <path d="M300 12 V36" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="3 3" />
+    <text x="91" y="29" fill="currentColor" text-anchor="end" font-size="13">{"1/2 = 3/6"}</text>
+    <rect x="100" y="58" width="40" height="24" fill="currentColor" fill-opacity="0.20" />
+    <path d="M105 78 L135 62" fill="none" stroke="currentColor" stroke-width="1" />
+    <rect x="140" y="58" width="40" height="24" fill="currentColor" fill-opacity="0.20" />
+    <path d="M145 78 L175 62" fill="none" stroke="currentColor" stroke-width="1" />
+    <rect x="100" y="58" width="240" height="24" fill="none" stroke="currentColor" stroke-width="1" />
+    <path d="M140 58 V82" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="3 3" />
+    <path d="M180 58 V82" fill="none" stroke="currentColor" stroke-width="1" />
+    <path d="M220 58 V82" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="3 3" />
+    <path d="M260 58 V82" fill="none" stroke="currentColor" stroke-width="1" />
+    <path d="M300 58 V82" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="3 3" />
+    <text x="91" y="75" fill="currentColor" text-anchor="end" font-size="13">{"1/3 = 2/6"}</text>
+    <text x="15" y="75" fill="currentColor" text-anchor="middle" font-size="17">{"+"}</text>
+    <path d="M100 96 H340" fill="none" stroke="currentColor" stroke-width="1" stroke-opacity="0.45" />
+    <rect x="100" y="110" width="40" height="24" fill="currentColor" fill-opacity="0.20" stroke="currentColor" stroke-width="1" />
+    <rect x="140" y="110" width="40" height="24" fill="currentColor" fill-opacity="0.20" stroke="currentColor" stroke-width="1" />
+    <rect x="180" y="110" width="40" height="24" fill="currentColor" fill-opacity="0.20" stroke="currentColor" stroke-width="1" />
+    <rect x="220" y="110" width="40" height="24" fill="currentColor" fill-opacity="0.20" stroke="currentColor" stroke-width="1" />
+    <path d="M225 130 L255 114" fill="none" stroke="currentColor" stroke-width="1" />
+    <rect x="260" y="110" width="40" height="24" fill="currentColor" fill-opacity="0.20" stroke="currentColor" stroke-width="1" />
+    <path d="M265 130 L295 114" fill="none" stroke="currentColor" stroke-width="1" />
+    <rect x="300" y="110" width="40" height="24" fill="none" stroke="currentColor" stroke-width="1" />
+    <text x="91" y="127" fill="currentColor" text-anchor="end" font-size="13">{"5/6"}</text>
+  </svg>
+</figure>
+
+На первых двух полосах сплошные линии обозначают исходное разбиение, пунктирные — дополнительные границы шестых долей. Диагональными штрихами отмечены доли второго слагаемого. Теперь все пять долей имеют одинаковый размер и могут быть объединены в одной полосе.
+
+При вычитании используется тот же принцип: половина единицы состоит из двух четвертей, поэтому
+
+$$
+\frac34-\frac12=\frac34-\frac24=\frac14.
+$$
+
+<figure>
+  <svg viewBox="0 0 360 140" class="mx-auto h-auto w-full max-w-lg" role="img" aria-label="Три четверти единицы. Две из трёх закрашенных четвертей перечёркнуты, остаётся одна четверть.">
+    <rect x="100" y="12" width="60" height="24" fill="currentColor" fill-opacity="0.20" stroke="currentColor" stroke-width="1" />
+    <rect x="160" y="12" width="60" height="24" fill="currentColor" fill-opacity="0.20" stroke="currentColor" stroke-width="1" />
+    <rect x="220" y="12" width="60" height="24" fill="currentColor" fill-opacity="0.20" stroke="currentColor" stroke-width="1" />
+    <rect x="280" y="12" width="60" height="24" fill="none" stroke="currentColor" stroke-width="1" />
+    <text x="91" y="29" fill="currentColor" text-anchor="end" font-size="13">{"3/4"}</text>
+    <rect x="100" y="58" width="60" height="24" fill="currentColor" fill-opacity="0.20" stroke="currentColor" stroke-width="1" />
+    <rect x="160" y="58" width="60" height="24" fill="currentColor" fill-opacity="0.20" stroke="currentColor" stroke-width="1" />
+    <path d="M166 62 L214 78 M166 78 L214 62" fill="none" stroke="currentColor" stroke-width="1" />
+    <rect x="220" y="58" width="60" height="24" fill="currentColor" fill-opacity="0.20" stroke="currentColor" stroke-width="1" />
+    <path d="M226 62 L274 78 M226 78 L274 62" fill="none" stroke="currentColor" stroke-width="1" />
+    <rect x="280" y="58" width="60" height="24" fill="none" stroke="currentColor" stroke-width="1" />
+    <text x="91" y="75" fill="currentColor" text-anchor="end" font-size="13">{"3/4 − 2/4"}</text>
+    <rect x="100" y="104" width="60" height="24" fill="currentColor" fill-opacity="0.20" stroke="currentColor" stroke-width="1" />
+    <rect x="160" y="104" width="60" height="24" fill="none" stroke="currentColor" stroke-width="1" />
+    <rect x="220" y="104" width="60" height="24" fill="none" stroke="currentColor" stroke-width="1" />
+    <rect x="280" y="104" width="60" height="24" fill="none" stroke="currentColor" stroke-width="1" />
+    <text x="91" y="121" fill="currentColor" text-anchor="end" font-size="13">{"1/4"}</text>
+  </svg>
+</figure>
+
+Из трёх закрашенных четвертей удаляются две (они перечёркнуты). Остаётся одна четверть, а размер каждой доли не меняется.
+
+Например, $\frac7{12}+\frac5{18}=\frac{21}{36}+\frac{10}{36}=\frac{31}{36}$. Формула через произведение знаменателей универсальна, но использование меньшего общего знаменателя сокращает вычисления. Складывать знаменатели нельзя: $\frac12+\frac12=1$, а не $\frac24$.
+
+## Умножение
+
+Умножение на $\frac cd$ означает разделить исходное количество на $d$ равных частей и взять $c$ таких частей. Если $c>d$, частей берётся больше, чем содержится в исходном количестве. Каждая $d$-я часть от $\frac ab$ состоит из $a$ долей размера $\frac{1}{bd}$, поскольку каждую исходную долю разделили ещё на $d$. Взяв $c$ таких частей, получим
+
+$$
+\frac ab\cdot\frac cd=\frac{ac}{bd}.
+$$
+
+<figure>
+  <svg viewBox="0 0 360 165" class="mx-auto h-auto w-full max-w-lg" role="img" aria-label="Прямоугольник из 12 клеток: пересечение первых трёх столбцов и двух строк содержит 6 клеток.">
+    <rect x="84" y="26" width="48" height="35" fill="currentColor" stroke="currentColor" stroke-width="1" fill-opacity="0.20" />
+    <path d="M89 56 L127 31" stroke="currentColor" stroke-width="1.5" />
+    <rect x="132" y="26" width="48" height="35" fill="currentColor" stroke="currentColor" stroke-width="1" fill-opacity="0.20" />
+    <path d="M137 56 L175 31" stroke="currentColor" stroke-width="1.5" />
+    <rect x="180" y="26" width="48" height="35" fill="currentColor" stroke="currentColor" stroke-width="1" fill-opacity="0.20" />
+    <path d="M185 56 L223 31" stroke="currentColor" stroke-width="1.5" />
+    <rect x="228" y="26" width="48" height="35" fill="none" stroke="currentColor" stroke-width="1" />
+    <rect x="84" y="61" width="48" height="35" fill="currentColor" stroke="currentColor" stroke-width="1" fill-opacity="0.20" />
+    <path d="M89 91 L127 66" stroke="currentColor" stroke-width="1.5" />
+    <rect x="132" y="61" width="48" height="35" fill="currentColor" stroke="currentColor" stroke-width="1" fill-opacity="0.20" />
+    <path d="M137 91 L175 66" stroke="currentColor" stroke-width="1.5" />
+    <rect x="180" y="61" width="48" height="35" fill="currentColor" stroke="currentColor" stroke-width="1" fill-opacity="0.20" />
+    <path d="M185 91 L223 66" stroke="currentColor" stroke-width="1.5" />
+    <rect x="228" y="61" width="48" height="35" fill="none" stroke="currentColor" stroke-width="1" />
+    <rect x="84" y="96" width="48" height="35" fill="none" stroke="currentColor" stroke-width="1" />
+    <rect x="132" y="96" width="48" height="35" fill="none" stroke="currentColor" stroke-width="1" />
+    <rect x="180" y="96" width="48" height="35" fill="none" stroke="currentColor" stroke-width="1" />
+    <rect x="228" y="96" width="48" height="35" fill="none" stroke="currentColor" stroke-width="1" />
+    <text x="156" y="16" fill="currentColor" text-anchor="middle" font-size="13">{"3/4 ширины"}</text>
+    <text x="45" y="63" fill="currentColor" text-anchor="middle" font-size="13">{"2/3"}</text>
+    <text x="45" y="80" fill="currentColor" text-anchor="middle" font-size="13">{"высоты"}</text>
+    <text x="180" y="150" fill="currentColor" text-anchor="middle" font-size="13">{"6 из 12 клеток"}</text>
+  </svg>
+</figure>
+
+На рисунке прямоугольник разделён на 4 столбца и 3 строки. Пересечение трёх столбцов и двух строк содержит 6 из 12 клеток: $\frac34\cdot\frac23=\frac6{12}=\frac12$. Модель иллюстрирует случай двух правильных дробей; для неправильной дроби количество долей может превышать единицу. Общие множители числителя и знаменателя произведения удобно сокращать до вычисления произведений: $\frac{14}{15}\cdot\frac{25}{21}=\frac{2\cdot 5}{3\cdot 3}=\frac{10}{9}$.
+
+## Деление
+
+Деление позволяет определить, сколько раз величина, соответствующая делителю, содержится в делимом. Частное не обязательно является целым числом. Например,
+
+$$
+\frac34:\frac12=\frac32=1\frac12.
+$$
+
+<figure>
+  <svg viewBox="0 0 360 151" class="mx-auto h-auto w-full max-w-lg" role="img" aria-label="Делитель равен двум четвертям. Делимое равно трём четвертям: две из них составляют один делитель, оставшаяся четверть — половину делителя.">
+    <rect x="100" y="20" width="56" height="26" fill="currentColor" fill-opacity="0.20" stroke="currentColor" stroke-width="1" />
+    <rect x="156" y="20" width="56" height="26" fill="currentColor" fill-opacity="0.20" stroke="currentColor" stroke-width="1" />
+    <rect x="212" y="20" width="56" height="26" fill="none" stroke="currentColor" stroke-width="1" />
+    <rect x="268" y="20" width="56" height="26" fill="none" stroke="currentColor" stroke-width="1" />
+    <text x="91" y="38" fill="currentColor" text-anchor="end" font-size="13">{"1/2"}</text>
+    <rect x="100" y="82" width="56" height="26" fill="currentColor" fill-opacity="0.20" stroke="currentColor" stroke-width="1" />
+    <rect x="156" y="82" width="56" height="26" fill="currentColor" fill-opacity="0.20" stroke="currentColor" stroke-width="1" />
+    <rect x="212" y="82" width="56" height="26" fill="currentColor" fill-opacity="0.20" stroke="currentColor" stroke-width="1" />
+    <rect x="268" y="82" width="56" height="26" fill="none" stroke="currentColor" stroke-width="1" />
+    <text x="91" y="100" fill="currentColor" text-anchor="end" font-size="13">{"3/4"}</text>
+    <path d="M100 14 V9 H212 V14" fill="none" stroke="currentColor" stroke-width="1" />
+    <text x="156" y="60" fill="currentColor" text-anchor="middle" font-size="13">{"делитель"}</text>
+    <path d="M100 114 V122 H212 V114" fill="none" stroke="currentColor" stroke-width="1" />
+    <path d="M212 114 V122 H268 V114" fill="none" stroke="currentColor" stroke-width="1" />
+    <text x="156" y="139" fill="currentColor" text-anchor="middle" font-size="13">{"1 делитель"}</text>
+    <text x="268" y="139" fill="currentColor" text-anchor="middle" font-size="13">{"1/2 делителя"}</text>
+    <path d="M212 80 V110" fill="none" stroke="currentColor" stroke-width="2" />
+  </svg>
+</figure>
+
+Обе полосы изображают одну и ту же единицу. Делитель состоит из двух четвертей, а делимое — из трёх. В делимом содержится один полный делитель и ещё одна четверть, равная половине делителя. Поэтому частное равно $1\frac12$.
+
+В общем случае нужно найти число, которое при умножении на делитель даст делимое. При $c>0$ таким числом является $\frac{ad}{bc}$, ведь
+
+$$
+\frac{ad}{bc}\cdot\frac cd=\frac{adc}{bcd}=\frac ab.
+$$
+
+Оно единственно: если ещё одна дробь $\frac{x}{y}$ удовлетворяет условию $\frac{x}{y}\cdot\frac cd=\frac ab$, то по правилу умножения и критерию равенства дробей $bcx=ady$. Значит, $\frac{x}{y}=\frac{ad}{bc}$. Таким образом,
+
+$$
+\frac ab:\frac cd=\frac{ad}{bc}=\frac ab\cdot\frac dc,\qquad c>0.
+$$
+
+Например, $\frac34:\frac25=\frac{15}{8}$. Проверка: $\frac{15}{8}\cdot\frac25=\frac34$. Деление положительного числа на дробь меньше единицы увеличивает это число: при $0<c<d$ множитель $\frac dc$ больше единицы. Деление на нуль не определено: при ненулевом делимом частное не существует, а при нулевом делимом любое число удовлетворяет условию обратной операции, поэтому единственного частного нет.
+
+## Смешанные числа и законы арифметики
+
+Перед вычислением смешанные числа можно заменить неправильными дробями. Например,
+
+$$
+2\frac13-1\frac56=\frac73-\frac{11}{6}=\frac{14-11}{6}=\frac12.
+$$
+
+Переместительный, сочетательный и распределительный законы сложения и умножения сохраняются: для сложения это видно после выражения всех слагаемых в одном знаменателе, для умножения — из переместительного и сочетательного законов для натуральных множителей; распределительный закон получается приведением обеих частей к общему знаменателю. Порядок действий остаётся прежним. Не применяем переместительный закон к вычитанию и делению.
+
+## Площадь пластины и раскрой прутка
+
+Прямоугольная пластина имеет размеры $\frac34$ м и $\frac23$ м. Площадь равна $\frac12$ м²: число квадратных долей метрового квадрата определяется произведением. Из прутка длиной $\frac{15}{8}$ м можно получить ровно $\frac{15}{8}:\frac38=5$ деталей длиной $\frac38$ м при допущении, что резка не расходует материал. Реальный припуск нужно учитывать отдельно.
+
+## Итоги
+
+Сложение и вычитание требуют одинаковых долей; умножение уточняет разбиение, деление восстанавливает неизвестный множитель. Сокращение, оценка величины и обратная операция помогают проверять вычисления.
+
+## Самопроверка
+
+<Problem number="1" id="arithmetic-common-fractions-fraction-operations-theory-001">
+
+Вычислите $\frac{2}{9}+\frac{5}{6}$.
+
+<Fragment slot="answer">
+
+$\frac{4}{18}+\frac{15}{18}=\frac{19}{18}$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="2" id="arithmetic-common-fractions-fraction-operations-theory-002">
+
+Вычислите $\frac{7}{8}-\frac{1}{6}$.
+
+<Fragment slot="answer">
+
+$\frac{21}{24}-\frac{4}{24}=\frac{17}{24}$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="3" id="arithmetic-common-fractions-fraction-operations-theory-003">
+
+Вычислите $\frac{9}{14}\cdot \frac{7}{12}$.
+
+<Fragment slot="answer">
+
+$\frac{3}{8}$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="4" id="arithmetic-common-fractions-fraction-operations-theory-004">
+
+Вычислите $\frac{5}{9}:\frac{10}{3}$ и проверьте умножением.
+
+<Fragment slot="answer">
+
+$\frac{1}{6}$; $\frac{1}{6}\cdot \frac{10}{3}=\frac{5}{9}$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="5" id="arithmetic-common-fractions-fraction-operations-theory-005">
+
+Почему деление на $\frac{0}{7}$ недопустимо?
+
+<Fragment slot="answer">
+
+Дробь $\frac07$ равна нулю. При ненулевом делимом частное не существует, при нулевом — не определяется однозначно.
+
+</Fragment>
+
+</Problem>
+
+<PracticeLink href="/practice/elementary/arithmetic/common_fractions/" />

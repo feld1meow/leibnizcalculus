@@ -1,0 +1,425 @@
+---
+title: "Смешанные числа и преобразование неправильных дробей"
+description: "Выделение целой части делением с остатком и обратное преобразование смешанного числа."
+lastUpdated: 2026-12-12
+---
+
+import PracticeLink from "@/components/user-components/PracticeLink.astro";
+import Problem from "~/components/user-components/Problem.astro";
+
+Неправильная дробь учитывает все доли, но не показывает непосредственно число полных единиц. Используем [деление с остатком](/theory/elementary/arithmetic/divisibility/division_with_remainder/), чтобы получить другую запись того же числа.
+
+## Смешанная запись
+
+В папирусе Ринда целые количества соседствуют с единичными долями, в частности в вычислениях при последовательном удвоении. Это исторический пример раздельного представления полных единиц и оставшихся частей, хотя египетская запись отличалась от современной.
+
+**Смешанное число** состоит из натуральной целой части $q$ и положительной правильной дроби $\frac rb$. Запись $q\frac rb$ означает $q+\frac rb$, а не произведение. Например, $2\frac35$ — две целые единицы и ещё три пятых.
+
+## Из неправильной дроби в смешанное число
+
+Разделим числитель на знаменатель с остатком:
+
+$$
+a=bq+r,\qquad 0\le r<b.
+$$
+
+Число $q$ показывает количество полных групп по $b$ долей, а $r$ — число оставшихся долей. При $q>0$ и $r>0$ получаем
+
+$$
+\frac ab=q\frac rb.
+$$
+
+<figure>
+  <svg
+    viewBox="0 0 360 100"
+    class="mx-auto h-auto w-full max-w-lg"
+    role="img"
+    aria-label="23 шестых: три полные группы по шесть и пять оставшихся долей."
+  >
+    <rect
+      x="9"
+      y="18"
+      width="13"
+      height="27"
+      fill="currentColor"
+      stroke="currentColor"
+      stroke-width="1"
+      fill-opacity="0.20"
+    />
+    <path d="M14 40 L17 23" stroke="currentColor" stroke-width="1.5" />
+    <rect
+      x="22"
+      y="18"
+      width="13"
+      height="27"
+      fill="currentColor"
+      stroke="currentColor"
+      stroke-width="1"
+      fill-opacity="0.20"
+    />
+    <path d="M27 40 L30 23" stroke="currentColor" stroke-width="1.5" />
+    <rect
+      x="35"
+      y="18"
+      width="13"
+      height="27"
+      fill="currentColor"
+      stroke="currentColor"
+      stroke-width="1"
+      fill-opacity="0.20"
+    />
+    <path d="M40 40 L43 23" stroke="currentColor" stroke-width="1.5" />
+    <rect
+      x="48"
+      y="18"
+      width="13"
+      height="27"
+      fill="currentColor"
+      stroke="currentColor"
+      stroke-width="1"
+      fill-opacity="0.20"
+    />
+    <path d="M53 40 L56 23" stroke="currentColor" stroke-width="1.5" />
+    <rect
+      x="61"
+      y="18"
+      width="13"
+      height="27"
+      fill="currentColor"
+      stroke="currentColor"
+      stroke-width="1"
+      fill-opacity="0.20"
+    />
+    <path d="M66 40 L69 23" stroke="currentColor" stroke-width="1.5" />
+    <rect
+      x="74"
+      y="18"
+      width="13"
+      height="27"
+      fill="currentColor"
+      stroke="currentColor"
+      stroke-width="1"
+      fill-opacity="0.20"
+    />
+    <path d="M79 40 L82 23" stroke="currentColor" stroke-width="1.5" />
+    <rect
+      x="96"
+      y="18"
+      width="13"
+      height="27"
+      fill="currentColor"
+      stroke="currentColor"
+      stroke-width="1"
+      fill-opacity="0.20"
+    />
+    <path d="M101 40 L104 23" stroke="currentColor" stroke-width="1.5" />
+    <rect
+      x="109"
+      y="18"
+      width="13"
+      height="27"
+      fill="currentColor"
+      stroke="currentColor"
+      stroke-width="1"
+      fill-opacity="0.20"
+    />
+    <path d="M114 40 L117 23" stroke="currentColor" stroke-width="1.5" />
+    <rect
+      x="122"
+      y="18"
+      width="13"
+      height="27"
+      fill="currentColor"
+      stroke="currentColor"
+      stroke-width="1"
+      fill-opacity="0.20"
+    />
+    <path d="M127 40 L130 23" stroke="currentColor" stroke-width="1.5" />
+    <rect
+      x="135"
+      y="18"
+      width="13"
+      height="27"
+      fill="currentColor"
+      stroke="currentColor"
+      stroke-width="1"
+      fill-opacity="0.20"
+    />
+    <path d="M140 40 L143 23" stroke="currentColor" stroke-width="1.5" />
+    <rect
+      x="148"
+      y="18"
+      width="13"
+      height="27"
+      fill="currentColor"
+      stroke="currentColor"
+      stroke-width="1"
+      fill-opacity="0.20"
+    />
+    <path d="M153 40 L156 23" stroke="currentColor" stroke-width="1.5" />
+    <rect
+      x="161"
+      y="18"
+      width="13"
+      height="27"
+      fill="currentColor"
+      stroke="currentColor"
+      stroke-width="1"
+      fill-opacity="0.20"
+    />
+    <path d="M166 40 L169 23" stroke="currentColor" stroke-width="1.5" />
+    <rect
+      x="183"
+      y="18"
+      width="13"
+      height="27"
+      fill="currentColor"
+      stroke="currentColor"
+      stroke-width="1"
+      fill-opacity="0.20"
+    />
+    <path d="M188 40 L191 23" stroke="currentColor" stroke-width="1.5" />
+    <rect
+      x="196"
+      y="18"
+      width="13"
+      height="27"
+      fill="currentColor"
+      stroke="currentColor"
+      stroke-width="1"
+      fill-opacity="0.20"
+    />
+    <path d="M201 40 L204 23" stroke="currentColor" stroke-width="1.5" />
+    <rect
+      x="209"
+      y="18"
+      width="13"
+      height="27"
+      fill="currentColor"
+      stroke="currentColor"
+      stroke-width="1"
+      fill-opacity="0.20"
+    />
+    <path d="M214 40 L217 23" stroke="currentColor" stroke-width="1.5" />
+    <rect
+      x="222"
+      y="18"
+      width="13"
+      height="27"
+      fill="currentColor"
+      stroke="currentColor"
+      stroke-width="1"
+      fill-opacity="0.20"
+    />
+    <path d="M227 40 L230 23" stroke="currentColor" stroke-width="1.5" />
+    <rect
+      x="235"
+      y="18"
+      width="13"
+      height="27"
+      fill="currentColor"
+      stroke="currentColor"
+      stroke-width="1"
+      fill-opacity="0.20"
+    />
+    <path d="M240 40 L243 23" stroke="currentColor" stroke-width="1.5" />
+    <rect
+      x="248"
+      y="18"
+      width="13"
+      height="27"
+      fill="currentColor"
+      stroke="currentColor"
+      stroke-width="1"
+      fill-opacity="0.20"
+    />
+    <path d="M253 40 L256 23" stroke="currentColor" stroke-width="1.5" />
+    <rect
+      x="270"
+      y="18"
+      width="13"
+      height="27"
+      fill="currentColor"
+      stroke="currentColor"
+      stroke-width="1"
+      fill-opacity="0.20"
+    />
+    <path d="M275 40 L278 23" stroke="currentColor" stroke-width="1.5" />
+    <rect
+      x="283"
+      y="18"
+      width="13"
+      height="27"
+      fill="currentColor"
+      stroke="currentColor"
+      stroke-width="1"
+      fill-opacity="0.20"
+    />
+    <path d="M288 40 L291 23" stroke="currentColor" stroke-width="1.5" />
+    <rect
+      x="296"
+      y="18"
+      width="13"
+      height="27"
+      fill="currentColor"
+      stroke="currentColor"
+      stroke-width="1"
+      fill-opacity="0.20"
+    />
+    <path d="M301 40 L304 23" stroke="currentColor" stroke-width="1.5" />
+    <rect
+      x="309"
+      y="18"
+      width="13"
+      height="27"
+      fill="currentColor"
+      stroke="currentColor"
+      stroke-width="1"
+      fill-opacity="0.20"
+    />
+    <path d="M314 40 L317 23" stroke="currentColor" stroke-width="1.5" />
+    <rect
+      x="322"
+      y="18"
+      width="13"
+      height="27"
+      fill="currentColor"
+      stroke="currentColor"
+      stroke-width="1"
+      fill-opacity="0.20"
+    />
+    <path d="M327 40 L330 23" stroke="currentColor" stroke-width="1.5" />
+    <rect
+      x="335"
+      y="18"
+      width="13"
+      height="27"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="1"
+    />
+    <text x="48" y="65" fill="currentColor" text-anchor="middle" font-size="13">
+      {"1"}
+    </text>
+    <text
+      x="135"
+      y="65"
+      fill="currentColor"
+      text-anchor="middle"
+      font-size="13"
+    >
+      {"1"}
+    </text>
+    <text
+      x="222"
+      y="65"
+      fill="currentColor"
+      text-anchor="middle"
+      font-size="13"
+    >
+      {"1"}
+    </text>
+    <text
+      x="309"
+      y="65"
+      fill="currentColor"
+      text-anchor="middle"
+      font-size="13"
+    >
+      {"5/6"}
+    </text>
+    <text
+      x="180"
+      y="87"
+      fill="currentColor"
+      text-anchor="middle"
+      font-size="13"
+    >
+      {"23/6 = 3 + 5/6"}
+    </text>
+  </svg>
+</figure>
+
+Например, $23=6\cdot 3+5$, поэтому $\frac{23}{6}=3\frac56$. Если $r=0$, записываем просто $q$; если $q=0$ и $r>0$, остаётся правильная дробь. Для фиксированного знаменателя целая часть и остаток определены однозначно по свойству деления с остатком.
+
+## Обратное преобразование
+
+Каждая из $q$ единиц содержит $b$ долей, следовательно, всего $qb+r$ долей:
+
+$$
+q\frac rb=\frac{qb+r}{b}.
+$$
+
+Например, $4\frac27=\frac{4\cdot 7+2}{7}=\frac{30}{7}$. Проверка: $30=7\cdot 4+2$. Знаменатель остаётся прежним, потому что размер доли не изменился.
+
+## Расчёт длительности
+
+Один час состоит из 60 минут. Длительность 137 минут можно представить как $\frac{137}{60}$ часа. Деление $137=2\cdot 60+17$ даёт $2\frac{17}{60}$ часа, то есть 2 часа 17 минут. При хранении и суммировании длительностей удобно считать минуты, а при отображении — выделять полные часы. Это две формы одного количества.
+
+## Итоги
+
+Преобразование в смешанное число — деление с остатком, обратное преобразование — восстановление делимого. Обе записи описывают одинаковое число долей.
+
+## Самопроверка
+
+<Problem number="1" id="arithmetic-common-fractions-mixed-numbers-theory-001">
+
+Выделите целую часть $\frac{31}{9}$.
+
+<Fragment slot="answer">
+
+$31=3\cdot 9+4$, получаем $3\frac49$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="2" id="arithmetic-common-fractions-mixed-numbers-theory-002">
+
+Запишите $6\frac25$ неправильной дробью.
+
+<Fragment slot="answer">
+
+$\frac{32}{5}$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="3" id="arithmetic-common-fractions-mixed-numbers-theory-003">
+
+Преобразуйте $\frac{48}{12}$; нужна ли дробная часть?
+
+<Fragment slot="answer">
+
+$4$, остаток нуль.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="4" id="arithmetic-common-fractions-mixed-numbers-theory-004">
+
+Что означает запись $3\frac14$: сумму или произведение?
+
+<Fragment slot="answer">
+
+Сумму $3+\frac{1}{4}$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="5" id="arithmetic-common-fractions-mixed-numbers-theory-005">
+
+Почему $2\frac97$ не является нормальной смешанной записью?
+
+<Fragment slot="answer">
+
+Дробная часть неправильная; $2\frac97=3\frac27$.
+
+</Fragment>
+
+</Problem>
+
+<PracticeLink href="/practice/elementary/arithmetic/common_fractions/" />

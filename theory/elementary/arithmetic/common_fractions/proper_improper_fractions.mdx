@@ -1,0 +1,292 @@
+---
+title: "Правильные и неправильные дроби"
+description: "Классификация дробей по числителю и знаменателю, связь с единицей и натуральными числами."
+lastUpdated: 2026-12-12
+---
+
+import PracticeLink from "@/components/user-components/PracticeLink.astro";
+import Problem from "~/components/user-components/Problem.astro";
+
+В предыдущем конспекте дробь была введена как число равных долей. Теперь выясним, когда этих долей меньше одной единицы, ровно одна единица или больше неё.
+
+## Правильные и неправильные дроби
+
+В древнеегипетской арифметике доли часто записывали отдельно от целых количеств. Например, в папирусе Ринда встречаются вычисления с целой частью и несколькими единичными долями. Современная классификация позволяет использовать одну дробь и для величин, превышающих единицу.
+
+При $a\ge 0$ и $b>0$ дробь $\frac ab$ называется **правильной**, если $a<b$, и **неправильной**, если $a\ge b$. В принятом здесь соглашении нуль в числителе допускается и удовлетворяет условию правильной дроби.
+
+| Условие | Значение       | Пример         |
+| ------- | -------------- | -------------- |
+| $a<b$   | Меньше единицы | $\frac58$      |
+| $a=b$   | Равно единице  | $\frac88$      |
+| $a>b$   | Больше единицы | $\frac{11}{8}$ |
+
+Обоснование следует из определения дроби: ровно $b$ долей размера $\frac{1}{b}$ составляют единицу; меньшее количество не заполняет её, большее — превышает. Например, 11 восьмых содержат полную группу из 8 восьмых и ещё 3 восьмых.
+
+<figure>
+  <svg
+    viewBox="0 0 360 85"
+    class="mx-auto h-auto w-full max-w-lg"
+    role="img"
+    aria-label="Одна полная единица из восьми долей и ещё три восьмых."
+  >
+    <rect
+      x="12"
+      y="20"
+      width="20"
+      height="28"
+      fill="currentColor"
+      stroke="currentColor"
+      stroke-width="1"
+      fill-opacity="0.20"
+    />
+    <path d="M17 43 L27 25" stroke="currentColor" stroke-width="1.5" />
+    <rect
+      x="32"
+      y="20"
+      width="20"
+      height="28"
+      fill="currentColor"
+      stroke="currentColor"
+      stroke-width="1"
+      fill-opacity="0.20"
+    />
+    <path d="M37 43 L47 25" stroke="currentColor" stroke-width="1.5" />
+    <rect
+      x="52"
+      y="20"
+      width="20"
+      height="28"
+      fill="currentColor"
+      stroke="currentColor"
+      stroke-width="1"
+      fill-opacity="0.20"
+    />
+    <path d="M57 43 L67 25" stroke="currentColor" stroke-width="1.5" />
+    <rect
+      x="72"
+      y="20"
+      width="20"
+      height="28"
+      fill="currentColor"
+      stroke="currentColor"
+      stroke-width="1"
+      fill-opacity="0.20"
+    />
+    <path d="M77 43 L87 25" stroke="currentColor" stroke-width="1.5" />
+    <rect
+      x="92"
+      y="20"
+      width="20"
+      height="28"
+      fill="currentColor"
+      stroke="currentColor"
+      stroke-width="1"
+      fill-opacity="0.20"
+    />
+    <path d="M97 43 L107 25" stroke="currentColor" stroke-width="1.5" />
+    <rect
+      x="112"
+      y="20"
+      width="20"
+      height="28"
+      fill="currentColor"
+      stroke="currentColor"
+      stroke-width="1"
+      fill-opacity="0.20"
+    />
+    <path d="M117 43 L127 25" stroke="currentColor" stroke-width="1.5" />
+    <rect
+      x="132"
+      y="20"
+      width="20"
+      height="28"
+      fill="currentColor"
+      stroke="currentColor"
+      stroke-width="1"
+      fill-opacity="0.20"
+    />
+    <path d="M137 43 L147 25" stroke="currentColor" stroke-width="1.5" />
+    <rect
+      x="152"
+      y="20"
+      width="20"
+      height="28"
+      fill="currentColor"
+      stroke="currentColor"
+      stroke-width="1"
+      fill-opacity="0.20"
+    />
+    <path d="M157 43 L167 25" stroke="currentColor" stroke-width="1.5" />
+    <rect
+      x="188"
+      y="20"
+      width="20"
+      height="28"
+      fill="currentColor"
+      stroke="currentColor"
+      stroke-width="1"
+      fill-opacity="0.20"
+    />
+    <path d="M193 43 L203 25" stroke="currentColor" stroke-width="1.5" />
+    <rect
+      x="208"
+      y="20"
+      width="20"
+      height="28"
+      fill="currentColor"
+      stroke="currentColor"
+      stroke-width="1"
+      fill-opacity="0.20"
+    />
+    <path d="M213 43 L223 25" stroke="currentColor" stroke-width="1.5" />
+    <rect
+      x="228"
+      y="20"
+      width="20"
+      height="28"
+      fill="currentColor"
+      stroke="currentColor"
+      stroke-width="1"
+      fill-opacity="0.20"
+    />
+    <path d="M233 43 L243 25" stroke="currentColor" stroke-width="1.5" />
+    <rect
+      x="248"
+      y="20"
+      width="20"
+      height="28"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="1"
+    />
+    <rect
+      x="268"
+      y="20"
+      width="20"
+      height="28"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="1"
+    />
+    <rect
+      x="288"
+      y="20"
+      width="20"
+      height="28"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="1"
+    />
+    <rect
+      x="308"
+      y="20"
+      width="20"
+      height="28"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="1"
+    />
+    <rect
+      x="328"
+      y="20"
+      width="20"
+      height="28"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="1"
+    />
+    <text x="92" y="69" fill="currentColor" text-anchor="middle" font-size="13">
+      {"8/8 = 1"}
+    </text>
+    <text
+      x="268"
+      y="69"
+      fill="currentColor"
+      text-anchor="middle"
+      font-size="13"
+    >
+      {"3/8"}
+    </text>
+  </svg>
+</figure>
+
+Неправильная дробь — не ошибочная запись. Она удобна, когда общее количество измеряется одной и той же долей и превышает единицу.
+
+## Когда дробь является натуральным числом
+
+Если $a$ делится на $b$ без остатка, то все доли разбиваются на полные группы по $b$. Например, $\frac{24}{6}=4$. Если остаток ненулевой, число полных групп не описывает всё количество: остаётся неполная единица. Поэтому положительная дробь выражает натуральное число тогда и только тогда, когда её числитель кратен знаменателю.
+
+Например, среди дробей $\frac{18}{9}$, $\frac{19}{9}$ и $\frac79$ первые две неправильные, но лишь первая является натуральным числом.
+
+## Загрузка устройства
+
+Пусть одна очередь вмещает 12 запросов. Поступило 31. В единицах вместимости это $\frac{31}{12}$ — неправильная дробь. Две полные очереди вмещают 24 запроса, но для оставшихся 7 нужна дополнительная очередь. Классификация относительно единицы помогает обнаружить превышение заданной вместимости; целое число очередей не следует путать с точной дробной загрузкой.
+
+## Итоги
+
+Тип дроби определяется сравнением числителя и знаменателя. Неправильная дробь может быть как натуральным числом, так и числом с неполной единицей.
+
+## Самопроверка
+
+<Problem number="1" id="arithmetic-common-fractions-proper-improper-fractions-theory-001">
+
+Классифицируйте $\frac{0}{7},\frac{8}{9},\frac{9}{9},\frac{10}{9}$.
+
+<Fragment slot="answer">
+
+Первые две правильные, последние две неправильные.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="2" id="arithmetic-common-fractions-proper-improper-fractions-theory-002">
+
+Какая из дробей $\frac{21}{7},\frac{22}{7}$ выражает натуральное число?
+
+<Fragment slot="answer">
+
+$\frac{21}{7}=3$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="3" id="arithmetic-common-fractions-proper-improper-fractions-theory-003">
+
+Запишите единицу дробью со знаменателем 17.
+
+<Fragment slot="answer">
+
+$\frac{17}{17}$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="4" id="arithmetic-common-fractions-proper-improper-fractions-theory-004">
+
+Может ли правильная дробь с положительным числителем быть натуральным числом?
+
+<Fragment slot="answer">
+
+Нет, она строго между 0 и 1.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="5" id="arithmetic-common-fractions-proper-improper-fractions-theory-005">
+
+При каком натуральном $a$ дробь $\frac{a}{5}$ равна 1?
+
+<Fragment slot="answer">
+
+$a=5$.
+
+</Fragment>
+
+</Problem>
+
+<PracticeLink href="/practice/elementary/arithmetic/common_fractions/" />

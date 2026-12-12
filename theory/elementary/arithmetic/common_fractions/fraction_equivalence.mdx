@@ -1,0 +1,233 @@
+---
+title: "Основное свойство дроби"
+description: "Эквивалентные записи дробей, доказательство основного свойства и критерий равенства."
+lastUpdated: 2026-12-12
+---
+
+import PracticeLink from "@/components/user-components/PracticeLink.astro";
+import Problem from "~/components/user-components/Problem.astro";
+
+Одно и то же число можно описать разбиениями разной мелкости. Найдём правило преобразования записи без изменения значения и критерий, позволяющий проверить равенство дробей.
+
+## Основное свойство дроби
+
+Ещё в VII книге «Начал» Евклида (около 300 года до н. э.) изучались равные отношения натуральных чисел и их представление наименьшими числами. Отношение в античной математике не отождествлялось с дробным числом в современном смысле. Тем не менее идея сохранения отношения при совместном изменении двух чисел лежит в основе современной работы с дробями.
+
+Если числитель и знаменатель умножить на одно и то же натуральное число $k$, значение дроби не изменится:
+
+$$
+\frac ab=\frac{ak}{bk},\qquad b>0,\quad k>0.
+$$
+
+**Обоснование.** Разделим каждую из $b$ исходных долей ещё на $k$ равных частей. Всего в единице будет $bk$ новых долей, а в выбранной части — $ak$. Границы выбранной области не перемещаются, поэтому число остаётся прежним. В обратном направлении можно разделить числитель и знаменатель на общий положительный делитель: это объединение мелких долей в более крупные.
+
+<figure>
+  <svg
+    viewBox="0 0 360 120"
+    class="mx-auto h-auto w-full max-w-lg"
+    role="img"
+    aria-label="Две трети и четыре шестых занимают одинаковую длину."
+  >
+    <rect
+      x="32"
+      y="12"
+      width="96"
+      height="30"
+      fill="currentColor"
+      stroke="currentColor"
+      stroke-width="1"
+      fill-opacity="0.20"
+    />
+    <path d="M37 37 L123 17" stroke="currentColor" stroke-width="1.5" />
+    <rect
+      x="128"
+      y="12"
+      width="96"
+      height="30"
+      fill="currentColor"
+      stroke="currentColor"
+      stroke-width="1"
+      fill-opacity="0.20"
+    />
+    <path d="M133 37 L219 17" stroke="currentColor" stroke-width="1.5" />
+    <rect
+      x="224"
+      y="12"
+      width="96"
+      height="30"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="1"
+    />
+    <rect
+      x="32"
+      y="60"
+      width="48"
+      height="30"
+      fill="currentColor"
+      stroke="currentColor"
+      stroke-width="1"
+      fill-opacity="0.20"
+    />
+    <path d="M37 85 L75 65" stroke="currentColor" stroke-width="1.5" />
+    <rect
+      x="80"
+      y="60"
+      width="48"
+      height="30"
+      fill="currentColor"
+      stroke="currentColor"
+      stroke-width="1"
+      fill-opacity="0.20"
+    />
+    <path d="M85 85 L123 65" stroke="currentColor" stroke-width="1.5" />
+    <rect
+      x="128"
+      y="60"
+      width="48"
+      height="30"
+      fill="currentColor"
+      stroke="currentColor"
+      stroke-width="1"
+      fill-opacity="0.20"
+    />
+    <path d="M133 85 L171 65" stroke="currentColor" stroke-width="1.5" />
+    <rect
+      x="176"
+      y="60"
+      width="48"
+      height="30"
+      fill="currentColor"
+      stroke="currentColor"
+      stroke-width="1"
+      fill-opacity="0.20"
+    />
+    <path d="M181 85 L219 65" stroke="currentColor" stroke-width="1.5" />
+    <rect
+      x="224"
+      y="60"
+      width="48"
+      height="30"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="1"
+    />
+    <rect
+      x="272"
+      y="60"
+      width="48"
+      height="30"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="1"
+    />
+    <text
+      x="180"
+      y="53"
+      fill="currentColor"
+      text-anchor="middle"
+      font-size="13"
+    >
+      {"2/3"}
+    </text>
+    <text
+      x="180"
+      y="105"
+      fill="currentColor"
+      text-anchor="middle"
+      font-size="13"
+    >
+      {"4/6"}
+    </text>
+  </svg>
+</figure>
+
+Например, $\frac23=\frac46=\frac8{12}$. Умножать на нуль нельзя: получилась бы недопустимая запись $\frac00$. Прибавление одинакового числа к числителю и знаменателю в общем случае не сохраняет значение: $\frac12\ne\frac23$ (в шестых это соответственно 3 и 4 доли).
+
+## Критерий равенства
+
+Для дробей $\frac ab$ и $\frac cd$ с положительными знаменателями применим основное свойство:
+
+$$
+\frac ab=\frac{ad}{bd},\qquad \frac cd=\frac{bc}{bd}.
+$$
+
+Доли одинакового размера дают равные числа тогда и только тогда, когда их количества одинаковы. Следовательно,
+
+$$
+\frac ab=\frac cd\quad\Longleftrightarrow\quad ad=bc.
+$$
+
+Например, $\frac{14}{21}=\frac{10}{15}$, поскольку $14\cdot 15=21\cdot 10=210$. Никакого предположения о том, что один знаменатель кратен другому, не требуется.
+
+## Масштабирование цифрового изображения
+
+Прямоугольное изображение шириной 640 и высотой 480 пикселей имеет отношение ширины к высоте $\frac{640}{480}$. При увеличении обеих сторон вдвое отношение остаётся тем же: $\frac{1280}{960}=\frac{640}{480}$. Геометрические пропорции сохраняются, хотя число пикселей увеличивается вчетверо. Изменение только одной стороны обычно нарушает пропорции.
+
+## Итоги
+
+Основное свойство сохраняет значение дроби при совместном изменении масштаба числителя и знаменателя. Критерий равенства позволяет проверять эквивалентность посредством умножения натуральных чисел.
+
+## Самопроверка
+
+<Problem number="1" id="arithmetic-common-fractions-fraction-equivalence-theory-001">
+
+Запишите $\frac{3}{7}$ с помощью удвоения компонентов.
+
+<Fragment slot="answer">
+
+$\frac{6}{14}$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="2" id="arithmetic-common-fractions-fraction-equivalence-theory-002">
+
+Проверьте $\frac{12}{18}=\frac{8}{12}$.
+
+<Fragment slot="answer">
+
+Да, $12\cdot 12=18\cdot 8=144$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="3" id="arithmetic-common-fractions-fraction-equivalence-theory-003">
+
+Почему нельзя умножать оба компонента на нуль?
+
+<Fragment slot="answer">
+
+Знаменатель станет нулём.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="4" id="arithmetic-common-fractions-fraction-equivalence-theory-004">
+
+Найдите $x$ в равенстве $\frac{4}{5}=\frac{x}{30}$.
+
+<Fragment slot="answer">
+
+$x=24$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="5" id="arithmetic-common-fractions-fraction-equivalence-theory-005">
+
+Всегда ли прибавление 1 к обоим компонентам сохраняет дробь?
+
+<Fragment slot="answer">
+
+Нет, например $\frac{1}{2}\ne \frac{2}{3}$.
+
+</Fragment>
+
+</Problem>
+
+<PracticeLink href="/practice/elementary/arithmetic/common_fractions/" />

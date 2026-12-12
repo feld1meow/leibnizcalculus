@@ -1,0 +1,219 @@
+---
+title: "Изображение обыкновенных дробей на числовой прямой"
+description: "Единичный отрезок, дробные координаты, масштаб и построение точек."
+lastUpdated: 2026-12-12
+---
+
+import PracticeLink from "@/components/user-components/PracticeLink.astro";
+import Problem from "~/components/user-components/Problem.astro";
+
+На [координатной прямой](/theory/elementary/arithmetic/natural_numbers/) натуральные числа занимают целые позиции. Дроби позволяют точно обозначать промежуточные точки, не изменяя начало отсчёта и масштаб.
+
+## Геометрический смысл числа
+
+Представление чисел положением на линии развивалось вместе с геометрическими моделями арифметики. Например, Джон Валлис в трактате об алгебре 1685 года использовал прямую для объяснения числовых величин. Здесь рассматриваем только неотрицательную часть такой прямой; её современное дробное деление служит для измерения расстояний.
+
+Чтобы отметить $\frac ab$, разделим единичный отрезок $[0,1]$ на $b$ равных частей. От нуля отложим вправо $a$ таких частей, продолжая разбиение после единицы, если нужно. Полученная точка имеет координату $\frac ab$.
+
+<figure>
+  <svg
+    viewBox="0 0 360 110"
+    class="mx-auto h-auto w-full max-w-lg"
+    role="img"
+    aria-label="Шкала в четвертях от 0 до 2; A в точке 3/4, B в точке 5/4."
+  >
+    <path
+      d="M12 47 H348 M340 41 L348 47 L340 53"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="1.5"
+    />
+    <path d="M24 40 V54" stroke="currentColor" stroke-width="2" />
+    <path d="M62 40 V54" stroke="currentColor" stroke-width="1" />
+    <path d="M100 40 V54" stroke="currentColor" stroke-width="1" />
+    <path d="M138 40 V54" stroke="currentColor" stroke-width="1" />
+    <path d="M176 40 V54" stroke="currentColor" stroke-width="2" />
+    <path d="M214 40 V54" stroke="currentColor" stroke-width="1" />
+    <path d="M252 40 V54" stroke="currentColor" stroke-width="1" />
+    <path d="M290 40 V54" stroke="currentColor" stroke-width="1" />
+    <path d="M328 40 V54" stroke="currentColor" stroke-width="2" />
+    <text x="24" y="73" fill="currentColor" text-anchor="middle" font-size="13">
+      {"0"}
+    </text>
+    <text x="62" y="73" fill="currentColor" text-anchor="middle" font-size="13">
+      {"1/4"}
+    </text>
+    <text
+      x="100"
+      y="73"
+      fill="currentColor"
+      text-anchor="middle"
+      font-size="13"
+    >
+      {"2/4"}
+    </text>
+    <text
+      x="138"
+      y="73"
+      fill="currentColor"
+      text-anchor="middle"
+      font-size="13"
+    >
+      {"3/4"}
+    </text>
+    <text
+      x="176"
+      y="73"
+      fill="currentColor"
+      text-anchor="middle"
+      font-size="13"
+    >
+      {"1"}
+    </text>
+    <text
+      x="214"
+      y="73"
+      fill="currentColor"
+      text-anchor="middle"
+      font-size="13"
+    >
+      {"5/4"}
+    </text>
+    <text
+      x="252"
+      y="73"
+      fill="currentColor"
+      text-anchor="middle"
+      font-size="13"
+    >
+      {"6/4"}
+    </text>
+    <text
+      x="290"
+      y="73"
+      fill="currentColor"
+      text-anchor="middle"
+      font-size="13"
+    >
+      {"7/4"}
+    </text>
+    <text
+      x="328"
+      y="73"
+      fill="currentColor"
+      text-anchor="middle"
+      font-size="13"
+    >
+      {"2"}
+    </text>
+    <circle cx="138" cy="47" r="4" fill="currentColor" />
+    <circle cx="214" cy="47" r="4" fill="currentColor" />
+    <text
+      x="138"
+      y="31"
+      fill="currentColor"
+      text-anchor="middle"
+      font-size="13"
+    >
+      {"A"}
+    </text>
+    <text
+      x="214"
+      y="31"
+      fill="currentColor"
+      text-anchor="middle"
+      font-size="13"
+    >
+      {"B"}
+    </text>
+    <text
+      x="100"
+      y="96"
+      fill="currentColor"
+      text-anchor="middle"
+      font-size="13"
+    >
+      {"Единичный отрезок: 4 шага"}
+    </text>
+  </svg>
+</figure>
+
+На рисунке единица разделена на четыре части. Точка $A$ находится в трёх шагах от нуля, поэтому её координата $\frac34$. Точка $B$ находится в пяти шагах и имеет координату $\frac54=1\frac14$. Число штрихов не равно числу промежутков: четыре равных промежутка ограничены пятью штрихами.
+
+## Восстановление координаты и масштаба
+
+Если между соседними целыми числами семь равных промежутков, то второй штрих после числа 2 соответствует $2\frac27=\frac{16}{7}$. Если расстояние между 0 и 1 составляет 12 см, одному шагу при делении единицы на 4 соответствует 3 см, а точке $\frac54$ — 15 см от нуля. Координата не равна длине в сантиметрах: она выражает эту длину в выбранных единицах.
+
+Разные разбиения могут приводить к одной точке: середина единичного отрезка — это одна из двух долей либо две из четырёх. Почему такие записи равны в общем случае, разберём в следующем конспекте.
+
+## Калибровка измерительной шкалы
+
+На линейном датчике между отметками 0 и 1 имеется 16 одинаковых промежутков. Одиннадцатый штрих после нуля обозначает $\frac{11}{16}$ выбранной единицы. Для шкалы длиной 32 мм его положение составляет 22 мм от начала. Этот расчёт опирается на равномерность шкалы; для нелинейной шкалы одинаковые расстояния могут соответствовать неодинаковым изменениям измеряемой величины.
+
+## Итоги
+
+Дробная координата определяется числом равных шагов от начала отсчёта и размером шага. При изменении физического масштаба координата сохраняется, если пропорционально изменяются все расстояния.
+
+## Самопроверка
+
+<Problem number="1" id="arithmetic-common-fractions-fraction-number-line-theory-001">
+
+На шкале с шестью промежутками в единице назовите координату второго штриха после 1.
+
+<Fragment slot="answer">
+
+$\frac{8}{6}$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="2" id="arithmetic-common-fractions-fraction-number-line-theory-002">
+
+Сколько промежутков между 0 и $\frac{4}{5}$ на шкале в пятых долях?
+
+<Fragment slot="answer">
+
+4.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="3" id="arithmetic-common-fractions-fraction-number-line-theory-003">
+
+Отметьте $\frac{5}{4}$ на шкале в четвертях. Между какими целыми она лежит?
+
+<Fragment slot="answer">
+
+Пятый штрих от нуля, между 1 и 2.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="4" id="arithmetic-common-fractions-fraction-number-line-theory-004">
+
+На шкале единица равна 14 см. Найдите расстояние от нуля до $\frac{3}{7}$.
+
+<Fragment slot="answer">
+
+6 см.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="5" id="arithmetic-common-fractions-fraction-number-line-theory-005">
+
+Почему число штрихов на единичном отрезке на 1 больше числа промежутков?
+
+<Fragment slot="answer">
+
+Штрихи включают обе границы всех промежутков.
+
+</Fragment>
+
+</Problem>
+
+<PracticeLink href="/practice/elementary/arithmetic/common_fractions/" />
