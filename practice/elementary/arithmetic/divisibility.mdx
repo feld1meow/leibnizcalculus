@@ -1,0 +1,2191 @@
+---
+title: Делимость натуральных чисел
+description: "180 задач с решениями на делители, кратные, разложение на множители, простые числа, признаки делимости и деление с остатком."
+lastUpdated: 2026-12-12
+---
+
+import Problem from "~/components/user-components/Problem.astro";
+
+## Делители и кратные
+
+Теория: [Делители и кратные](/theory/elementary/arithmetic/divisibility/)
+
+<Problem number="1" id="arithmetic-divisibility-001" difficulty="easy">
+
+Из 84 деталей удалили 12. Можно ли разложить остальные в упаковки по 8 или по 10 без остатка?
+
+<Fragment slot="answer">
+
+Осталось 72; $72=8\cdot9$, а соседние кратные 10 — 70 и 80. Подходит только 8.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="2" id="arithmetic-divisibility-002" difficulty="easy">
+
+Найдите все кратные 7 между 40 и 80 включительно, которые больше 60.
+
+<Fragment slot="answer">
+
+$7\cdot9=63$, далее 70, 77; следующее 84 выходит за границу.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="3" id="arithmetic-divisibility-003" difficulty="easy">
+
+Из 48 и 24 деталей составляют один набор. Какие из размеров упаковки 5, 6, 8, 10 подходят для всего набора?
+
+<Fragment slot="answer">
+
+Всего 72; $72=6\cdot12=8\cdot9$. Между соседними кратными 5 и 10 число 72 не совпадает ни с одним; подходят 6 и 8.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="4" id="arithmetic-divisibility-004" difficulty="easy">
+
+Найдите делители 30, превышающие 4, но меньшие 20.
+
+<Fragment slot="answer">
+
+Проверка чисел от 5 до 19 даёт 5, 6, 10, 15: соответствующие частные 6, 5, 3, 2.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="5" id="arithmetic-divisibility-005" difficulty="easy">
+
+На станке выпускают партии по 12 изделий. Требуется не меньше 65 изделий. Сколько изделий будет в минимальном точном числе партий?
+
+<Fragment slot="answer">
+
+Пять партий дают 60, шесть — 72. Ответ: 72 изделия.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="6" id="arithmetic-divisibility-006" difficulty="easy">
+
+Найдите все кратные 9 от 25 до 55, которые меньше 50.
+
+<Fragment slot="answer">
+
+Первое 27, затем 36, 45; 54 уже не меньше 50.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="7" id="arithmetic-divisibility-007" difficulty="easy">
+
+В двух контейнерах по 35 и 49 деталей. Можно ли распределить всё поровну между 7 секциями? Сколько в каждой?
+
+<Fragment slot="answer">
+
+$35+49=84=7\cdot12$. Можно, по 12.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="8" id="arithmetic-divisibility-008" difficulty="easy">
+
+Укажите все делители 36, которые сами кратны 3 и меньше 15.
+
+<Fragment slot="answer">
+
+Из кратных 3 проверяем 3, 6, 9, 12. Все четыре делят 36. Ответ: 3, 6, 9, 12.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="9" id="arithmetic-divisibility-009" difficulty="easy">
+
+Записи поступают блоками по 15. Какое ближайшее к 92 количество записей можно получить полными блоками?
+
+<Fragment slot="answer">
+
+Соседние кратные 90 и 105; расстояния 2 и 13. Ответ: 90.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="10" id="arithmetic-divisibility-010" difficulty="easy">
+
+Из 96 объектов надо сформировать 4 одинаковые группы, затем каждую разделить на 3 одинаковые части. Какой размер части? Является ли он делителем 96?
+
+<Fragment slot="answer">
+
+$96:4=24$, $24:3=8$; $96=8\cdot12$. Да.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="11" id="arithmetic-divisibility-011" difficulty="medium">
+
+Найдите все числа от 30 до 90, кратные одновременно 6 и 8.
+
+<Fragment slot="answer">
+
+Перечислим кратные 8: 32, 40, 48, 56, 64, 72, 80, 88. Из них на 6 делятся 48 и 72.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="12" id="arithmetic-divisibility-012" difficulty="medium">
+
+Найдите все положительные числа, которые делят и 42, и 70, но больше 2.
+
+<Fragment slot="answer">
+
+Делители 42: 1, 2, 3, 6, 7, 14, 21, 42. Из больших 2 делят 70 только 7 и 14.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="13" id="arithmetic-divisibility-013" difficulty="medium">
+
+Найдите число от 50 до 100, кратное 7, которое имеет делитель 5.
+
+<Fragment slot="answer">
+
+Кратные 7: 56, 63, 70, 77, 84, 91, 98. Только 70 делится на 5.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="14" id="arithmetic-divisibility-014" difficulty="medium">
+
+Два таймера срабатывают каждые 8 и 14 секунд начиная с нулевого момента. В какие положительные моменты до 120 секунд включительно они срабатывают вместе?
+
+<Fragment slot="answer">
+
+Среди кратных 14 (14, 28, 42, 56, 70, 84, 98, 112) кратны 8 только 56 и 112.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="15" id="arithmetic-divisibility-015" difficulty="medium">
+
+Найдите все делители 72, которые кратны 4, но не кратны 6.
+
+<Fragment slot="answer">
+
+Кратные 4 среди делителей: 4, 8, 12, 24, 36, 72. Исключаем кратные 6; остаются 4 и 8.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="16" id="arithmetic-divisibility-016" difficulty="medium">
+
+Неизвестное положительное число делит 60, а его удвоенное значение делит 84. Найдите все варианты.
+
+<Fragment slot="answer">
+
+Делители 60: 1, 2, 3, 4, 5, 6, 10, 12, 15, 20, 30, 60. Удвоенные значения делят 84 только для 1, 2, 3, 6.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="17" id="arithmetic-divisibility-017" difficulty="medium">
+
+Можно ли набрать ровно 150 деталей партиями одного размера, если размер кратен 6 и лежит от 10 до 30? Найдите варианты.
+
+<Fragment slot="answer">
+
+Размеры 12, 18, 24, 30. Только $150=30\cdot5$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="18" id="arithmetic-divisibility-018" difficulty="medium">
+
+Из двух чисел 96 и 144 выбирают делитель, одинаковый для обоих, от 10 до 25. Найдите все варианты.
+
+<Fragment slot="answer">
+
+Делители 96 в этом интервале: 12, 16, 24. Все делят 144: частные 12, 9, 6.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="19" id="arithmetic-divisibility-019" difficulty="medium">
+
+Найдите все кратные 11 от 100 до 200, которые имеют делитель 7.
+
+<Fragment slot="answer">
+
+Кратные 11: 110, 121, 132, 143, 154, 165, 176, 187, 198. Только $154=7\cdot22$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="20" id="arithmetic-divisibility-020" difficulty="medium">
+
+Число $n$ кратно 12, а $n+6$ кратно 9. Найдите все $n$ от 0 до 90.
+
+<Fragment slot="answer">
+
+Кандидаты 0, 12, 24, 36, 48, 60, 72, 84. После прибавления 6 кратны 9 числа 18, 54, 90; ответ 12, 48, 84.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="21" id="arithmetic-divisibility-021" difficulty="hard">
+
+Найдите все положительные $n$, для которых $n\mid48$ и $2\cdot n$ кратно 12, но $n$ не кратно 12.
+
+<Fragment slot="answer">
+
+Из $2n=12k$ следует $n=6k$. Кратные 6 среди делителей 48 — 6,12,24,48. Исключаем кратные 12; остаётся 6. Проверка: $48=6\cdot8$, $2\cdot6=12$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="22" id="arithmetic-divisibility-022" difficulty="hard">
+
+Докажите, что среди любых семи последовательных неотрицательных чисел ровно одно кратно 7.
+
+<Fragment slot="answer">
+
+Соседние кратные различаются на 7. Если первое число кратно 7, следующее кратное лежит за семёркой. Иначе первое лежит между соседними кратными, и до следующего кратного от него от 1 до 6 шагов. Второе кратное не помещается.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="23" id="arithmetic-divisibility-023" difficulty="hard">
+
+Найдите наименьшее положительное число, кратное 8, 12 и 15, с доказательством минимальности перебором кратных 15.
+
+<Fragment slot="answer">
+
+До 120 кратные 15: 15, 30, 45, 60, 75, 90, 105, 120. Из них кратно 8 только 120; оно делится на 12. Минимум 120.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="24" id="arithmetic-divisibility-024" difficulty="hard">
+
+Три положительных числа $a,b,c$ удовлетворяют условиям $a\mid b$, $b\mid c$ и $a+c=8\cdot b$. Найдите все возможные равенства между ними в форме $b=k\cdot a$, $c=m\cdot b$.
+
+<Fragment slot="answer">
+
+Пусть $b=ka$, $c=mb$, где $k,m\ge1$. Тогда $a+mb=8b$, значит, $a=(8-m)b$. Поскольку $0<a\le b$, необходимо $8-m=1$, то есть $m=7$ и $a=b$, $k=1$. Обратно, любое натуральное $a=b$ и $c=7b$ удовлетворяют условиям.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="25" id="arithmetic-divisibility-025" difficulty="hard">
+
+Найдите все положительные $n$, для которых $n\mid60$ и $60\mid n\cdot n$, но $n<60$.
+
+<Fragment slot="answer">
+
+Перечислим делители 60: 1,2,3,4,5,6,10,12,15,20,30,60. Если $60=nd$, то $60\mid n\cdot n$ равносильно $d\mid n$: равенство $n\cdot n=ndk$ после сокращения положительного $n$ даёт $n=dk$, и обратно. Для делителей до 6 соответствующий $d$ больше $n$, поэтому они не подходят; для 10,12,15,20,30 получаем $d=6,5,4,3,2$. Только 30 делится на свой $d$. Ответ 30.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="26" id="arithmetic-divisibility-026" difficulty="hard">
+
+Докажите, что среди любых 13 последовательных неотрицательных чисел либо одно, либо два кратных 7. Установите, когда кратное ровно одно.
+
+<Fragment slot="answer">
+
+Первые семь чисел содержат ровно одно кратное 7. Если оно стоит на последнем (седьмом) месте, следующее кратное находится на четырнадцатом месте и не входит в набор. Если оно стоит на одном из первых шести мест, следующее находится на месте от 8 до 13. Третьего кратного быть не может: от первого до третьего расстояние 14, а в наборе не больше 12.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="27" id="arithmetic-divisibility-027" difficulty="hard">
+
+Два положительных числа делят друг друга после удвоения каждого: $a\mid2b$ и $b\mid2a$. Найдите все возможные отношения в виде равенств между $a$ и $b$.
+
+<Fragment slot="answer">
+
+$2b=a\cdot k$, $2a=b\cdot m$. Подстановка даёт $4a=a\cdot k\cdot m$, значит, $km=4$. Пары (1,4), (2,2), (4,1) дают $a=2b$, $a=b$, $b=2a$. Все три случая подходят.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="28" id="arithmetic-divisibility-028" difficulty="hard">
+
+Найдите все положительные числа $n$, кратные 9, для которых $n$ делит 108, а $n+9$ делит 90.
+
+<Fragment slot="answer">
+
+Кратные 9 среди делителей 108: 9, 18, 27, 36, 54, 108. Проверяем 18, 27, 36, 45, 63, 117 как делители 90. Подходят 18 и 45; ответ 9 и 36.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="29" id="arithmetic-divisibility-029" difficulty="hard">
+
+У положительного числа $n$ каждый делитель больше 1 кратен 4. Докажите, что такое число может быть только 1.
+
+<Fragment slot="answer">
+
+Если $n>1$, оно само является делителем, поэтому $n=4k=2\cdot(2k)$. Тогда 2 — делитель $n$, но не кратен 4. Противоречие; 1 удовлетворяет условию, поскольку делителей больше 1 у него нет.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="30" id="arithmetic-divisibility-030" difficulty="hard">
+
+Найдите все натуральные $d$, которые делят каждое из чисел 48, 84, 132, но не делят 18. Обоснуйте полноту, используя связь $132=48+84$.
+
+<Fragment slot="answer">
+
+Если $48=dx$ и $84=dy$, то $132=d(x+y)$; третье условие делимости автоматически выполнено. Делители 48: 1,2,3,4,6,8,12,16,24,48. Из них делят 84 числа 1,2,3,4,6,12. Из последних не делят 18 только 4 и 12. Оба подходят.
+
+</Fragment>
+
+</Problem>
+
+## Разложение числа на множители
+
+Теория: [Разложение числа на множители](/theory/elementary/arithmetic/divisibility/factoring_numbers/)
+
+<Problem number="31" id="arithmetic-divisibility-031" difficulty="easy">
+
+Прямоугольная сетка содержит 48 ячеек. Перечислите размеры с точностью до перестановки, если меньшая сторона содержит от 3 до 7 ячеек.
+
+<Fragment slot="answer">
+
+Проверяем 3, 4, 5, 6; 7 уже даёт $7\cdot7>48$. Пары $(3,16),(4,12),(6,8)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="32" id="arithmetic-divisibility-032" difficulty="easy">
+
+Представьте 144 произведением трёх множителей больше 1, один из которых 9, а два других равны.
+
+<Fragment slot="answer">
+
+$144:9=16=4\cdot4$. Ответ $9\cdot4\cdot4$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="33" id="arithmetic-divisibility-033" difficulty="easy">
+
+Для массива из 90 элементов найдите все формы с двумя измерениями с точностью до перестановки, у которых меньшее измерение не меньше 4.
+
+<Fragment slot="answer">
+
+Проверяем 4–9 ($10\cdot10>90$). Подходят $(5,18),(6,15),(9,10)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="34" id="arithmetic-divisibility-034" difficulty="easy">
+
+Разложите 96 на три множителя, если первый равен 4, а второй вдвое меньше третьего.
+
+<Fragment slot="answer">
+
+$96:4=24$. Пара 3, 8 не подходит; 4, 6 не подходит; 2, 12 не подходит; 1, 24 не подходит. Такого разложения нет (все пары 24 перечислены).
+
+</Fragment>
+
+</Problem>
+
+<Problem number="35" id="arithmetic-divisibility-035" difficulty="easy">
+
+Найдите пары множителей 56, для которых сумма множителей меньше 20.
+
+<Fragment slot="answer">
+
+Пары $(1,56),(2,28),(4,14),(7,8)$. Подходят $(4,14),(7,8)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="36" id="arithmetic-divisibility-036" difficulty="easy">
+
+Из 75 элементов нужно получить три измерения, каждое больше 1. Два равны 5. Найдите третье и проверьте.
+
+<Fragment slot="answer">
+
+$75:(5\cdot5)=3$; $5\cdot5\cdot3=75$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="37" id="arithmetic-divisibility-037" difficulty="easy">
+
+Найдите все пары множителей 64, в которых больший множитель не превосходит 16.
+
+<Fragment slot="answer">
+
+Пары $(1,64),(2,32),(4,16),(8,8)$. Последние две подходят.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="38" id="arithmetic-divisibility-038" difficulty="easy">
+
+Число 120 записано как $5\cdot24$. Замените 24 двумя различными множителями больше 3 всеми возможными способами.
+
+<Fragment slot="answer">
+
+Пары 24: (1,24), (2,12), (3,8), (4,6). Только $120=5\cdot4\cdot6$ с точностью до перестановки последних двух.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="39" id="arithmetic-divisibility-039" difficulty="easy">
+
+У прямоугольного массива из 72 ячеек одна сторона на 1 больше другой. Найдите размеры с точностью до перестановки.
+
+<Fragment slot="answer">
+
+Проверка пар до 8: $(1,72),(2,36),(3,24),(4,18),(6,12),(8,9)$. Только $(8,9)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="40" id="arithmetic-divisibility-040" difficulty="easy">
+
+Составьте два различных разложения 108 на три множителя, каждое с множителем 3 и без единиц.
+
+<Fragment slot="answer">
+
+$108:3=36=4\cdot9=6\cdot6$. Например, $3\cdot4\cdot9$ и $3\cdot6\cdot6$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="41" id="arithmetic-divisibility-041" difficulty="medium">
+
+Найдите все разложения 60 на три множителя больше 1 с точностью до перестановки.
+
+<Fragment slot="answer">
+
+Пусть $a\le b\le c$. При $a\ge4$ произведение не меньше 64. Для $a=2$ пары 30 с $b\ge2$: (2,15), (3,10), (5,6); для $a=3$ пары 20 с $b\ge3$: (4,5). Ответ: $(2,2,15),(2,3,10),(2,5,6),(3,4,5)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="42" id="arithmetic-divisibility-042" difficulty="medium">
+
+Найдите пару множителей 180 с наименьшей разностью.
+
+<Fragment slot="answer">
+
+Меньший множитель не превосходит 13. Проверяем 13 (не подходит), 12 (даёт 15). При меньшем $a$ второй множитель больше 15, разность возрастает. Ответ $(12,15)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="43" id="arithmetic-divisibility-043" difficulty="medium">
+
+Найдите все разложения 96 на два множителя, один из которых в 6 раз больше другого.
+
+<Fragment slot="answer">
+
+Пары с меньшим множителем до 9: $(1,96),(2,48),(3,32),(4,24),(6,16),(8,12)$. Только $(4,24)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="44" id="arithmetic-divisibility-044" difficulty="medium">
+
+Найдите все тройки множителей 84, упорядоченные от меньшего к большему, если меньший равен 2 и остальные отличаются не более чем на 5.
+
+<Fragment slot="answer">
+
+Остальные дают 42; пары с обоими не меньше 2: (2,21), (3,14), (6,7). Подходит $(2,6,7)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="45" id="arithmetic-divisibility-045" difficulty="medium">
+
+У прямоугольной матрицы 120 ячеек, число строк в 2 раза меньше числа столбцов. Найдите размеры или докажите невозможность.
+
+<Fragment slot="answer">
+
+Требуется $2\cdot a\cdot a=120$, то есть $a\cdot a=60$. $7\cdot7=49<60<64=8\cdot8$. Решений нет.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="46" id="arithmetic-divisibility-046" difficulty="medium">
+
+Найдите все разложения 100 на три множителя больше 1, если хотя бы два равны.
+
+<Fragment slot="answer">
+
+Равный множитель $a$ удовлетворяет $a\cdot a\le50$. Проверка $a=2,3,4,5,6,7$ даёт только 2 и 5: $100=2\cdot2\cdot25=5\cdot5\cdot4$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="47" id="arithmetic-divisibility-047" difficulty="medium">
+
+Найдите все пары множителей 120, разность которых кратна 5.
+
+<Fragment slot="answer">
+
+Пары (1,120),(2,60),(3,40),(4,30),(5,24),(6,20),(8,15),(10,12). Разности 119,58,37,26,19,14,7,2; ни одна не кратна 5.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="48" id="arithmetic-divisibility-048" difficulty="medium">
+
+Число 180 разложено в три множителя, один равен 5. Найдите все разложения, в которых два остальных не меньше 4.
+
+<Fragment slot="answer">
+
+Остальные дают 36; пары с меньшим не меньше 4: (4,9),(6,6). Ответ $5\cdot4\cdot9$ и $5\cdot6\cdot6$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="49" id="arithmetic-divisibility-049" difficulty="medium">
+
+Найдите все числа от 40 до 80 включительно, представимые произведением двух последовательных натуральных чисел.
+
+<Fragment slot="answer">
+
+Для меньшего $a$ значения $5\cdot6=30$, $6\cdot7=42$, $7\cdot8=56$, $8\cdot9=72$, $9\cdot10=90$. Произведения строго растут, значит, 42, 56, 72.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="50" id="arithmetic-divisibility-050" difficulty="medium">
+
+Пусть 150 элементов размещены в трёхмерном массиве с измерениями больше 1. Одно измерение 3, два остальных различаются на 5. Найдите форму.
+
+<Fragment slot="answer">
+
+Пары 50: (1,50),(2,25),(5,10). Только (5,10) имеет разность 5. Ответ с точностью до перестановки $(3,5,10)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="51" id="arithmetic-divisibility-051" difficulty="hard">
+
+Найдите все разложения 144 на три множителя больше 1, с точностью до перестановки.
+
+<Fragment slot="answer">
+
+При $a\le b\le c$ меньший $a\le5$, так как $6\cdot6\cdot6>144$. Для 2 пары 72 с $b\ge2$: (2,36),(3,24),(4,18),(6,12),(8,9); для 3 пары 48 с $b\ge3$: (3,16),(4,12),(6,8); для 4 пары 36 с $b\ge4$: (4,9),(6,6); 5 не делит 144. Каждая указанная пара с соответствующим $a$ даёт решение, всего 10.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="52" id="arithmetic-divisibility-052" difficulty="hard">
+
+Докажите, что число положительных делителей $n$ не кратно 2 тогда и только тогда, когда $n=a\cdot a$ для некоторого натурального $a$.
+
+<Fragment slot="answer">
+
+Делители объединяются в пары $d,n:d$. Различные элементы пары дают по два делителя; непарный возможен только при $d=n:d$, то есть $d\cdot d=n$. Такое $d$ не более одного, поскольку произведение $d\cdot d$ строго растёт. Отсюда эквивалентность.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="53" id="arithmetic-divisibility-053" difficulty="hard">
+
+Найдите наибольшее число множителей больше 1, на которые можно разложить 1000. Не используйте разложение на простые множители.
+
+<Fragment slot="answer">
+
+Любой множитель делит 1000. Множители меньше 5 могут быть только 2 или 4 (3 не делит 1000). Четыре или более множителей меньше 5 невозможны: каждый кратен 2, поэтому всё произведение было бы кратно 16, а $16\cdot62=992<1000<1008=16\cdot63$ (точного деления нет). Если множителей не меньше семи, то хотя бы четыре не меньше 5; при семи множителях произведение не меньше $2\cdot2\cdot2\cdot5\cdot5\cdot5\cdot5=5000$, противоречие. Шесть возможны: $1000=2\cdot2\cdot2\cdot5\cdot5\cdot5$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="54" id="arithmetic-divisibility-054" difficulty="hard">
+
+Найдите все пары положительных множителей 360, сумма которых минимальна, без перебора всех пар.
+
+<Fragment slot="answer">
+
+Меньший множитель не больше 18, так как $19\cdot19>360$. Пара (18,20) даёт сумму 38. Если другая пара $(a,b)$ имеет $a\le17$ и $a+b\le38$, то $b\le38-a$. Для суммы 38 перенос единицы от большего компонента к меньшему увеличивает произведение (выигрыш равен большему минус 1, потеря — меньшему). Поэтому при $a\le17$ произведение $a\cdot(38-a)$ не превосходит $17\cdot21=357$. Следовательно, другая пара не достигает 360 при сумме не более 38.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="55" id="arithmetic-divisibility-055" difficulty="hard">
+
+Найдите все тройки множителей 210, упорядоченные по возрастанию, с тремя различными компонентами больше 1.
+
+<Fragment slot="answer">
+
+Меньший не превосходит 5 ($6\cdot6\cdot6>210$). Для 2 пары 105 с $b>2$: (3,35),(5,21),(7,15); для 3 пары 70 с $b>3$: (5,14),(7,10); для 4 деления нет; для 5 пары 42 с $b>5$: (6,7). Ответ: шесть троек.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="56" id="arithmetic-divisibility-056" difficulty="hard">
+
+Найдите все пары натуральных чисел $a\le b$, для которых $a\cdot b=180$, а произведение $(a+2)\cdot(b+2)$ не превосходит 240.
+
+<Fragment slot="answer">
+
+Раскрытие даёт $184+2(a+b)\le240$, значит, $a+b\le28$. Все пары 180 с меньшим множителем до 13: (1,180),(2,90),(3,60),(4,45),(5,36),(6,30),(9,20),(10,18),(12,15). Последние две имеют суммы 28 и 27; остальные — не меньше 29. Ответ (10,18),(12,15).
+
+</Fragment>
+
+</Problem>
+
+<Problem number="57" id="arithmetic-divisibility-057" difficulty="hard">
+
+Найдите все пары $(a,b)$, где $a\le b$, $a\cdot b=96$, а $(a+1)\cdot(b+1)=121$.
+
+<Fragment slot="answer">
+
+Раскрываем второе произведение: $96+a+b+1=121$, поэтому $a+b=24$. Пары 96: (1,96),(2,48),(3,32),(4,24),(6,16),(8,12). Их суммы 97,50,35,28,22,20. Ни одна не равна 24; решений нет.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="58" id="arithmetic-divisibility-058" difficulty="hard">
+
+Найдите все разложения 216 на три равных множителя или на три последовательных натуральных множителя с точностью до перестановки.
+
+<Fragment slot="answer">
+
+Для равных $6\cdot6\cdot6=216$, единственность следует из строгого роста произведения. Для последовательных $5\cdot6\cdot7=210<216<6\cdot7\cdot8=336$; произведение строго растёт, решений нет.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="59" id="arithmetic-divisibility-059" difficulty="hard">
+
+Найдите наименьшее число, представимое двумя разными произведениями двух различных множителей больше 1 (перестановки не считаются).
+
+<Fragment slot="answer">
+
+Число 12 подходит: $2\cdot6=3\cdot4$. Для $n<12$ меньший множитель не превосходит 3; при $a=3$, $b>3$ произведение уже не меньше 12. Поэтому для меньших чисел возможен только $a=2$, определяющий единственную пару.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="60" id="arithmetic-divisibility-060" difficulty="hard">
+
+Найдите все числа $n$ от 50 до 100, имеющие разложение $a\cdot b$ с $b=a+3$ и одновременно разложение $c\cdot c$.
+
+<Fragment slot="answer">
+
+Для первого условия $5\cdot8=40$, $6\cdot9=54$, $7\cdot10=70$, $8\cdot11=88$, $9\cdot12=108$. Для второго возможны 64,81,100 (49 ниже границы). Совпадений нет; списки полны по строгому росту произведений.
+
+</Fragment>
+
+</Problem>
+
+## Простые и составные числа
+
+Теория: [Простые и составные числа](/theory/elementary/arithmetic/divisibility/prime_composite_numbers/)
+
+<Problem number="61" id="arithmetic-divisibility-061" difficulty="easy">
+
+Среди 21, 23, 25, 27, 29 найдите простые числа. Обоснуйте классификацию.
+
+<Fragment slot="answer">
+
+21, 25, 27 имеют делители 3, 5, 3 соответственно. Для 23 и 29 проверяем 2, 3, 4 (для 29 ещё 5); ни один не подходит. Простые 23 и 29.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="62" id="arithmetic-divisibility-062" difficulty="easy">
+
+Сумма двух чисел равна 40, одно равно 17. Являются ли оба простыми?
+
+<Fragment slot="answer">
+
+Второе 23; у 17 и 23 нет делителей от 2 до 4. Оба простые.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="63" id="arithmetic-divisibility-063" difficulty="easy">
+
+Из чисел 49, 51, 53, 55 выберите составные и приведите нетривиальные разложения.
+
+<Fragment slot="answer">
+
+$49=7\cdot7$, $51=3\cdot17$, $55=5\cdot11$. Для 53 проверяем 2–7, делителей нет.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="64" id="arithmetic-divisibility-064" difficulty="easy">
+
+Найдите ближайшее простое число, большее 30.
+
+<Fragment slot="answer">
+
+31 не делится ни на одно из 2–5; $6\cdot6>31$. Ответ 31.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="65" id="arithmetic-divisibility-065" difficulty="easy">
+
+Найдите простые делители 35 и определите, является ли 35 простым.
+
+<Fragment slot="answer">
+
+$35=5\cdot7$; пары (1,35),(5,7) полны до 5. Простые делители 5 и 7; число составное.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="66" id="arithmetic-divisibility-066" difficulty="easy">
+
+Составьте из цифр 1 и 7 два двузначных числа, используя каждую цифру ровно один раз. Классифицируйте их.
+
+<Fragment slot="answer">
+
+17 и 71. Для 17 проверяем 2–4, для 71 — 2–8; точных делений нет. Оба простые.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="67" id="arithmetic-divisibility-067" difficulty="easy">
+
+Прибавьте 2 к каждому из чисел 11, 17, 23, 29. Какие результаты простые?
+
+<Fragment slot="answer">
+
+13, 19, 25, 31. 25 составное ($5\cdot5$); для остальных проверка возможных меньших множителей до 3, 4, 5 соответственно не даёт делителя.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="68" id="arithmetic-divisibility-068" difficulty="easy">
+
+Вычислите $7\cdot8-3$ и определите, прост ли результат.
+
+<Fragment slot="answer">
+
+Получаем 53; проверяем 2–7, ни одно не делит 53. Число простое.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="69" id="arithmetic-divisibility-069" difficulty="easy">
+
+Число 77 имеет нетривиальный делитель 7. Является ли второй множитель простым?
+
+<Fragment slot="answer">
+
+$77:7=11$. Число 11 не делится на 2 и 3, а $4\cdot4>11$, поэтому простое.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="70" id="arithmetic-divisibility-070" difficulty="easy">
+
+Найдите все простые числа строго между 40 и 50.
+
+<Fragment slot="answer">
+
+42,44,46,48 кратны 2; 45 кратно 5; 49 кратно 7. Для 41,43,47 точных делителей среди 2–6 нет. Ответ 41,43,47.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="71" id="arithmetic-divisibility-071" difficulty="medium">
+
+Найдите все пары простых чисел с суммой 24, не различая порядок.
+
+<Fragment slot="answer">
+
+Меньший компонент не превосходит 12. Простые кандидаты 2,3,5,7,11; дополнения 22,21,19,17,13. Подходят $(5,19),(7,17),(11,13)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="72" id="arithmetic-divisibility-072" difficulty="medium">
+
+Найдите все пары простых чисел с разностью 6, если оба меньше 30.
+
+<Fragment slot="answer">
+
+Простые до 24: 2,3,5,7,11,13,17,19,23. Прибавляем 6; просты 11,13,17,19,23,29 для исходных 5,7,11,13,17,23. Ответ: (5,11),(7,13),(11,17),(13,19),(17,23),(23,29).
+
+</Fragment>
+
+</Problem>
+
+<Problem number="73" id="arithmetic-divisibility-073" difficulty="medium">
+
+Какие из чисел 121, 127, 133 являются простыми?
+
+<Fragment slot="answer">
+
+$121=11\cdot11$, $133=7\cdot19$. Для 127 проверяем 2–11; ни один не делит 127, а $12\cdot12>127$. Простое только 127.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="74" id="arithmetic-divisibility-074" difficulty="medium">
+
+Найдите все двузначные простые числа, у которых сумма цифр равна 8.
+
+<Fragment slot="answer">
+
+Кандидаты 17,26,35,44,53,62,71,80. Кратные 2 в этом списке составные, $35=5\cdot7$; 17,53,71 просты по проверке меньших множителей до 4,7,8 соответственно.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="75" id="arithmetic-divisibility-075" difficulty="medium">
+
+Найдите наименьшее составное число, не имеющее делителей от 2 до 6.
+
+<Fragment slot="answer">
+
+Меньший множитель должен быть не меньше 7, значит, число не меньше 49. $49=7\cdot7$ не делится на 2–6. Ответ 49.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="76" id="arithmetic-divisibility-076" difficulty="medium">
+
+Найдите простые $p$, для которых $p+4$ тоже простое и $p<20$.
+
+<Fragment slot="answer">
+
+Кандидаты 2,3,5,7,11,13,17,19. Получаем 6,7,9,11,15,17,21,23; подходят $p=3,7,13,19$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="77" id="arithmetic-divisibility-077" difficulty="medium">
+
+Найдите все простые числа, являющиеся делителями хотя бы одного из 39, 55 и 91.
+
+<Fragment slot="answer">
+
+Пары нетривиальных множителей: $39=3\cdot13$, $55=5\cdot11$, $91=7\cdot13$; проверка меньших множителей до 6,7,9 исчерпывает пары. Ответ 3,5,7,11,13.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="78" id="arithmetic-divisibility-078" difficulty="medium">
+
+Требуется простое число строго больше 90 и меньше 110, последняя цифра которого 7. Найдите все варианты.
+
+<Fragment slot="answer">
+
+97 и 107; оба просты, так как проверка 2–9 для 97 и 2–10 для 107 не выявляет точного делителя.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="79" id="arithmetic-divisibility-079" difficulty="medium">
+
+Найдите все пары простых чисел, произведение которых равно 143 или 169.
+
+<Fragment slot="answer">
+
+$143=11\cdot13$, $169=13\cdot13$. Перебор меньших множителей до 11 и 13 соответственно даёт только эти нетривиальные пары.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="80" id="arithmetic-divisibility-080" difficulty="medium">
+
+Укажите все составные числа от 20 до 35, не делящиеся на 2 и 3.
+
+<Fragment slot="answer">
+
+Исключаем кратные 2 и 3: остаются 23,25,29,31,35. Из них 25 и 35 составные ($5\cdot5$, $5\cdot7$); остальные просты по проверке меньших делителей.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="81" id="arithmetic-divisibility-081" difficulty="hard">
+
+Докажите, что сумма двух простых чисел, больших 2, всегда составная.
+
+<Fragment slot="answer">
+
+Каждое из них не кратно 2, то есть имеет вид $2a+1$ (между соседними кратными 2 ровно одно число). Сумма $2(a+b+1)$ кратна 2 и больше 2.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="82" id="arithmetic-divisibility-082" difficulty="hard">
+
+Найдите все тройки простых чисел $p\le q\le r$, сумма которых равна 22.
+
+<Fragment slot="answer">
+
+Если все три больше 2, то каждое на 1 больше кратного 2, а сумма не кратна 2. Поэтому $p=2$. Тогда $q+r=20$, $q\le10$. Простые кандидаты 2,3,5,7; дополнения 18,17,15,13. Ответ (2,3,17),(2,7,13). Других кандидатов нет.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="83" id="arithmetic-divisibility-083" difficulty="hard">
+
+Найдите все пары простых чисел $p<q$, для которых $q=p+1$ или $q=2\cdot p+1$, а $p+q=34$.
+
+<Fragment slot="answer">
+
+При $q=p+1$ сумма $2p+1$ не кратна 2, что невозможно. При $q=2p+1$ получаем $3p+1=34$, откуда $p=11$, $q=23$. Оба простые по проверке меньших множителей до 3 и 4. Решение единственно.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="84" id="arithmetic-divisibility-084" difficulty="hard">
+
+Найдите все простые $p,q$, для которых $p+q=20$ и $p\cdot q+1$ также простое число. Порядок пары не различайте.
+
+<Fragment slot="answer">
+
+Пусть $p\le q$. Тогда $p\le10$ и $p=2,3,5,7$. Дополнения 18,17,15,13; только пары (3,17),(7,13) состоят из простых. Но $3\cdot17+1=52$ и $7\cdot13+1=92$ делятся на 2 и больше 2. Решений нет.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="85" id="arithmetic-divisibility-085" difficulty="hard">
+
+Постройте пять последовательных составных чисел, каждое больше 100, и докажите составность без проверки простоты.
+
+<Fragment slot="answer">
+
+Возьмём $N=2\cdot3\cdot4\cdot5\cdot6=720$. Числа $N+2,\ldots,N+6$ кратны соответственно 2–6: $N=d\cdot k$, значит, $N+d=d\cdot(k+1)>d$. Ответ 722–726.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="86" id="arithmetic-divisibility-086" difficulty="hard">
+
+Докажите, что если число $n>1$ имеет ровно три положительных делителя, то оно равно произведению простого числа на себя.
+
+<Fragment slot="answer">
+
+Третий делитель $d$ между 1 и $n$ образует пару с $n:d$, которая также нетривиальна. Поэтому $n:d=d$. Если $d$ составное, у него есть делитель $e$ между 1 и $d$; он делит и $n$, давая четвёртый делитель. Следовательно, $d$ простое.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="87" id="arithmetic-divisibility-087" difficulty="hard">
+
+Найдите все простые $p$, для которых $p+2$ и $p+4$ также простые.
+
+<Fragment slot="answer">
+
+Среди трёх последовательных чисел, отличающихся на 2, одно кратно 3: если $p$ находится на расстоянии 0,1 или 2 от предыдущего кратного 3, то соответственно $p$, $p+2$ или $p+4$ кратно 3. Оно должно быть равно 3. При $p>1$ возможен лишь $p=3$; 3,5,7 простые.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="88" id="arithmetic-divisibility-088" difficulty="hard">
+
+Найдите наименьшее составное число, у которого все нетривиальные делители больше 10.
+
+<Fragment slot="answer">
+
+Меньший множитель не меньше 11, значит, число не меньше 121. У 121 при проверке меньшего множителя от 2 до 11 подходит только 11. Ответ 121.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="89" id="arithmetic-divisibility-089" difficulty="hard">
+
+Докажите, что для каждого натурального $n>1$ существует простое число, не делящее ни одно из чисел от 2 до $n$.
+
+<Fragment slot="answer">
+
+Составим $M=2\cdot3\cdot\ldots\cdot n+1$. У $M>1$ есть наименьший делитель $p>1$. Он прост: иначе меньший нетривиальный делитель $p$ делил бы $M$. Если $p\le n$, он входит в произведение до прибавления 1. Тогда и это произведение, и $M$ были бы кратны $p$, но два разных кратных $p>1$ не могут отличаться на 1. Значит, $p>n$ и он не делит ни одно число от 2 до $n$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="90" id="arithmetic-divisibility-090" difficulty="hard">
+
+Найдите все пары простых чисел $p,q$, для которых $p+q=p\cdot q$.
+
+<Fragment slot="answer">
+
+Если оба больше 2, то $p\cdot(q-1)\ge3\cdot(q-1)>q$ при $q\ge3$, значит, $pq>p+q$. Если одно равно 2, то из $2q=2+q$ следует $q=2$ (или симметрично). Единственная пара (2,2).
+
+</Fragment>
+
+</Problem>
+
+## Разложение на простые множители
+
+Теория: [Разложение на простые множители](/theory/elementary/arithmetic/divisibility/prime_factorization/)
+
+<Problem number="91" id="arithmetic-divisibility-091" difficulty="easy">
+
+Два множителя числа 126 равны 9 и 14. Разложите 126 на простые множители, используя их.
+
+<Fragment slot="answer">
+
+$9=3\cdot3$, $14=2\cdot7$; $126=2\cdot3\cdot3\cdot7$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="92" id="arithmetic-divisibility-092" difficulty="easy">
+
+Разложения 72 и 45 получены независимо. Найдите простое разложение их произведения без вычисления самого произведения.
+
+<Fragment slot="answer">
+
+$72=2\cdot2\cdot2\cdot3\cdot3$, $45=3\cdot3\cdot5$. Объединяем: $2\cdot2\cdot2\cdot3\cdot3\cdot3\cdot3\cdot5$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="93" id="arithmetic-divisibility-093" difficulty="easy">
+
+Из разложения $240=2\cdot2\cdot2\cdot2\cdot3\cdot5$ удалили два множителя 2. Найдите полученное число и объясните связь с делением.
+
+<Fragment slot="answer">
+
+Осталось $2\cdot2\cdot3\cdot5=60$. Это $240:4$, поскольку удалённое произведение равно 4.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="94" id="arithmetic-divisibility-094" difficulty="easy">
+
+В разложении числа 330 пропущен один простой множитель: $2\cdot3\cdot5\cdot p$. Найдите его и проверьте простоту.
+
+<Fragment slot="answer">
+
+$p=330:30=11$. 11 простое; произведение равно 330.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="95" id="arithmetic-divisibility-095" difficulty="easy">
+
+Исправьте разложение $420=4\cdot3\cdot5\cdot7$ так, чтобы все множители были простыми. Сколько их?
+
+<Fragment slot="answer">
+
+$4=2\cdot2$; получаем $2\cdot2\cdot3\cdot5\cdot7$, пять множителей.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="96" id="arithmetic-divisibility-096" difficulty="easy">
+
+Сравните числа с разложениями $2\cdot2\cdot3\cdot7$ и $2\cdot3\cdot3\cdot5$, предварительно выделив общие множители.
+
+<Fragment slot="answer">
+
+Общий множитель $2\cdot3=6$. Остаются 14 и 15. Второе число больше первого (90 против 84).
+
+</Fragment>
+
+</Problem>
+
+<Problem number="97" id="arithmetic-divisibility-097" difficulty="easy">
+
+Разложите 156, начав с пары 12 и 13, а затем с пары 2 и 78. Сравните результаты.
+
+<Fragment slot="answer">
+
+$12=2\cdot2\cdot3$, $78=2\cdot3\cdot13$. Оба пути дают $2\cdot2\cdot3\cdot13$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="98" id="arithmetic-divisibility-098" difficulty="easy">
+
+Число имеет три простых множителя: два равны 5, третий — 7. Найдите число и результат его деления на 35.
+
+<Fragment slot="answer">
+
+$5\cdot5\cdot7=175$, после удаления 5 и 7 остаётся 5.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="99" id="arithmetic-divisibility-099" difficulty="easy">
+
+Какие простые множители числа 198 останутся после точного деления на 6?
+
+<Fragment slot="answer">
+
+$198=2\cdot3\cdot3\cdot11$; убираем 2 и одну 3, остаются 3 и 11 (число 33).
+
+</Fragment>
+
+</Problem>
+
+<Problem number="100" id="arithmetic-divisibility-100" difficulty="easy">
+
+Разложите 75 и 28 на простые множители и найдите разложение числа $75\cdot28$.
+
+<Fragment slot="answer">
+
+$75=3\cdot5\cdot5$, $28=2\cdot2\cdot7$. Ответ $2\cdot2\cdot3\cdot5\cdot5\cdot7$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="101" id="arithmetic-divisibility-101" difficulty="medium">
+
+Найдите все делители 90, в простом разложении которых ровно два множителя с учётом повторений.
+
+<Fragment slot="answer">
+
+$90=2\cdot3\cdot3\cdot5$. Выбираем по два из списка: $2\cdot3=6$, $2\cdot5=10$, $3\cdot3=9$, $3\cdot5=15$. Другие пары потребовали бы отсутствующих повторений.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="102" id="arithmetic-divisibility-102" difficulty="medium">
+
+Найдите все числа, которые можно получить из 180 удалением ровно двух простых множителей.
+
+<Fragment slot="answer">
+
+$180=2\cdot2\cdot3\cdot3\cdot5$. Возможные удаляемые произведения 4,6,10,9,15. Частные 45,30,18,20,12 соответственно.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="103" id="arithmetic-divisibility-103" difficulty="medium">
+
+Число 630 нужно разделить на число, имеющее ровно три простых множителя, чтобы осталось 15. Найдите разложение делителя и проверьте условие.
+
+<Fragment slot="answer">
+
+$630=2\cdot3\cdot3\cdot5\cdot7$. Удаляем из него 3 и 5, соответствующие 15; делитель $2\cdot3\cdot7=42$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="104" id="arithmetic-divisibility-104" difficulty="medium">
+
+Найдите наименьшее число, имеющее ровно четыре простых множителя, из которых ровно три различны.
+
+<Fragment slot="answer">
+
+Три наименьших различных простых — 2,3,5; повторяем наименьший. Нижняя граница $2\cdot2\cdot3\cdot5=60$ достигается.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="105" id="arithmetic-divisibility-105" difficulty="medium">
+
+Найдите все делители 126, в простом разложении которых есть 3, но нет 2.
+
+<Fragment slot="answer">
+
+$126=2\cdot3\cdot3\cdot7$. Берём одну или две тройки, 7 включаем либо нет. Получаем 3,9,21,63.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="106" id="arithmetic-divisibility-106" difficulty="medium">
+
+В разложении числа 1540 требуется найти простые множители, не начиная с деления на 2. Используйте пару 14 и 110.
+
+<Fragment slot="answer">
+
+$14=2\cdot7$, $110=2\cdot5\cdot11$. Итог $2\cdot2\cdot5\cdot7\cdot11$; все компоненты просты.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="107" id="arithmetic-divisibility-107" difficulty="medium">
+
+Найдите все делители 210, разложение которых состоит ровно из двух различных простых множителей с суммой 12.
+
+<Fragment slot="answer">
+
+$210=2\cdot3\cdot5\cdot7$. Пары с суммой 12: только 5 и 7. Ответ 35.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="108" id="arithmetic-divisibility-108" difficulty="medium">
+
+Найдите все числа, имеющие ровно три простых множителя, все из которых равны 2 или 3, и расположите их по возрастанию.
+
+<Fragment slot="answer">
+
+По числу троек 0,1,2,3 получаем 8,12,18,27. Замена двойки тройкой строго увеличивает произведение.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="109" id="arithmetic-divisibility-109" difficulty="medium">
+
+Число $n$ имеет простые множители только 2 и 5. Найдите все такие $n$ от 20 до 50, допускающие ровно три простых множителя.
+
+<Fragment slot="answer">
+
+По числу пятёрок 0,1,2,3 получаем 8,20,50,125. В интервале 20 и 50.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="110" id="arithmetic-divisibility-110" difficulty="medium">
+
+Найдите число, на которое надо умножить 42, чтобы получить число с двумя множителями 2, двумя множителями 3 и одним множителем 7.
+
+<Fragment slot="answer">
+
+$42=2\cdot3\cdot7$. Не хватает 2 и 3, значит, множитель 6. Проверка: $42\cdot6=252$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="111" id="arithmetic-divisibility-111" difficulty="hard">
+
+Найдите все натуральные числа с ровно пятью простыми множителями, не превосходящие 50.
+
+<Fragment slot="answer">
+
+Если есть множитель не меньше 5, произведение не меньше $5\cdot2\cdot2\cdot2\cdot2=80$. Если троек хотя бы две, минимум $3\cdot3\cdot2\cdot2\cdot2=72$. Остаются пять двоек (32) или четыре двойки и тройка (48).
+
+</Fragment>
+
+</Problem>
+
+<Problem number="112" id="arithmetic-divisibility-112" difficulty="hard">
+
+Докажите, что число $n>1$ делит 840 тогда и только тогда, когда его список простых множителей можно выбрать из списка для 840 с учётом повторений.
+
+<Fragment slot="answer">
+
+$840=2\cdot2\cdot2\cdot3\cdot5\cdot7$. Если $840=n\cdot k$, объединение простых разложений $n$ и $k$ (при $k=1$ список пуст) даёт этот список по единственности. Обратно, произведение оставшихся множителей дополняет $n$ до 840.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="113" id="arithmetic-divisibility-113" difficulty="hard">
+
+Сколько положительных делителей у 180? Получите ответ без последовательной проверки чисел от 1 до 180.
+
+<Fragment slot="answer">
+
+$180=2\cdot2\cdot3\cdot3\cdot5$. Число двоек — 0,1,2; троек — 0,1,2; пятёрок — 0,1. Каждый независимый выбор задаёт один делитель, разные выборы различны по единственности разложения. Всего $3\cdot3\cdot2=18$, включая 1.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="114" id="arithmetic-divisibility-114" difficulty="hard">
+
+Найдите все делители числа 540, которые можно представить произведением двух равных натуральных чисел, больших 1.
+
+<Fragment slot="answer">
+
+$540=2\cdot2\cdot3\cdot3\cdot3\cdot5$. Для двух одинаковых списков простых множителей количество каждого должно быть кратно 2. Можно взять 0 или 2 двойки, 0 или 2 тройки; пятёрку взять нельзя. Исключая пустой список, получаем 4,9,36. Все делят 540, и каждый равен произведению двух равных чисел.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="115" id="arithmetic-divisibility-115" difficulty="hard">
+
+Докажите, что натуральное число больше 1 представимо произведением двух равных натуральных чисел тогда и только тогда, когда каждый его простой множитель встречается число раз, кратное 2.
+
+<Fragment slot="answer">
+
+Если $n=a\cdot a$, списки простых множителей $a$ совпадают, поэтому каждое количество удваивается. Обратно, при количествах, кратных 2 делим список на две одинаковые части; их произведения равны и дают $n$. Единственность разложения обеспечивает необходимость.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="116" id="arithmetic-divisibility-116" difficulty="hard">
+
+Найдите наименьшее натуральное $k$, для которого $72\cdot k$ представимо произведением двух равных натуральных чисел.
+
+<Fragment slot="answer">
+
+$72=2\cdot2\cdot2\cdot3\cdot3$. Для двух одинаковых списков количество двоек должно стать кратным 2. Значит, $k$ содержит хотя бы одну двойку, то есть $k\ge2$. При $k=2$ получаем $144=12\cdot12$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="117" id="arithmetic-divisibility-117" difficulty="hard">
+
+Найдите все положительные делители 360, в разложении которых ровно четыре простых множителя.
+
+<Fragment slot="answer">
+
+$360=2\cdot2\cdot2\cdot3\cdot3\cdot5$. Если 5 нет, нужны две двойки и две тройки (36) или три двойки и тройка (24). Если 5 есть, нужны одна двойка и две тройки (90), две двойки и тройка (60), три двойки (40). Другие количества невозможны. Ответ 24,36,40,60,90.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="118" id="arithmetic-divisibility-118" difficulty="hard">
+
+Найдите все числа с ровно шестью простыми множителями, среди которых ровно три различных, если число меньше 300.
+
+<Fragment slot="answer">
+
+Наименьшие различные простые — 2,3,5; при наличии простого не меньше 7 произведение не меньше $2\cdot3\cdot7\cdot2\cdot2\cdot2=336$. Значит, присутствуют именно 2,3,5. Три дополнительных множителя: все двойки дают 240; если хотя бы один не меньше 3, минимум $2\cdot3\cdot5\cdot2\cdot2\cdot3=360$. Ответ только 240.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="119" id="arithmetic-divisibility-119" difficulty="hard">
+
+Найдите все пары натуральных чисел $a\le b$ с произведением 210, если каждое число имеет ровно два простых множителя.
+
+<Fragment slot="answer">
+
+$210=2\cdot3\cdot5\cdot7$. Разбиваем четыре различных простых на две пары: 2 с 3 (6,35), 2 с 5 (10,21), 2 с 7 (14,15). По единственности других вариантов нет.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="120" id="arithmetic-divisibility-120" difficulty="hard">
+
+Докажите, что число, в разложении которого ровно три различных простых множителя и каждый встречается один раз, имеет ровно восемь положительных делителей.
+
+<Fragment slot="answer">
+
+Каждый из трёх простых можно включить в делитель или не включить. Любой выбор даёт делитель, а иных нет по единственности разложения. Получаем $2\cdot2\cdot2=8$, включая пустой выбор (1).
+
+</Fragment>
+
+</Problem>
+
+## Признаки делимости на 2, 5, 10, 3 и 9
+
+Теория: [Признаки делимости на 2, 5, 10, 3 и 9](/theory/elementary/arithmetic/divisibility/divisibility_rules/)
+
+<Problem number="121" id="arithmetic-divisibility-121" difficulty="easy">
+
+Из чисел 240, 315, 428, 729 выберите те, которые делятся на 5 и на 3 одновременно.
+
+<Fragment slot="answer">
+
+Последняя цифра оставляет 240 и 315; суммы цифр 6 и 9 кратны 3. Оба подходят.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="122" id="arithmetic-divisibility-122" difficulty="easy">
+
+Какую цифру можно поставить вместо $x$ в записи $52x$, чтобы число делилось на 2 и 9?
+
+<Fragment slot="answer">
+
+Последняя цифра должна быть чётной; сумма $7+x$ кратна 9 только при $x=2$. Ответ 522.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="123" id="arithmetic-divisibility-123" difficulty="easy">
+
+Число 724 увеличили на 6. На какие из 2, 3, 5, 9, 10 делится результат?
+
+<Fragment slot="answer">
+
+730 оканчивается на 0, сумма цифр 10. Делится на 2,5,10, не делится на 3 и 9.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="124" id="arithmetic-divisibility-124" difficulty="easy">
+
+Из цифр 2, 4, 5 составьте все трёхзначные числа без повторения, кратные 5. Делятся ли они на 3?
+
+<Fragment slot="answer">
+
+Последняя цифра 5, возможны 245 и 425. Сумма цифр 11 не кратна 3; оба не делятся на 3.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="125" id="arithmetic-divisibility-125" difficulty="easy">
+
+Найдите все цифры $x$, при которых $14x5$ делится на 3, но не на 9.
+
+<Fragment slot="answer">
+
+Сумма $10+x$ кратна 3 при $x=2,5,8$. При 8 сумма 18 кратна 9. Остаются 2 и 5.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="126" id="arithmetic-divisibility-126" difficulty="easy">
+
+Найдите наименьшее число, большее 357 и делящееся на 10 и 3.
+
+<Fragment slot="answer">
+
+Кратные 10 после 357: 360,370,... У 360 сумма 9, значит, 360 подходит первым.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="127" id="arithmetic-divisibility-127" difficulty="easy">
+
+Число 7452 делится на 3. Как изменится делимость на 3 и 9 после замены цифры 4 на 1?
+
+<Fragment slot="answer">
+
+Сумма цифр первоначально 18, после замены 15. Оба числа кратны 3, но новое не кратно 9.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="128" id="arithmetic-divisibility-128" difficulty="easy">
+
+Из чисел 180, 225, 342, 450 выберите те, которые делятся на 9, но не на 10.
+
+<Fragment slot="answer">
+
+Все имеют сумму цифр 9. Исключаем 180 и 450, оканчивающиеся на 0. Ответ 225,342.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="129" id="arithmetic-divisibility-129" difficulty="easy">
+
+Допишите одну цифру справа к 68 так, чтобы полученное число делилось на 5 и 3.
+
+<Fragment slot="answer">
+
+Последняя цифра 0 или 5, суммы 14 и 19. Ни одна не кратна 3; решений нет.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="130" id="arithmetic-divisibility-130" difficulty="easy">
+
+Проверьте, делится ли сумма 215 и 385 на каждое из 2, 3, 5, 9, 10.
+
+<Fragment slot="answer">
+
+Сумма 600, последняя цифра 0, сумма цифр 6. Делится на 2,3,5,10, но не на 9.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="131" id="arithmetic-divisibility-131" difficulty="medium">
+
+Найдите все цифры $a,b$, для которых четырёхзначное число $4a2b$ кратно 10 и 9.
+
+<Fragment slot="answer">
+
+$b=0$. Сумма $6+a$ кратна 9 только при $a=3$. Ответ 4320.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="132" id="arithmetic-divisibility-132" difficulty="medium">
+
+Найдите все четырёхзначные числа вида $7a5b$, где $a,b$ — цифры, делящиеся на 2 и 9.
+
+<Fragment slot="answer">
+
+$b=0,2,4,6,8$. Сумма $12+a+b$ должна быть 18 или 27, то есть $a+b=6$ или 15. Пары $(a,b)$: (6,0),(4,2),(2,4),(0,6),(9,6),(7,8). Ответ 7650,7452,7254,7056,7956,7758.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="133" id="arithmetic-divisibility-133" difficulty="medium">
+
+Составьте все трёхзначные числа из цифр 0, 3, 6 без повторений, которые делятся на 10 и 9.
+
+<Fragment slot="answer">
+
+Сумма всегда 9. Последняя цифра 0; первые две переставляются. Ответ 360,630.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="134" id="arithmetic-divisibility-134" difficulty="medium">
+
+Найдите наибольшее трёхзначное число, кратное 5 и 9, с тремя различными цифрами.
+
+<Fragment slot="answer">
+
+Первая цифра 9 возможна. Последняя 0 или 5; при 0 средняя должна быть 0 или 9, что нарушает различие; при 5 средняя 4 (сумма 18). Ответ 945.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="135" id="arithmetic-divisibility-135" difficulty="medium">
+
+В числе $6a4a$ обе неизвестные цифры одинаковы. Найдите $a$, если число делится на 3 и 2, но не на 9.
+
+<Fragment slot="answer">
+
+Чётные $a=0,2,4,6,8$ дают суммы 10,14,18,22,26. Только 18 кратна 3, но она кратна 9. Решений нет.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="136" id="arithmetic-divisibility-136" difficulty="medium">
+
+Найдите все двузначные числа, которые делятся на 3, но после перестановки цифр делятся также на 5. Обе записи должны быть двузначными.
+
+<Fragment slot="answer">
+
+Первая цифра исходного числа должна быть 5 (0 недопустим). Вторая ненулевая, сумма $5+b$ кратна 3 при $b=1,4,7$. Ответ 51,54,57.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="137" id="arithmetic-divisibility-137" difficulty="medium">
+
+Какую минимальную цифру нужно приписать слева к 72, чтобы получить трёхзначное число, кратное 9 и 2?
+
+<Fragment slot="answer">
+
+Последняя цифра 2 подходит. Сумма $a+9$ кратна 9 при ненулевом $a=9$. Ответ 972.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="138" id="arithmetic-divisibility-138" difficulty="medium">
+
+Найдите все трёхзначные числа вида $a0a$, делящиеся на 3, но не на 2.
+
+<Fragment slot="answer">
+
+$a$ нечётно, сумма $2a$ кратна 3. Из 1,3,5,7,9 подходят 3 и 9. Ответ 303,909.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="139" id="arithmetic-divisibility-139" difficulty="medium">
+
+Найдите число от 200 до 250, кратное 9 и 5, но не кратное 2.
+
+<Fragment slot="answer">
+
+Кратные 5: 200,205,210,215,220,225,230,235,240,245,250. Нечётные оканчиваются на 5. Их суммы 7,8,9,10,11; подходит 225.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="140" id="arithmetic-divisibility-140" difficulty="medium">
+
+Найдите все цифры $x$, при которых и $32x$, и $x23$ — трёхзначные числа, кратные 3, но первое не кратно 9.
+
+<Fragment slot="answer">
+
+$x$ от 1 до 9; общая сумма $5+x$ кратна 3 при $x=1,4,7$. При 4 сумма 9. Ответ 1,7.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="141" id="arithmetic-divisibility-141" difficulty="hard">
+
+Сколько четырёхзначных чисел можно составить из цифр 0, 1, 8, 9, используя каждую ровно один раз, если число делится на 10 и 9?
+
+<Fragment slot="answer">
+
+Сумма 18, признак 9 выполнен всегда. Последняя цифра 0, три ненулевые цифры можно разместить $3\cdot2\cdot1=6$ способами.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="142" id="arithmetic-divisibility-142" difficulty="hard">
+
+Можно ли переставить цифры числа 123456 так, чтобы результат делился одновременно на 5 и 9? А на 5 и 3? Если можно, сколько существует различных результатов?
+
+<Fragment slot="answer">
+
+Сумма цифр 21 сохраняется. Она не кратна 9, поэтому первое условие невозможно. Она кратна 3, поэтому для второго достаточно поставить 5 в конец (нуля нет). Оставшиеся пять различных ненулевых цифр размещаются $5\cdot4\cdot3\cdot2\cdot1=120$ способами.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="143" id="arithmetic-divisibility-143" difficulty="hard">
+
+Найдите все пятизначные числа вида $abcba$, кратные 5 и 9, с попарно различными цифрами $a,b,c$.
+
+<Fragment slot="answer">
+
+Последняя цифра $a=5$, поскольку первая ненулевая. Сумма $10+2b+c$ кратна 9, то есть $2b+c=8,17,26$ (максимум 27). Для 8: $(b,c)=(0,8),(1,6),(2,4),(3,2),(4,0)$, все различны с 5. Для 17: $(4,9),(5,7),(6,5),(7,3),(8,1)$; исключаем пары с 5, остаются (4,9),(7,3),(8,1). Для 26: только (9,8). Каждая из девяти пар задаёт ровно одну запись $5bcb5$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="144" id="arithmetic-divisibility-144" difficulty="hard">
+
+Найдите наименьшее пятизначное число с попарно различными цифрами, кратное 9 и 10.
+
+<Fragment slot="answer">
+
+Последняя цифра 0. Минимальная первая — 1; минимальная вторая — 2. Пробуем третью 3: для суммы 9 или 18 четвёртая должна быть 3 или 12, оба невозможны. При третьей 4 четвёртая 2 или 11, тоже невозможно. При третьей 5 четвёртая 1 или 10, невозможно. При третьей 6 четвёртая 0 или 9; 9 подходит. Ответ 12690; все меньшие префиксы исключены.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="145" id="arithmetic-divisibility-145" difficulty="hard">
+
+Сколько трёхзначных чисел с различными цифрами, делящихся на 5 и 9, имеют первую цифру 4?
+
+<Fragment slot="answer">
+
+Последняя 0 или 5. При 0 средняя 5 (сумма 9); при 5 средняя 0 или 9 (суммы 9,18). Все цифры различны. Ответ три: 450,405,495.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="146" id="arithmetic-divisibility-146" difficulty="hard">
+
+Докажите, что если десятичная запись состоит только из цифр 3 и 6, число всегда кратно 3. При каком условии оно кратно 9?
+
+<Fragment slot="answer">
+
+Пусть цифр 3 — $a$, цифр 6 — $b$. Сумма $3a+6b=3(a+2b)$ всегда кратна 3. Она кратна 9 тогда и только тогда, когда $a+2b$ кратно 3 (из $3(a+2b)=9k$ следует $a+2b=3k$, и обратно).
+
+</Fragment>
+
+</Problem>
+
+<Problem number="147" id="arithmetic-divisibility-147" difficulty="hard">
+
+Найдите все четырёхзначные числа вида $aabb$ (две одинаковые первые цифры и две одинаковые последние), кратные 5 и 9, причём $a$ и $b$ различны.
+
+<Fragment slot="answer">
+
+$b=0$ или 5, $a$ от 1 до 9. Сумма $2(a+b)$ кратна 9. Возможные суммы цифр 18 или 36 (9 и 27 нечётны); значит, $a+b=9$ или 18. При $b=0$ получаем $a=9$; при $b=5$ — $a=4$. Ответ 9900,4455.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="148" id="arithmetic-divisibility-148" difficulty="hard">
+
+Можно ли изменить ровно одну цифру числа 5832 на отличную от неё так, чтобы результат по-прежнему был четырёхзначным и кратным 9?
+
+<Fragment slot="answer">
+
+Исходная сумма 18. Замена меняет её на величину от 1 до 9 по величине; для сохранения кратности 9 нужна разность ровно 9, то есть замена 0 на 9 или 9 на 0. В записи нет ни 0, ни 9. Невозможно.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="149" id="arithmetic-divisibility-149" difficulty="hard">
+
+Сколько четырёхзначных чисел вида $2ab0$ кратны 9, если $a$ и $b$ различны?
+
+<Fragment slot="answer">
+
+Сумма $2+a+b$ кратна 9, поэтому $a+b=7$ или 16. Для 7 восемь упорядоченных пар от (0,7) до (7,0), равных цифр нет. Для 16 пары (7,9),(8,8),(9,7); средняя запрещена. Всего 10.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="150" id="arithmetic-divisibility-150" difficulty="hard">
+
+Найдите все способы заменить одну цифру числа 2430 на другую, сохранив четырёхзначность и делимость одновременно на 2, 5 и 9.
+
+<Fragment slot="answer">
+
+Последняя цифра обязана остаться 0 (иначе не выполнены одновременно признаки 2 и 5). Сумма исходных цифр 9; изменение для кратности 9 должно быть ровно на 9 по величине. Среди первых трёх цифр нет 0 или 9; решений нет.
+
+</Fragment>
+
+</Problem>
+
+## Деление с остатком
+
+Теория: [Деление с остатком](/theory/elementary/arithmetic/divisibility/division_with_remainder/)
+
+<Problem number="151" id="arithmetic-divisibility-151" difficulty="easy">
+
+93 детали распределяют по упаковкам на 8 деталей. Сколько полных упаковок получится и сколько деталей останется? Сколько упаковок нужно для всех деталей?
+
+<Fragment slot="answer">
+
+$93=8\cdot11+5$. Полных 11, остаток 5, для всех нужно 12 упаковок.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="152" id="arithmetic-divisibility-152" difficulty="easy">
+
+Делитель 12, неполное частное 9, остаток на 2 меньше делителя. Найдите делимое.
+
+<Fragment slot="answer">
+
+Остаток 10; $12\cdot9+10=118$, $10<12$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="153" id="arithmetic-divisibility-153" difficulty="easy">
+
+При делении 137 на 9 ученик получил частное 14 и остаток 11. Исправьте ответ.
+
+<Fragment slot="answer">
+
+$137=9\cdot14+11=9\cdot15+2$. Остаток 2 меньше 9, правильное частное 15.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="154" id="arithmetic-divisibility-154" difficulty="easy">
+
+В файле 247 записей, на странице 20 записей. Найдите число полных страниц и число записей на последней неполной странице.
+
+<Fragment slot="answer">
+
+$247=20\cdot12+7$. Полных 12, на неполной 7.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="155" id="arithmetic-divisibility-155" difficulty="easy">
+
+Какое наименьшее число нужно добавить к 85, чтобы результат делился на 12?
+
+<Fragment slot="answer">
+
+$85=12\cdot7+1$, следующее кратное 96. Нужно 11.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="156" id="arithmetic-divisibility-156" difficulty="easy">
+
+Какое наибольшее число можно отнять от 74, не превосходя 10, чтобы остаток от вычитания делился на 8?
+
+<Fragment slot="answer">
+
+$74=8\cdot9+2$. Возможны вычитания 2 и 10 (следующее кратное снизу 64). Максимум 10.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="157" id="arithmetic-divisibility-157" difficulty="easy">
+
+Найдите делитель, если делимое 83, неполное частное 6, остаток 5.
+
+<Fragment slot="answer">
+
+$(83-5):6=13$. Проверка $83=13\cdot6+5$, $5<13$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="158" id="arithmetic-divisibility-158" difficulty="easy">
+
+Номер позиции 56 отсчитывается от нуля в массиве, разбитом на блоки по 9 элементов. Найдите номер блока и смещение от нуля.
+
+<Fragment slot="answer">
+
+$56=9\cdot6+2$. Блок 6, смещение 2.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="159" id="arithmetic-divisibility-159" difficulty="easy">
+
+Сравните остатки при делении 58 на 7 и 58 на 8. На сколько они различаются?
+
+<Fragment slot="answer">
+
+$58=7\cdot8+2=8\cdot7+2$. Остатки равны; разность 0.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="160" id="arithmetic-divisibility-160" difficulty="easy">
+
+После заполнения 6 коробок по 14 элементов осталось 9. Сколько элементов было и сколько не хватает до ещё одной полной коробки?
+
+<Fragment slot="answer">
+
+$6\cdot14+9=93$; до заполнения ещё одной не хватает $14-9=5$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="161" id="arithmetic-divisibility-161" difficulty="medium">
+
+Найдите все делимые от 50 до 80, при делении которых на 9 остаток равен 4.
+
+<Fragment slot="answer">
+
+Они имеют вид $9q+4$. При $q=5$ число 49 ниже границы, при $q=6,7,8$ получаем 58,67,76; при $q=9$ — 85 выше. Ответ 58,67,76.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="162" id="arithmetic-divisibility-162" difficulty="medium">
+
+При делении 94 на неизвестное натуральное число неполное частное равно 7. Найдите все делители, при которых это возможно, и остатки.
+
+<Fragment slot="answer">
+
+$7b\le94<8b$. Из $7\cdot14=98$ и $8\cdot11=88$ следует $12\le b\le13$. При 12 остаток 10, при 13 — 3.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="163" id="arithmetic-divisibility-163" difficulty="medium">
+
+Найдите все числа от 70 до 100, дающие остаток 2 при делении на 6 и остаток 3 при делении на 7.
+
+<Fragment slot="answer">
+
+Кандидаты $6q+2$: 74,80,86,92,98. Их остатки при делении на 7: 4,3,2,1,0. Ответ 80.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="164" id="arithmetic-divisibility-164" difficulty="medium">
+
+При делении числа на 11 неполное частное равно 8. После увеличения числа на 4 частное стало 9. Найдите все возможные исходные числа.
+
+<Fragment slot="answer">
+
+Исходно $88+r$, $0\le r<11$. Для перехода к 99 нужно $r+4\ge11$, то есть $r=7,8,9,10$. Ответ 95,96,97,98.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="165" id="arithmetic-divisibility-165" difficulty="medium">
+
+Делимое 145, остаток 5. Найдите все возможные делители больше 10 и меньше 30.
+
+<Fragment slot="answer">
+
+$145-5=140$ кратно делителю. Делители 140 в интервале: 14,20,28. Все больше 5; частные 10,7,5 соответственно.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="166" id="arithmetic-divisibility-166" difficulty="medium">
+
+При делении числа на 8 частное равно остатку. Найдите все возможные положительные делимые.
+
+<Fragment slot="answer">
+
+$q=r$, $1\le r\le7$, $a=9r$. Получаем 9,18,27,36,45,54,63.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="167" id="arithmetic-divisibility-167" difficulty="medium">
+
+После упаковки по 13 осталось 7 деталей. Из исходного количества удалили 9 деталей. Каков новый остаток при упаковке по 13, если исходно была хотя бы одна полная упаковка?
+
+<Fragment slot="answer">
+
+$13q+7-9=13(q-1)+11$ при $q\ge1$. Новый остаток 11.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="168" id="arithmetic-divisibility-168" difficulty="medium">
+
+Найдите все делимые от 40 до 70, для которых при делении на 10 остаток равен неполному частному.
+
+<Fragment slot="answer">
+
+$a=10q+q=11q$. В интервале $q=4,5,6$; остатки меньше 10. Ответ 44,55,66.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="169" id="arithmetic-divisibility-169" difficulty="medium">
+
+При делении 120 на $b$ остаток равен 6. Найдите все $b$ от 7 до 25.
+
+<Fragment slot="answer">
+
+$114=2\cdot3\cdot19$; пары 114: (1,114),(2,57),(3,38),(6,19). В заданном интервале только 19. Проверка $120=19\cdot6+6$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="170" id="arithmetic-divisibility-170" difficulty="medium">
+
+Два числа при делении на 12 дают неполные частные 5 и 7, а остатки 8 и 9. Найдите частное и остаток при делении их суммы на 12.
+
+<Fragment slot="answer">
+
+Числа 68 и 93, сумма 161. $161=12\cdot13+5$; частное 13, остаток 5.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="171" id="arithmetic-divisibility-171" difficulty="hard">
+
+Найдите все натуральные числа $b$, при делении 100 на которые неполное частное и остаток равны.
+
+<Fragment slot="answer">
+
+$100=bq+q=(b+1)q$; $q>0$ и $q<b$. Пары множителей 100 дают $(b+1,q)$: (100,1),(50,2),(25,4),(20,5),(10,10),(5,20),(4,25),(2,50),(1,100). Условие $q<b$ оставляет $b=99,49,24,19$. Другие пары исключены; ответ полон.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="172" id="arithmetic-divisibility-172" difficulty="hard">
+
+Найдите все пары положительных $a,b$, если $a+b=83$, а при делении $a$ на $b$ неполное частное равно 4. Остаток должен быть кратен 3.
+
+<Fragment slot="answer">
+
+$a=4b+r$, поэтому $83=5b+r$, $0\le r<b$. Следовательно, $5b\le83<6b$. Это даёт $14\le b\le16$. Для $b=14,15,16$ остатки 13,8,3; только 3 кратен 3. Ответ $(a,b)=(67,16)$. Проверка $67=4\cdot16+3$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="173" id="arithmetic-divisibility-173" difficulty="hard">
+
+Докажите, что при делении любых 10 последовательных неотрицательных чисел на 10 каждый остаток от 0 до 9 встречается ровно один раз.
+
+<Fragment slot="answer">
+
+Если два числа дают один остаток, их положительная разность равна $10(q_2-q_1)$ и не меньше 10. Но в десяти последовательных числах любая разность не больше 9. Поэтому все остатки различны; возможных остатков ровно 10, значит, каждый встречается.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="174" id="arithmetic-divisibility-174" difficulty="hard">
+
+Найдите все $b>0$, при которых 41 и 65 при делении на $b$ дают одинаковый остаток, больший 2.
+
+<Fragment slot="answer">
+
+Из равных остатков следует, что $b$ делит разность 24. Делители 24 больше 2: 3,4,6,8,12,24. Остатки 41: 2,1,5,1,5,17. Подходят 6,12,24; для 65 проверка даёт соответственно 5,5,17.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="175" id="arithmetic-divisibility-175" difficulty="hard">
+
+Найдите все числа от 1 до 100, которые при делении на 6, 7 и 8 дают остаток 1. Обоснуйте полноту.
+
+<Fragment slot="answer">
+
+Если $n>1$, то $n-1$ положительно и кратно каждому из 6,7,8. Кратные 8 до 99: 8,16,24,32,40,48,56,64,72,80,88,96. Из них кратно 7 лишь 56, но оно не кратно 6. Число 1 даёт остаток 1 для всех трёх. Ответ 1.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="176" id="arithmetic-divisibility-176" difficulty="hard">
+
+При делении $a$ на 9 остаток 7. Найдите все натуральные $k$ от 1 до 20, для которых $a+k$ и $2a+k$ дают остатки, отличающиеся ровно на 2. Обоснуйте, что ответ не зависит от $a$.
+
+<Fragment slot="answer">
+
+$a=9q+7$, $2a=9(2q+1)+5$. Прибавление $k=9m+t$ меняет остатки только через $t$ от 0 до 8. При $t=0,1$ остатки $(7,5),(8,6)$; при $t=2,3$ — $(0,7),(1,8)$ (разность 7); при $t=4,5,6,7,8$ — $(2,0),(3,1),(4,2),(5,3),(6,4)$. Исключаем $k$, дающие остаток 2 или 3 при делении на 9: 2,3,11,12,20. Ответ: все числа от 1 до 20, кроме этих пяти.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="177" id="arithmetic-divisibility-177" difficulty="hard">
+
+Найдите все положительные числа $a<100$, для которых при делении на 7 неполное частное на 2 больше остатка, а при делении на 5 остаток совпадает с остатком при делении на 7.
+
+<Fragment slot="answer">
+
+Пусть $r$ — остаток при делении на 7. Тогда $a=7(r+2)+r=8r+14$. Для совпадения остатков нужно $r<5$, поэтому $r=0,1,2,3,4$, а $a=14,22,30,38,46$. Остатки при делении на 5 соответственно 4,2,0,3,1. Совпадение только для $r=3$: $a=38$. Проверка $38=7\cdot5+3=5\cdot7+3$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="178" id="arithmetic-divisibility-178" difficulty="hard">
+
+Докажите, что среди любых $b$ последовательных неотрицательных чисел ровно одно делится на натуральное число $b$.
+
+<Fragment slot="answer">
+
+Пусть первое $a=bq+r$. При $r=0$ первое кратно $b$; иначе число $a+(b-r)=b(q+1)$ входит в данный промежуток, поскольку $1\le b-r\le b-1$. Два разных кратных удалены друг от друга не менее чем на $b$, поэтому второе не помещается. При $b=1$ утверждение тоже выполнено.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="179" id="arithmetic-divisibility-179" difficulty="hard">
+
+Найдите все натуральные числа $b$, при которых 70 при делении на $b$ даёт остаток, равный $b-2$.
+
+<Fragment slot="answer">
+
+Требуется $b\ge2$. Из $70=bq+b-2$ получаем $72=b(q+1)$. Следовательно, $b$ — делитель 72 не меньше 2: 2,3,4,6,8,9,12,18,24,36,72. Обратно, для каждого $q=72:b-1\ge0$, $r=b-2$ допустим. Все подходят.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="180" id="arithmetic-divisibility-180" difficulty="hard">
+
+Числа $a$ и $a+1$ при делении на одно натуральное $b>1$ дают разные неполные частные. Докажите, что $a+1$ кратно $b$.
+
+<Fragment slot="answer">
+
+Пусть $a=bq+r$. Если $r<b-1$, то $a+1=bq+(r+1)$ с допустимым остатком, частное не меняется. Поэтому $r=b-1$, откуда $a+1=b(q+1)$. Это также достаточное условие смены частного.
+
+</Fragment>
+
+</Problem>
