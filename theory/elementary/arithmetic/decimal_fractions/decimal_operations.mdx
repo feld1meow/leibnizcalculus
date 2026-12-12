@@ -1,0 +1,405 @@
+---
+title: "Арифметические операции с десятичными дробями"
+description: "Сложение, вычитание, умножение и деление конечных десятичных дробей; обоснование правил и ограничения."
+lastUpdated: 2026-12-12
+---
+
+import PracticeLink from "@/components/user-components/PracticeLink.astro";
+import Problem from "~/components/user-components/Problem.astro";
+
+Арифметика десятичных дробей опирается на уже изученные [операции с обыкновенными дробями](/theory/elementary/arithmetic/common_fractions/fraction_operations/). Единая система знаменателей позволяет перенести большую часть вычислений в арифметику целых чисел.
+
+## Исторический контекст
+
+В XV веке аль-Каши изложил способы вычислений с десятичными долями. В 1585 году Стевин в работе «Десятая» показал, как выполнять арифметические действия с такими долями, сохраняя удобство вычислений с целыми числами. Это было особенно полезно для денежных расчётов и измерений. Современные алгоритмы отличаются обозначениями, но используют тот же позиционный принцип.
+
+## Сложение и вычитание
+
+Слагаемые или уменьшаемое и вычитаемое приводят к одинаковому числу знаков после запятой. Затем складывают или вычитают соответствующие разряды. Запятые при записи столбиком располагаются друг под другом. Для вычитания в рамках изучаемых неотрицательных чисел уменьшаемое должно быть не меньше вычитаемого.
+
+$$
+2{,}35+0{,}8=\frac{235+80}{100}=3{,}15,
+\qquad 2{,}35-0{,}8=\frac{235-80}{100}=1{,}55.
+$$
+
+<figure>
+  <svg viewBox="0 0 360 92" class="mx-auto h-auto w-full max-w-lg" role="img" aria-label="На числовой прямой к 1,2 прибавляется 0,8">
+    <path d="M20 64 L340 64" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M333 59 l7 5 -7 5" fill="none" stroke="currentColor" />
+    <path d="M30 59 L30 69" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <text x="30" y="86" fill="currentColor" text-anchor="middle" font-size="12">{"0"}</text>
+    <path d="M42 59 L42 69" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M54 59 L54 69" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M66 59 L66 69" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M78 59 L78 69" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M90 59 L90 69" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <text x="90" y="86" fill="currentColor" text-anchor="middle" font-size="12">{"0,5"}</text>
+    <path d="M102 59 L102 69" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M114 59 L114 69" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M126 59 L126 69" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M138 59 L138 69" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M150 59 L150 69" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <text x="150" y="86" fill="currentColor" text-anchor="middle" font-size="12">{"1"}</text>
+    <path d="M162 59 L162 69" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M174 59 L174 69" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M186 59 L186 69" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M198 59 L198 69" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M210 59 L210 69" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <text x="210" y="86" fill="currentColor" text-anchor="middle" font-size="12">{"1,5"}</text>
+    <path d="M222 59 L222 69" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M234 59 L234 69" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M246 59 L246 69" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M258 59 L258 69" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M270 59 L270 69" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <text x="270" y="86" fill="currentColor" text-anchor="middle" font-size="12">{"2"}</text>
+    <path d="M282 59 L282 69" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M294 59 L294 69" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M306 59 L306 69" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M318 59 L318 69" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M330 59 L330 69" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <text x="330" y="86" fill="currentColor" text-anchor="middle" font-size="12">{"2,5"}</text>
+    <circle cx="174" cy="64" r="4" fill="currentColor" />
+    <circle cx="270" cy="64" r="4" fill="currentColor" />
+    <path d="M174 64 L174 31" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M270 64 L270 31" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M174 31 L270 31" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M263 26 L270 31" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M263 36 L270 31" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <text x="222.0" y="22" fill="currentColor" text-anchor="middle" font-size="13">{"+0,8"}</text>
+    <text x="174" y="53" fill="currentColor" text-anchor="middle" font-size="12">{"1,2"}</text>
+    <text x="270" y="53" fill="currentColor" text-anchor="middle" font-size="12">{"2,0"}</text>
+
+  </svg>
+  <figcaption>1,2 + 0,8 = 2,0.</figcaption>
+</figure>
+
+<figure>
+  <svg viewBox="0 0 360 92" class="mx-auto h-auto w-full max-w-lg" role="img" aria-label="На числовой прямой из 1,2 вычитается 0,8">
+    <path d="M20 64 L340 64" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M333 59 l7 5 -7 5" fill="none" stroke="currentColor" />
+    <path d="M30 59 L30 69" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <text x="30" y="86" fill="currentColor" text-anchor="middle" font-size="12">{"0"}</text>
+    <path d="M42 59 L42 69" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M54 59 L54 69" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M66 59 L66 69" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M78 59 L78 69" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M90 59 L90 69" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <text x="90" y="86" fill="currentColor" text-anchor="middle" font-size="12">{"0,5"}</text>
+    <path d="M102 59 L102 69" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M114 59 L114 69" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M126 59 L126 69" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M138 59 L138 69" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M150 59 L150 69" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <text x="150" y="86" fill="currentColor" text-anchor="middle" font-size="12">{"1"}</text>
+    <path d="M162 59 L162 69" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M174 59 L174 69" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M186 59 L186 69" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M198 59 L198 69" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M210 59 L210 69" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <text x="210" y="86" fill="currentColor" text-anchor="middle" font-size="12">{"1,5"}</text>
+    <path d="M222 59 L222 69" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M234 59 L234 69" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M246 59 L246 69" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M258 59 L258 69" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M270 59 L270 69" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <text x="270" y="86" fill="currentColor" text-anchor="middle" font-size="12">{"2"}</text>
+    <path d="M282 59 L282 69" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M294 59 L294 69" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M306 59 L306 69" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M318 59 L318 69" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M330 59 L330 69" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <text x="330" y="86" fill="currentColor" text-anchor="middle" font-size="12">{"2,5"}</text>
+    <circle cx="174" cy="64" r="4" fill="currentColor" />
+    <circle cx="78" cy="64" r="4" fill="currentColor" />
+    <path d="M174 64 L174 31" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M78 64 L78 31" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M174 31 L78 31" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M85 26 L78 31" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M85 36 L78 31" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <text x="126.0" y="22" fill="currentColor" text-anchor="middle" font-size="13">{"−0,8"}</text>
+    <text x="174" y="53" fill="currentColor" text-anchor="middle" font-size="12">{"1,2"}</text>
+    <text x="78" y="53" fill="currentColor" text-anchor="middle" font-size="12">{"0,4"}</text>
+
+  </svg>
+  <figcaption>1,2 − 0,8 = 0,4.</figcaption>
+</figure>
+
+Выравнивание разрядов необходимо, поскольку складывать числители можно только при одинаковых знаменателях. Например, $0{,}8+0{,}05=0{,}85$, а не $0{,}13$. Проверить вычитание можно обратным сложением: $1{,}55+0{,}8=2{,}35$.
+
+## Умножение
+
+Если у множителей соответственно $m$ и $n$ цифр после запятой, сначала перемножьте целочисленные записи без запятых, затем отделите справа $m+n$ цифр. Если цифр недостаточно, дополните их нулями слева.
+
+$$
+\frac{a}{10^m}\cdot\frac{b}{10^n}=\frac{ab}{10^{m+n}}.
+$$
+
+Например, $1{,}2\cdot0{,}35=\frac{12\cdot35}{1000}=0{,}420=0{,}42$.
+
+<figure>
+  <svg viewBox="0 0 360 160" class="mx-auto h-auto w-full max-w-lg" role="img" aria-label="Квадрат 10 на 10 клеток; выделен прямоугольник 4 на 3">
+    <rect x="110" y="10" width="14" height="14" stroke="currentColor" fill="currentColor" fill-opacity="0.22" />
+    <rect x="124" y="10" width="14" height="14" stroke="currentColor" fill="currentColor" fill-opacity="0.22" />
+    <rect x="138" y="10" width="14" height="14" stroke="currentColor" fill="currentColor" fill-opacity="0.22" />
+    <rect x="152" y="10" width="14" height="14" stroke="currentColor" fill="currentColor" fill-opacity="0.22" />
+    <rect x="166" y="10" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="180" y="10" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="194" y="10" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="208" y="10" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="222" y="10" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="236" y="10" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="110" y="24" width="14" height="14" stroke="currentColor" fill="currentColor" fill-opacity="0.22" />
+    <rect x="124" y="24" width="14" height="14" stroke="currentColor" fill="currentColor" fill-opacity="0.22" />
+    <rect x="138" y="24" width="14" height="14" stroke="currentColor" fill="currentColor" fill-opacity="0.22" />
+    <rect x="152" y="24" width="14" height="14" stroke="currentColor" fill="currentColor" fill-opacity="0.22" />
+    <rect x="166" y="24" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="180" y="24" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="194" y="24" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="208" y="24" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="222" y="24" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="236" y="24" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="110" y="38" width="14" height="14" stroke="currentColor" fill="currentColor" fill-opacity="0.22" />
+    <rect x="124" y="38" width="14" height="14" stroke="currentColor" fill="currentColor" fill-opacity="0.22" />
+    <rect x="138" y="38" width="14" height="14" stroke="currentColor" fill="currentColor" fill-opacity="0.22" />
+    <rect x="152" y="38" width="14" height="14" stroke="currentColor" fill="currentColor" fill-opacity="0.22" />
+    <rect x="166" y="38" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="180" y="38" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="194" y="38" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="208" y="38" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="222" y="38" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="236" y="38" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="110" y="52" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="124" y="52" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="138" y="52" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="152" y="52" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="166" y="52" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="180" y="52" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="194" y="52" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="208" y="52" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="222" y="52" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="236" y="52" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="110" y="66" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="124" y="66" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="138" y="66" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="152" y="66" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="166" y="66" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="180" y="66" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="194" y="66" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="208" y="66" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="222" y="66" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="236" y="66" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="110" y="80" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="124" y="80" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="138" y="80" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="152" y="80" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="166" y="80" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="180" y="80" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="194" y="80" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="208" y="80" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="222" y="80" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="236" y="80" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="110" y="94" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="124" y="94" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="138" y="94" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="152" y="94" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="166" y="94" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="180" y="94" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="194" y="94" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="208" y="94" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="222" y="94" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="236" y="94" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="110" y="108" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="124" y="108" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="138" y="108" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="152" y="108" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="166" y="108" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="180" y="108" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="194" y="108" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="208" y="108" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="222" y="108" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="236" y="108" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="110" y="122" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="124" y="122" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="138" y="122" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="152" y="122" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="166" y="122" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="180" y="122" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="194" y="122" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="208" y="122" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="222" y="122" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="236" y="122" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="110" y="136" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="124" y="136" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="138" y="136" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="152" y="136" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="166" y="136" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="180" y="136" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="194" y="136" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="208" y="136" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="222" y="136" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="236" y="136" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+
+  </svg>
+  <figcaption>Три ряда по четыре сотых: 0,3 · 0,4 = 0,12.</figcaption>
+</figure>
+
+Площадь прямоугольника со сторонами $0{,}3$ и $0{,}4$ единицы составляет $0{,}12$ квадратной единицы: из ста одинаковых квадратов выделено двенадцать. Это показывает, почему произведение двух положительных чисел, меньших единицы, меньше каждого из них.
+
+## Умножение и деление на степени десяти
+
+При умножении на $10^k$ вес каждой цифры увеличивается в $10^k$ раз; при делении — уменьшается во столько же раз. В записи это соответствует переносу запятой на $k$ позиций вправо или влево, при необходимости с добавлением нулей. Например, $0{,}047\cdot100=4{,}7$, $4{,}7:1000=0{,}0047$.
+
+## Деление
+
+Делитель должен быть отличен от нуля. Умножение делимого и делителя на одну и ту же ненулевую степень десяти сохраняет частное. Это следует из основного свойства дроби:
+
+$$
+\frac{a}{b}=\frac{10^ka}{10^kb},\qquad b\ne0.
+$$
+
+Выберите $k$ так, чтобы делитель стал целым, и выполните деление на целое число. Например,
+
+$$
+1{,}44:0{,}6=14{,}4:6=2{,}4.
+$$
+
+При делении столбиком на целое число запятая в частном ставится после обработки целой части делимого; дальнейшие разряды обрабатываются как десятые, сотые и т. д. При необходимости к делимому приписывают конечные нули. Так, $3:8=0{,}375$: 30 десятых дают 3 десятых и остаток 6 десятых; 60 сотых дают 7 сотых и остаток 4 сотых; 40 тысячных дают 5 тысячных без остатка.
+
+<figure>
+  <svg viewBox="0 0 360 90" class="mx-auto h-auto w-full max-w-lg" role="img" aria-label="Четыре равных отрезка по 0,3 на шкале от 0 до 1,2">
+    <path d="M10 58 L342 58" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M335 53 l7 5 -7 5" fill="none" stroke="currentColor" />
+    <path d="M20 53 L20 63" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <text x="20" y="80" fill="currentColor" text-anchor="middle" font-size="12">{"0"}</text>
+    <path d="M46 53 L46 63" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M72 53 L72 63" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M98 53 L98 63" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <text x="98" y="80" fill="currentColor" text-anchor="middle" font-size="12">{"0,3"}</text>
+    <path d="M124 53 L124 63" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M150 53 L150 63" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M176 53 L176 63" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <text x="176" y="80" fill="currentColor" text-anchor="middle" font-size="12">{"0,6"}</text>
+    <path d="M202 53 L202 63" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M228 53 L228 63" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M254 53 L254 63" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <text x="254" y="80" fill="currentColor" text-anchor="middle" font-size="12">{"0,9"}</text>
+    <path d="M280 53 L280 63" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M306 53 L306 63" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M332 53 L332 63" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <text x="332" y="80" fill="currentColor" text-anchor="middle" font-size="12">{"1,2"}</text>
+    <rect x="20" y="15" width="78" height="19" stroke="currentColor" fill="currentColor" fill-opacity="0.22" />
+    <text x="59" y="29" fill="currentColor" text-anchor="middle" font-size="12">{"1"}</text>
+    <rect x="98" y="15" width="78" height="19" stroke="currentColor" fill="currentColor" fill-opacity="0.22" />
+    <text x="137" y="29" fill="currentColor" text-anchor="middle" font-size="12">{"2"}</text>
+    <rect x="176" y="15" width="78" height="19" stroke="currentColor" fill="currentColor" fill-opacity="0.22" />
+    <text x="215" y="29" fill="currentColor" text-anchor="middle" font-size="12">{"3"}</text>
+    <rect x="254" y="15" width="78" height="19" stroke="currentColor" fill="currentColor" fill-opacity="0.22" />
+    <text x="293" y="29" fill="currentColor" text-anchor="middle" font-size="12">{"4"}</text>
+
+  </svg>
+  <figcaption>Четыре группы по 0,3 составляют 1,2.</figcaption>
+</figure>
+
+На отрезке длиной $1{,}2$ помещаются четыре отрезка длиной $0{,}3$, поэтому $1{,}2:0{,}3=4$. При изменении единицы счёта обе величины масштабируются одинаково: $12:3=4$.
+
+Не всякое частное имеет конечную десятичную запись: $1:3=\frac13$, и его нельзя точно записать конечной десятичной дробью. Пока такие результаты сохраняйте в виде обыкновенной дроби. Проверяйте конечное частное умножением на делитель.
+
+## Законы операций и вычислительная стратегия
+
+Переместительный, сочетательный и распределительный законы сложения и умножения сохраняются, поскольку десятичные дроби являются обыкновенными дробями особого вида. Например, $7{,}2\cdot0{,}25+2{,}8\cdot0{,}25=(7{,}2+2{,}8)\cdot0{,}25=2{,}5$. Порядок действий остаётся прежним. Вычитание и деление не обладают переместительным законом.
+
+## Раскрой материала
+
+Пусть для условной серии изделий нужно нарезать шесть полос длиной $0{,}35$ м из заготовки $2{,}5$ м. Необходимая длина равна $6\cdot0{,}35=2{,}1$ м, остаток — $0{,}4$ м. Из остатка можно получить две полосы длиной $0{,}2$ м, поскольку $0{,}4:0{,}2=2$. Здесь арифметика связывает расход, остаток и число деталей. Реальный раскрой требует отдельно учитывать ширину реза и технологические припуски; в модели они приняты равными нулю.
+
+## Итоги
+
+Сложение и вычитание требуют выравнивания разрядов; при умножении складывается число дробных разрядов; при делении одинаково масштабируются оба операнда. Сумма, допустимая разность и произведение конечных десятичных дробей имеют конечную запись, частное — не обязательно.
+
+## Самопроверка
+
+<Problem number="1" id="arithmetic-decimal-fractions-decimal-operations-theory-001">
+
+Вычислите $4{,}08+0{,}9$.
+
+<Fragment slot="answer">
+
+$4{,}98$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="2" id="arithmetic-decimal-fractions-decimal-operations-theory-002">
+
+Вычислите $5-2{,}075$.
+
+<Fragment slot="answer">
+
+$2{,}925$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="3" id="arithmetic-decimal-fractions-decimal-operations-theory-003">
+
+Вычислите $0{,}04\cdot0{,}3$.
+
+<Fragment slot="answer">
+
+$0{,}012$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="4" id="arithmetic-decimal-fractions-decimal-operations-theory-004">
+
+Вычислите $2{,}52:0{,}7$.
+
+<Fragment slot="answer">
+
+$25{,}2:7=3{,}6$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="5" id="arithmetic-decimal-fractions-decimal-operations-theory-005">
+
+Вычислите $0{,}072\cdot1000$.
+
+<Fragment slot="answer">
+
+$72$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="6" id="arithmetic-decimal-fractions-decimal-operations-theory-006">
+
+Имеет ли $2:3$ конечную десятичную запись?
+
+<Fragment slot="answer">
+
+Нет: несократимый знаменатель содержит 3.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="7" id="arithmetic-decimal-fractions-decimal-operations-theory-007">
+
+Вычислите $0{,}125\cdot(4{,}6+3{,}4)$.
+
+<Fragment slot="answer">
+
+$0{,}125\cdot8=1$.
+
+</Fragment>
+
+</Problem>
+
+<PracticeLink href="/practice/elementary/arithmetic/decimal_fractions/" />

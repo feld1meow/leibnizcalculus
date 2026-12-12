@@ -1,0 +1,224 @@
+---
+title: "Десятичная запись дробей"
+description: "Разряды после запятой, запись дробей со знаменателем — степенью десяти и равенство десятичных записей."
+lastUpdated: 2026-12-12
+---
+
+import PracticeLink from "@/components/user-components/PracticeLink.astro";
+import Problem from "~/components/user-components/Problem.astro";
+
+Десятичная запись продолжает [позиционный принцип](/theory/elementary/arithmetic/natural_numbers/decimal_numeral_system/) вправо от разряда единиц. Она позволяет записывать дробные величины без отдельного обозначения знаменателя. В этом конспекте рассматриваются только конечные неотрицательные десятичные записи.
+
+## Происхождение десятичной записи
+
+В 952–953 годах аль-Уклидиси описал вычисления с десятичными долями. В XV веке Джамшид аль-Каши систематически изложил десятичные дроби в «Ключе арифметики». В Европе Симон Стевин в 1585 году опубликовал работу «Десятая», предложив распространить десятичные доли на повседневные расчёты и измерения. Он обозначал разряды специальными индексами, а не современной запятой. Общий принцип сохранился: каждый следующий разряд имеет вес в десять раз меньше предыдущего.
+
+## Десятичные разряды
+
+**Конечная десятичная дробь** — число, представимое в виде $\frac{a}{10^n}$, где $a$ — неотрицательное целое число, а $n$ — натуральное число. В десятичной записи целая часть отделяется от дробной части запятой. Цифры справа обозначают десятые, сотые, тысячные и последующие доли единицы.
+
+| Десятки | Единицы |      Десятые |         Сотые |       Тысячные |
+| ------: | ------: | -----------: | ------------: | -------------: |
+|       2 |       4 |            0 |             6 |              3 |
+|    $10$ |     $1$ | $\frac1{10}$ | $\frac1{100}$ | $\frac1{1000}$ |
+
+$$
+24{,}063=20+4+\frac0{10}+\frac6{100}+\frac3{1000}.
+$$
+
+Нуль в разряде десятых сохраняет позиции последующих цифр: $24{,}063$ и $24{,}63$ — разные числа.
+
+<figure>
+  <svg viewBox="0 0 360 160" class="mx-auto h-auto w-full max-w-lg" role="img" aria-label="Квадрат из ста клеток, закрашены 37">
+    <rect x="110" y="10" width="14" height="14" stroke="currentColor" fill="currentColor" fill-opacity="0.22" />
+    <rect x="124" y="10" width="14" height="14" stroke="currentColor" fill="currentColor" fill-opacity="0.22" />
+    <rect x="138" y="10" width="14" height="14" stroke="currentColor" fill="currentColor" fill-opacity="0.22" />
+    <rect x="152" y="10" width="14" height="14" stroke="currentColor" fill="currentColor" fill-opacity="0.22" />
+    <rect x="166" y="10" width="14" height="14" stroke="currentColor" fill="currentColor" fill-opacity="0.22" />
+    <rect x="180" y="10" width="14" height="14" stroke="currentColor" fill="currentColor" fill-opacity="0.22" />
+    <rect x="194" y="10" width="14" height="14" stroke="currentColor" fill="currentColor" fill-opacity="0.22" />
+    <rect x="208" y="10" width="14" height="14" stroke="currentColor" fill="currentColor" fill-opacity="0.22" />
+    <rect x="222" y="10" width="14" height="14" stroke="currentColor" fill="currentColor" fill-opacity="0.22" />
+    <rect x="236" y="10" width="14" height="14" stroke="currentColor" fill="currentColor" fill-opacity="0.22" />
+    <rect x="110" y="24" width="14" height="14" stroke="currentColor" fill="currentColor" fill-opacity="0.22" />
+    <rect x="124" y="24" width="14" height="14" stroke="currentColor" fill="currentColor" fill-opacity="0.22" />
+    <rect x="138" y="24" width="14" height="14" stroke="currentColor" fill="currentColor" fill-opacity="0.22" />
+    <rect x="152" y="24" width="14" height="14" stroke="currentColor" fill="currentColor" fill-opacity="0.22" />
+    <rect x="166" y="24" width="14" height="14" stroke="currentColor" fill="currentColor" fill-opacity="0.22" />
+    <rect x="180" y="24" width="14" height="14" stroke="currentColor" fill="currentColor" fill-opacity="0.22" />
+    <rect x="194" y="24" width="14" height="14" stroke="currentColor" fill="currentColor" fill-opacity="0.22" />
+    <rect x="208" y="24" width="14" height="14" stroke="currentColor" fill="currentColor" fill-opacity="0.22" />
+    <rect x="222" y="24" width="14" height="14" stroke="currentColor" fill="currentColor" fill-opacity="0.22" />
+    <rect x="236" y="24" width="14" height="14" stroke="currentColor" fill="currentColor" fill-opacity="0.22" />
+    <rect x="110" y="38" width="14" height="14" stroke="currentColor" fill="currentColor" fill-opacity="0.22" />
+    <rect x="124" y="38" width="14" height="14" stroke="currentColor" fill="currentColor" fill-opacity="0.22" />
+    <rect x="138" y="38" width="14" height="14" stroke="currentColor" fill="currentColor" fill-opacity="0.22" />
+    <rect x="152" y="38" width="14" height="14" stroke="currentColor" fill="currentColor" fill-opacity="0.22" />
+    <rect x="166" y="38" width="14" height="14" stroke="currentColor" fill="currentColor" fill-opacity="0.22" />
+    <rect x="180" y="38" width="14" height="14" stroke="currentColor" fill="currentColor" fill-opacity="0.22" />
+    <rect x="194" y="38" width="14" height="14" stroke="currentColor" fill="currentColor" fill-opacity="0.22" />
+    <rect x="208" y="38" width="14" height="14" stroke="currentColor" fill="currentColor" fill-opacity="0.22" />
+    <rect x="222" y="38" width="14" height="14" stroke="currentColor" fill="currentColor" fill-opacity="0.22" />
+    <rect x="236" y="38" width="14" height="14" stroke="currentColor" fill="currentColor" fill-opacity="0.22" />
+    <rect x="110" y="52" width="14" height="14" stroke="currentColor" fill="currentColor" fill-opacity="0.22" />
+    <rect x="124" y="52" width="14" height="14" stroke="currentColor" fill="currentColor" fill-opacity="0.22" />
+    <rect x="138" y="52" width="14" height="14" stroke="currentColor" fill="currentColor" fill-opacity="0.22" />
+    <rect x="152" y="52" width="14" height="14" stroke="currentColor" fill="currentColor" fill-opacity="0.22" />
+    <rect x="166" y="52" width="14" height="14" stroke="currentColor" fill="currentColor" fill-opacity="0.22" />
+    <rect x="180" y="52" width="14" height="14" stroke="currentColor" fill="currentColor" fill-opacity="0.22" />
+    <rect x="194" y="52" width="14" height="14" stroke="currentColor" fill="currentColor" fill-opacity="0.22" />
+    <rect x="208" y="52" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="222" y="52" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="236" y="52" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="110" y="66" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="124" y="66" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="138" y="66" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="152" y="66" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="166" y="66" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="180" y="66" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="194" y="66" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="208" y="66" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="222" y="66" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="236" y="66" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="110" y="80" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="124" y="80" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="138" y="80" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="152" y="80" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="166" y="80" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="180" y="80" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="194" y="80" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="208" y="80" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="222" y="80" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="236" y="80" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="110" y="94" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="124" y="94" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="138" y="94" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="152" y="94" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="166" y="94" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="180" y="94" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="194" y="94" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="208" y="94" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="222" y="94" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="236" y="94" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="110" y="108" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="124" y="108" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="138" y="108" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="152" y="108" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="166" y="108" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="180" y="108" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="194" y="108" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="208" y="108" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="222" y="108" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="236" y="108" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="110" y="122" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="124" y="122" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="138" y="122" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="152" y="122" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="166" y="122" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="180" y="122" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="194" y="122" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="208" y="122" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="222" y="122" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="236" y="122" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="110" y="136" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="124" y="136" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="138" y="136" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="152" y="136" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="166" y="136" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="180" y="136" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="194" y="136" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="208" y="136" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="222" y="136" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+    <rect x="236" y="136" width="14" height="14" stroke="currentColor" fill="none" fill-opacity="1" />
+
+  </svg>
+  <figcaption>37 сотых единицы.</figcaption>
+</figure>
+
+На квадрате из ста одинаковых клеток 37 закрашенных клеток представляют $0{,}37$: три полных десятка клеток и ещё семь клеток.
+
+## Запись дроби со знаменателем — степенью десяти
+
+Если знаменатель равен $10^n$, в записи должно быть ровно $n$ цифр после запятой. Запишите числитель, отсчитайте справа $n$ цифр и поставьте запятую. При недостатке цифр дополните запись нулями слева.
+
+$$
+\frac{73}{100}=0{,}73,\qquad \frac{7}{1000}=0{,}007,\qquad \frac{2031}{100}=20{,}31.
+$$
+
+Это следствие разрядного состава: например, $2031=20\cdot100+3\cdot10+1$. После деления каждого слагаемого на $100$ получаются двадцать единиц, три десятых и одна сотая.
+
+## Конечные нули
+
+Приписывание нулей справа от последней цифры дробной части не меняет числа. Действительно, $\frac{a}{10^n}=\frac{10a}{10^{n+1}}$ по основному свойству дроби. Поэтому $3{,}4=3{,}40=3{,}400$, но $3{,}04$ — другое число. Число разрядов записи и значение числа — разные характеристики.
+
+## Десятичные доли единиц измерения
+
+В Международной системе единиц приставки «милли» и «санти» обозначают соответственно тысячную и сотую доли единицы. Например, размер детали $7$ мм можно записать как $\frac7{1000}$ м, то есть $0{,}007$ м. Такая запись позволяет использовать единую единицу измерения без отдельного числителя и знаменателя. Сама запись не гарантирует точности измерения: её необходимо отличать от фактической погрешности прибора.
+
+## Итоги
+
+Десятичная запись кодирует доли единицы позициями цифр; каждая позиция справа от запятой соответствует очередной степени десяти в знаменателе. Конечные нули не меняют значение числа, нули между значащими цифрами сохраняют разряды.
+
+## Самопроверка
+
+<Problem number="1" id="arithmetic-decimal-fractions-theory-001">
+
+Запишите $\frac{9}{1000}$ десятичной дробью.
+
+<Fragment slot="answer">
+
+$0{,}009$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="2" id="arithmetic-decimal-fractions-theory-002">
+
+Каков вес цифры 7 в числе $2{,}073$?
+
+<Fragment slot="answer">
+
+$\frac7{100}$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="3" id="arithmetic-decimal-fractions-theory-003">
+
+Представьте $12{,}405$ суммой разрядных слагаемых.
+
+<Fragment slot="answer">
+
+$10+2+\frac4{10}+\frac5{1000}$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="4" id="arithmetic-decimal-fractions-theory-004">
+
+Равны ли $5{,}02$ и $5{,}020$?
+
+<Fragment slot="answer">
+
+Да, приписан только конечный нуль.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="5" id="arithmetic-decimal-fractions-theory-005">
+
+Почему $0{,}006$ нельзя записать как $0{,}6$?
+
+<Fragment slot="answer">
+
+Шесть тысячных и шесть десятых — разные доли.
+
+</Fragment>
+
+</Problem>
+
+<PracticeLink href="/practice/elementary/arithmetic/decimal_fractions/" />

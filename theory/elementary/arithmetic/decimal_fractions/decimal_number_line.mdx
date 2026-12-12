@@ -1,0 +1,166 @@
+---
+title: "Изображение десятичных дробей на числовой прямой"
+description: "Десятичная шкала, цена деления, построение и уточнение положения точек."
+lastUpdated: 2026-12-12
+---
+
+import PracticeLink from "@/components/user-components/PracticeLink.astro";
+import Problem from "~/components/user-components/Problem.astro";
+
+На [числовой прямой](/theory/elementary/arithmetic/common_fractions/fraction_number_line/) точка определяется числом равных долей единичного отрезка от начала отсчёта. Для десятичных дробей удобно последовательно делить отрезки на десять частей.
+
+## Десятичное деление шкалы
+
+Десятичная система долей, которую Стевин систематически изложил в 1585 году, удобна для последовательного уточнения измерений. Деление каждой десятой на десять частей даёт сотые, а деление каждой сотой — тысячные. Здесь используется современная геометрическая интерпретация этой системы, а не приписываемый Стевину способ построения прямой.
+
+Чтобы отметить $0{,}7$, разделите единичный отрезок на десять равных промежутков и отложите семь таких промежутков от нуля. Для $1{,}3$ нужно отложить тринадцать промежутков.
+
+<figure>
+  <svg viewBox="0 0 360 84" class="mx-auto h-auto w-full max-w-lg" role="img" aria-label="Шкала от 0 до 2 с шагом 0,1; отмечены 0,7 и 1,3">
+    <path d="M10 48 L350 48" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M343 43 l7 5 -7 5" fill="none" stroke="currentColor" />
+    <path d="M20 43 L20 53" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <text x="20" y="70" fill="currentColor" text-anchor="middle" font-size="12">{"0"}</text>
+    <path d="M36 43 L36 53" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M52 43 L52 53" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M68 43 L68 53" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M84 43 L84 53" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M100 43 L100 53" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <text x="100" y="70" fill="currentColor" text-anchor="middle" font-size="12">{"0,5"}</text>
+    <path d="M116 43 L116 53" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M132 43 L132 53" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M148 43 L148 53" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M164 43 L164 53" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M180 43 L180 53" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <text x="180" y="70" fill="currentColor" text-anchor="middle" font-size="12">{"1"}</text>
+    <path d="M196 43 L196 53" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M212 43 L212 53" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M228 43 L228 53" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M244 43 L244 53" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M260 43 L260 53" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <text x="260" y="70" fill="currentColor" text-anchor="middle" font-size="12">{"1,5"}</text>
+    <path d="M276 43 L276 53" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M292 43 L292 53" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M308 43 L308 53" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M324 43 L324 53" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M340 43 L340 53" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <text x="340" y="70" fill="currentColor" text-anchor="middle" font-size="12">{"2"}</text>
+    <circle cx="132" cy="48" r="4" fill="currentColor" />
+    <text x="132" y="35" fill="currentColor" text-anchor="middle" font-size="13">{"0,7"}</text>
+    <circle cx="228" cy="48" r="4" fill="currentColor" />
+    <text x="228" y="35" fill="currentColor" text-anchor="middle" font-size="13">{"1,3"}</text>
+
+  </svg>
+  <figcaption>Цена деления — одна десятая.</figcaption>
+</figure>
+
+Число $0{,}70$ обозначает ту же точку, что и $0{,}7$: семь десятых составляют семьдесят сотых.
+
+## Уточнение положения точки
+
+Чтобы построить $1{,}36$, сначала выделите промежуток от $1{,}3$ до $1{,}4$. Разделите его на десять одинаковых частей и отложите шесть отрезков длиной $0{,}01$ от $1{,}3$.
+
+<figure>
+  <svg viewBox="0 0 360 84" class="mx-auto h-auto w-full max-w-lg" role="img" aria-label="Увеличенный участок от 1,3 до 1,4 с шагом 0,01, точка 1,36">
+    <path d="M15 48 L345 48" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M338 43 l7 5 -7 5" fill="none" stroke="currentColor" />
+    <path d="M25 43 L25 53" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <text x="25" y="70" fill="currentColor" text-anchor="middle" font-size="12">{"1,30"}</text>
+    <path d="M56 43 L56 53" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M87 43 L87 53" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M118 43 L118 53" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M149 43 L149 53" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M180 43 L180 53" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <text x="180" y="70" fill="currentColor" text-anchor="middle" font-size="12">{"1,35"}</text>
+    <path d="M211 43 L211 53" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M242 43 L242 53" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M273 43 L273 53" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M304 43 L304 53" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <path d="M335 43 L335 53" stroke="currentColor" stroke-width="1.5" fill="none" />
+    <text x="335" y="70" fill="currentColor" text-anchor="middle" font-size="12">{"1,40"}</text>
+    <circle cx="211" cy="48" r="4" fill="currentColor" />
+    <text x="211" y="35" fill="currentColor" text-anchor="middle" font-size="13">{"1,36"}</text>
+
+  </svg>
+  <figcaption>Шесть сотых после отметки 1,30.</figcaption>
+</figure>
+
+Такое построение можно повторить для любой конечной записи. Оно не требует изображать все сотые на полном единичном отрезке. Важно сохранять масштаб внутри каждого рисунка; увеличенный участок — самостоятельная шкала.
+
+## Цена деления
+
+**Цена деления** равномерной шкалы — разность координат соседних штрихов. Если участок от $a$ до $b$ разделён на $m$ равных промежутков, цена деления равна $\frac{b-a}{m}$. Например, между отметками $2{,}4$ и $2{,}6$ расположены четыре равных промежутка. Их общая длина составляет две десятых, поэтому один промежуток равен пяти сотым: $\frac{20}{100}:4=\frac5{100}=0{,}05$.
+
+Не путайте число штрихов с числом промежутков: пять штрихов образуют четыре промежутка. Начальная отметка шкалы не обязана быть нулём.
+
+## Шкала измерительного прибора
+
+На миллиметровой шкале соседние штрихи могут соответствовать $0{,}1$ см. Если конец детали совмещён с восьмым штрихом после отметки $2$ см, её длина по шкале составляет $2{,}8$ см при совмещении начала детали с нулём. Если начало расположено на отметке $1$ см, длина составляет $1{,}8$ см (одна единица и восемь десятых). Цена деления определяет доступные отметки, но сама по себе не определяет погрешность прибора.
+
+## Итоги
+
+Десятичную координату можно построить последовательным десятикратным делением промежутков. Положение точки зависит от числа, а не от количества конечных нулей в записи. На произвольной шкале сначала определяют цену деления и начало отсчёта.
+
+## Самопроверка
+
+<Problem number="1" id="arithmetic-decimal-fractions-decimal-number-line-theory-001">
+
+Какой штрих от нуля соответствует $0{,}6$ при шаге в одну десятую?
+
+<Fragment slot="answer">
+
+Шестой.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="2" id="arithmetic-decimal-fractions-decimal-number-line-theory-002">
+
+Где расположено $2{,}08$ на шкале сотых?
+
+<Fragment slot="answer">
+
+Восьмой штрих после 2.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="3" id="arithmetic-decimal-fractions-decimal-number-line-theory-003">
+
+Сколько промежутков между пятью штрихами?
+
+<Fragment slot="answer">
+
+Четыре.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="4" id="arithmetic-decimal-fractions-decimal-number-line-theory-004">
+
+Между 0 и 1 пять равных промежутков. Какова цена деления?
+
+<Fragment slot="answer">
+
+$\frac15=\frac2{10}=0{,}2$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="5" id="arithmetic-decimal-fractions-decimal-number-line-theory-005">
+
+Совпадают ли точки $1{,}30$ и $1{,}3$?
+
+<Fragment slot="answer">
+
+Да.
+
+</Fragment>
+
+</Problem>
+
+<PracticeLink href="/practice/elementary/arithmetic/decimal_fractions/" />
