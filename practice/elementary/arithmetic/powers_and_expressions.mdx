@@ -1,0 +1,1463 @@
+---
+title: "Степени и числовые выражения"
+description: "120 задач с решениями на степени, разрядные слагаемые, числовые выражения и рациональные вычисления."
+lastUpdated: 2026-12-12
+---
+
+import Problem from "~/components/user-components/Problem.astro";
+
+## Степень с натуральным показателем
+
+Теория: [Степень с натуральным показателем](/theory/elementary/arithmetic/powers_and_expressions/)
+
+<Problem number="1" id="arithmetic-powers-and-expressions-001" difficulty="easy">
+
+Из 4 символов составляют двухсимвольные коды с повторениями. Сколько кодов добавится, если разрешить ещё один символ алфавита?
+
+<Fragment slot="answer">
+
+$5^2-4^2=25-16=9$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="2" id="arithmetic-powers-and-expressions-002" difficulty="easy">
+
+Куб со стороной 5 составлен из единичных кубиков. Удалили один полный слой. Сколько осталось?
+
+<Fragment slot="answer">
+
+$5^3-5^2=125-25=100$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="3" id="arithmetic-powers-and-expressions-003" difficulty="easy">
+
+Сравните число трёхсимвольных кодов из 4 символов и четырёхсимвольных из 3 (повторения разрешены). На сколько отличаются количества?
+
+<Fragment slot="answer">
+
+$3^4=81$, $4^3=64$, $81-64=17$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="4" id="arithmetic-powers-and-expressions-004" difficulty="easy">
+
+В хранилище 3 уровня вложенности: в каждой папке ровно 5 папок следующего уровня, а в папке третьего уровня 5 файлов. Сколько файлов в одной исходной папке, если она находится перед первым уровнем?
+
+<Fragment slot="answer">
+
+Четыре выбора по 5: $5^4=625$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="5" id="arithmetic-powers-and-expressions-005" difficulty="easy">
+
+Сколько единичных квадратов добавится при увеличении стороны квадрата с 8 до 10?
+
+<Fragment slot="answer">
+
+$10^2-8^2=100-64=36$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="6" id="arithmetic-powers-and-expressions-006" difficulty="easy">
+
+Восемь бит образуют код. Первые два бита фиксированы. Сколько кодов исключено по сравнению со всеми восьмибитными кодами?
+
+<Fragment slot="answer">
+
+$2^8-2^6=256-64=192$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="7" id="arithmetic-powers-and-expressions-007" difficulty="easy">
+
+Число объектов утроилось за каждый из четырёх шагов. В начале было 2 объекта. Найдите конечное число и прирост.
+
+<Fragment slot="answer">
+
+$2\cdot3^4=162$, $162-2=160$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="8" id="arithmetic-powers-and-expressions-008" difficulty="easy">
+
+Запись $10^5$ заменили на $5^3$. На сколько уменьшилось значение?
+
+<Fragment slot="answer">
+
+$100000-125=99875$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="9" id="arithmetic-powers-and-expressions-009" difficulty="easy">
+
+Куб из 216 единичных кубиков разобрали на слои по 36. Найдите длину ребра и количество слоёв, обоснуйте степень.
+
+<Fragment slot="answer">
+
+$6^2=36$, $216:36=6$, $6^3=216$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="10" id="arithmetic-powers-and-expressions-010" difficulty="easy">
+
+Два устройства хранят по $2^7$ комбинаций. Третье хранит $3^5$. У какой группы больше комбинаций, если складывать ёмкости первых двух?
+
+<Fragment slot="answer">
+
+$2\cdot128=256$, $3^5=243$; первые два на 13.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="11" id="arithmetic-powers-and-expressions-011" difficulty="medium">
+
+Найдите все положительные $a,n$, для которых $a^n=64$ и $n>1$.
+
+<Fragment slot="answer">
+
+$a\ge2$, $n\le6$; проверка показателей 2–6 даёт $8^2,4^3,2^6$. Для 4 и 5 число лежит между степенями 2 и 3.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="12" id="arithmetic-powers-and-expressions-012" difficulty="medium">
+
+Сколько трёхсимвольных кодов над алфавитом из 5 символов содержат хотя бы один выделенный символ?
+
+<Fragment slot="answer">
+
+Исключаем коды без символа: $5^3-4^3=61$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="13" id="arithmetic-powers-and-expressions-013" difficulty="medium">
+
+Найдите наименьший положительный $n$, при котором $2^n>3^4$, но $2^n<3^5$.
+
+<Fragment slot="answer">
+
+$3^4=81$, $3^5=243$; $2^6=64$, $2^7=128$. Ответ 7, меньшие показатели дают не более 64.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="14" id="arithmetic-powers-and-expressions-014" difficulty="medium">
+
+Квадрат и куб имеют одинаковую численную меру площади и объёма, соответственно. Ребро куба 4. Найдите сторону квадрата.
+
+<Fragment slot="answer">
+
+$4^3=64=8^2$, сторона 8; квадраты положительных чисел строго возрастают.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="15" id="arithmetic-powers-and-expressions-015" difficulty="medium">
+
+Из единичных кубиков построен куб с ребром 6. Сколько кубиков имеют хотя бы одну внешнюю грань?
+
+<Fragment slot="answer">
+
+Внутри куб с ребром 4, поэтому $6^3-4^3=152$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="16" id="arithmetic-powers-and-expressions-016" difficulty="medium">
+
+Сравните $7^4$ и $50^2$, не вычисляя полностью обе степени.
+
+<Fragment slot="answer">
+
+$7^4=(7\cdot7)\cdot(7\cdot7)=49^2<50^2$ по возрастанию квадратов.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="17" id="arithmetic-powers-and-expressions-017" difficulty="medium">
+
+Найдите все натуральные $a$ с $a^2<100<a^3$.
+
+<Fragment slot="answer">
+
+Из первого $a\le9$, из второго $a\ge5$, так как $4^3=64$, $5^3=125$. Ответ 5–9.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="18" id="arithmetic-powers-and-expressions-018" difficulty="medium">
+
+Код состоит из четырёх символов, первый не может быть нулём. Доступны цифры 0–3. Сколько кодов имеют последний символ 0?
+
+<Fragment slot="answer">
+
+Три варианта первого, по четыре двух средних: $3\cdot4^2=48$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="19" id="arithmetic-powers-and-expressions-019" difficulty="medium">
+
+Положительное число, возведённое в квадрат, имеет четыре цифры. Найдите наименьшее и наибольшее возможные основания.
+
+<Fragment slot="answer">
+
+$31^2=961$, $32^2=1024$, $99^2=9801$, $100^2=10000$. Ответ 32 и 99.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="20" id="arithmetic-powers-and-expressions-020" difficulty="medium">
+
+Найдите все $n\ge1$, для которых $2^n$ оканчивается на 8 и меньше 1000.
+
+<Fragment slot="answer">
+
+Последовательность до $2^{10}=1024$: 2, 4, 8, 16, 32, 64, 128, 256, 512. Подходят 3 и 7; дальше значения растут.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="21" id="arithmetic-powers-and-expressions-021" difficulty="hard">
+
+Найдите все положительные $n$, для которых $2^n+3^n$ делится на 5. Докажите полноту.
+
+<Fragment slot="answer">
+
+Последние цифры степеней 2 образуют цикл 2,4,8,6, а степеней 3 — 3,9,7,1. Каждый цикл замкнут: очередная цифра определяется умножением предыдущей на основание и взятием последней цифры. Суммы соответствующих цифр дают 5,13,15,7. Делимость на 5 есть только в первом и третьем случаях каждого блока из четырёх показателей. Это все нечётные положительные $n$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="22" id="arithmetic-powers-and-expressions-022" difficulty="hard">
+
+Найдите все $a,n>1$, для которых $a^n=729$. Обоснуйте полноту.
+
+<Fragment slot="answer">
+
+$729=3\cdot3\cdot3\cdot3\cdot3\cdot3$. По единственности простого разложения основание состоит только из троек, а число троек в $n$ одинаковых группах равно 6. Размеры групп 1, 2, 3 дают $3^6,9^3,27^2$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="23" id="arithmetic-powers-and-expressions-023" difficulty="hard">
+
+Сколько пятибитных последовательностей не содержат двух соседних единиц? Обоснуйте без полного перечисления.
+
+<Fragment slot="answer">
+
+Числа допустимых строк длины 1 и 2 — 2 и 3. Строки длины $k\ge3$ заканчиваются либо 0 (любая допустимая длины $k-1$), либо 01 (любая допустимая длины $k-2$). Получаем 5, 8, 13; ответ 13 из $2^5$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="24" id="arithmetic-powers-and-expressions-024" difficulty="hard">
+
+Найдите все положительные $n$, для которых $2^n$ оканчивается на 4, а $3^n$ — на 9. Затем определите, может ли при таком $n$ число $2^n+3^n$ делиться на 3.
+
+<Fragment slot="answer">
+
+Циклы последних цифр 2,4,8,6 и 3,9,7,1 повторяются, поэтому оба условия выполняются при $n=4k+2$, где $k$ — натуральное число или нуль. Ни одна положительная степень 2 не делится на 3 (в простом разложении только двойки), а $3^n$ делится на 3. Следовательно, сумма не делится на 3.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="25" id="arithmetic-powers-and-expressions-025" difficulty="hard">
+
+Сколько четырёхсимвольных кодов из 3 символов используют все три символа хотя бы раз?
+
+<Fragment slot="answer">
+
+Ровно один символ повторяется дважды: 3 выбора. Его две позиции выбираются 6 способами, оставшиеся два символа переставляются двумя способами. Итого $3\cdot6\cdot2=36$ из $3^4$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="26" id="arithmetic-powers-and-expressions-026" difficulty="hard">
+
+Докажите, что $3^{2k}$ оканчивается на 1 или 9 для любого положительного $k$.
+
+<Fragment slot="answer">
+
+Каждая пара троек даёт множитель 9. Умножение на 9 меняет последнюю цифру 1 на 9, а 9 на 1. Начинаем с 9 и остаёмся в этих двух случаях.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="27" id="arithmetic-powers-and-expressions-027" difficulty="hard">
+
+Из куба с ребром 7 удалили все единичные кубики с двумя или тремя внешними гранями. Сколько осталось?
+
+<Fragment slot="answer">
+
+На 12 рёбрах по 5 кубиков без вершин, ещё 8 вершин. Удалено $12\cdot5+8=68$, осталось $7^3-68=275$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="28" id="arithmetic-powers-and-expressions-028" difficulty="hard">
+
+Найдите все $a>1$, для которых $a^3$ делится на 72, а $a<25$.
+
+<Fragment slot="answer">
+
+В 72 три двойки и две тройки. В трёх одинаковых простых разложениях основания должны присутствовать и двойка, и тройка. Их наличия достаточно. Значит, $a$ кратно 6: 6, 12, 18, 24.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="29" id="arithmetic-powers-and-expressions-029" difficulty="hard">
+
+Докажите, что среди квадратов двухзначных чисел есть ровно 9 степеней с последней цифрой 5.
+
+<Fragment slot="answer">
+
+Квадраты последних цифр 0–9 оканчиваются соответственно на 0,1,4,9,6,5,6,9,4,1. Только основание с последней цифрой 5 подходит: 15,25,...,95, всего 9.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="30" id="arithmetic-powers-and-expressions-030" difficulty="hard">
+
+Сколько шестибитных кодов содержат ровно две единицы, причём они не соседствуют?
+
+<Fragment slot="answer">
+
+Если первая единица на позиции 1, 2, 3 или 4, вторая имеет соответственно 4, 3, 2 или 1 допустимую позицию. Итого $4+3+2+1=10$ из $2^6$.
+
+</Fragment>
+
+</Problem>
+
+## Запись числа в виде суммы разрядных слагаемых
+
+Теория: [Запись числа в виде суммы разрядных слагаемых](/theory/elementary/arithmetic/powers_and_expressions/expanded_place_value/)
+
+<Problem number="31" id="arithmetic-powers-and-expressions-031" difficulty="easy">
+
+В числе 70836 поменяли местами цифры тысяч и единиц. Найдите изменение значения через разрядные слагаемые.
+
+<Fragment slot="answer">
+
+$76830-70836=6\cdot1000-6=5994$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="32" id="arithmetic-powers-and-expressions-032" difficulty="easy">
+
+К 4 сотням, 18 десяткам и 23 единицам добавили 3 тысячи. Запишите итоговое число.
+
+<Fragment slot="answer">
+
+$3000+400+180+23=3603$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="33" id="arithmetic-powers-and-expressions-033" difficulty="easy">
+
+В числе 40605 увеличили цифру сотен на 2 и уменьшили цифру единиц на 3. На сколько изменилось число?
+
+<Fragment slot="answer">
+
+$2\cdot100-3=197$; $40802$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="34" id="arithmetic-powers-and-expressions-034" difficulty="easy">
+
+Разложение числа содержит 7 тысяч, 2 сотни и 19 единиц. Представьте его стандартной суммой разрядных слагаемых.
+
+<Fragment slot="answer">
+
+$7000+200+19=7000+200+10+9=7219$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="35" id="arithmetic-powers-and-expressions-035" difficulty="easy">
+
+Из 83052 удалили цифру сотен. На сколько уменьшилось число?
+
+<Fragment slot="answer">
+
+$83052-8352=74700$; старшие разряды сдвинулись вправо.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="36" id="arithmetic-powers-and-expressions-036" difficulty="easy">
+
+Восстановите число, если после удаления последней цифры получилось 507, а удалённая цифра равна сумме цифр десятков и сотен числа 507.
+
+<Fragment slot="answer">
+
+$5+0=5$, $507\cdot10+5=5075$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="37" id="arithmetic-powers-and-expressions-037" difficulty="easy">
+
+В числе 30540 поменяли местами ненулевые цифры десятков и десятков тысяч. Запишите новое число и разность с исходным.
+
+<Fragment slot="answer">
+
+$40530-30540=10000-10=9990$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="38" id="arithmetic-powers-and-expressions-038" difficulty="easy">
+
+Сумма 6 тысяч, 24 сотен и 15 десятков содержит сколько сотен и единиц остатка при делении на 100?
+
+<Fragment slot="answer">
+
+$6000+2400+150=8550=85\cdot100+50$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="39" id="arithmetic-powers-and-expressions-039" difficulty="easy">
+
+При записи числа 9207 пропустили нуль. Восстановите разность между правильной и ошибочной записями.
+
+<Fragment slot="answer">
+
+$9207-927=8280$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="40" id="arithmetic-powers-and-expressions-040" difficulty="easy">
+
+Число 4836 представили как сумму целых сотен и оставшихся единиц. Затем к остатку добавили 75. Как изменится количество полных сотен?
+
+<Fragment slot="answer">
+
+$4836=48\cdot100+36$, $36+75=111=100+11$. Сотен станет 49.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="41" id="arithmetic-powers-and-expressions-041" difficulty="medium">
+
+Трёхзначное число имеет одинаковые цифры сотен и единиц, а цифра десятков вдвое больше. Сумма цифр 12. Найдите число.
+
+<Fragment slot="answer">
+
+На четыре одинаковые части приходится 12, значит, крайние цифры 3, средняя 6. Число 363.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="42" id="arithmetic-powers-and-expressions-042" difficulty="medium">
+
+При перестановке цифр двухзначного числа оно увеличилось на 45. Сумма цифр 11. Найдите число.
+
+<Fragment slot="answer">
+
+Разность цифр $45:9=5$. Меньшая цифра $(11-5):2=3$, большая 8. Ответ 38.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="43" id="arithmetic-powers-and-expressions-043" difficulty="medium">
+
+Найдите все трёхзначные числа, у которых цифра десятков равна сумме крайних цифр, а сумма цифр равна 8.
+
+<Fragment slot="answer">
+
+Средняя цифра 4, крайние дают 4. Сотни от 1 до 4, единицы соответственно 3,2,1,0. Ответ 143, 242, 341, 440.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="44" id="arithmetic-powers-and-expressions-044" difficulty="medium">
+
+Четырёхзначное число начинается с 3, оканчивается на 7, а сумма средних цифр 9. Найдите все такие числа, превышающие 3500.
+
+<Fragment slot="answer">
+
+Сотни не меньше 5; десятки дополняют их до 9. Ответ 3547, 3637, 3727, 3817, 3907.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="45" id="arithmetic-powers-and-expressions-045" difficulty="medium">
+
+При приписывании справа цифры 6 число увеличилось на 375. Восстановите исходное число.
+
+<Fragment slot="answer">
+
+Новое число $10a+6$, прирост $9a+6$. Значит, $9a=369$, $a=41$; проверка $416-41=375$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="46" id="arithmetic-powers-and-expressions-046" difficulty="medium">
+
+Число содержит 5 тысяч, а число сотен неизвестно. После добавления 27 десятков и 16 единиц получилось 6286. Сколько сотен было добавлено к пяти тысячам?
+
+<Fragment slot="answer">
+
+$6286-5000-270-16=1000$, $1000:100=10$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="47" id="arithmetic-powers-and-expressions-047" difficulty="medium">
+
+Найдите все трёхзначные числа, равное 7-кратному числу его десятков плюс 135 (число десятков — частное при делении на 10).
+
+<Fragment slot="answer">
+
+Пусть $N=10q+r$, $0\le r\le9$. Тогда $3q+r=135$, значит $126\le3q\le135$, $q=42,43,44,45$. Получаем 429, 436, 443, 450. Все подходят; ответ не единственный.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="48" id="arithmetic-powers-and-expressions-048" difficulty="medium">
+
+Найдите наименьшее четырёхзначное число с различными цифрами и суммой цифр 16.
+
+<Fragment slot="answer">
+
+Тысячи 1; сотни 0 возможны. Десятки и единицы должны дать 15, наименьшая возможная цифра десятков 6, единицы 9. Ответ 1069.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="49" id="arithmetic-powers-and-expressions-049" difficulty="medium">
+
+Цифры трёхзначного числа возрастают слева направо, каждая следующая на 2 больше. Число делится на 9. Найдите все варианты.
+
+<Fragment slot="answer">
+
+Сотни $a=1,2,3,4,5$, сумма цифр $3a+6$ равна 9,12,15,18,21. Подходят 135 и 468.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="50" id="arithmetic-powers-and-expressions-050" difficulty="medium">
+
+Найдите все двузначные числа, которые увеличиваются в 4 раза при приписывании слева цифры 2.
+
+<Fragment slot="answer">
+
+$200+a=4a$, то есть $3a=200$. 200 не делится на 3, решений нет.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="51" id="arithmetic-powers-and-expressions-051" difficulty="hard">
+
+Докажите, что разность трёхзначного числа и числа с обратным порядком цифр (берём большее минус меньшее) всегда делится на 99.
+
+<Fragment slot="answer">
+
+Если крайние цифры $a\ge c$, разность $(100a+10b+c)-(100c+10b+a)=99(a-c)$. При $c>a$ меняем роли. Средний разряд сокращается; ведущий нуль не влияет на значение.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="52" id="arithmetic-powers-and-expressions-052" difficulty="hard">
+
+Сколько трёхзначных чисел имеют сумму цифр 6 и все цифры различны?
+
+<Fragment slot="answer">
+
+Неупорядоченные тройки: (0,1,5), (0,2,4), (1,2,3). Первые две дают по 4 записи без ведущего нуля, последняя 6. Итого 14.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="53" id="arithmetic-powers-and-expressions-053" difficulty="hard">
+
+Найдите все трёхзначные числа, равные 9-кратной сумме своих цифр.
+
+<Fragment slot="answer">
+
+$100a+10b+c=9(a+b+c)$ даёт $91a+b=8c$. Левая часть не меньше 91, правая не больше 72. Решений нет.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="54" id="arithmetic-powers-and-expressions-054" difficulty="hard">
+
+Докажите, что не существует двузначного числа, которое удваивается при перестановке его цифр.
+
+<Fragment slot="answer">
+
+Из $10b+a=2(10a+b)$ следует $8b=19a$. Число 19 простое и не делит 8, значит, оно должно делить $b$. При $0\le b\le9$ это только 0, откуда $a=0$, противоречие.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="55" id="arithmetic-powers-and-expressions-055" difficulty="hard">
+
+Сколько четырёхзначных чисел с суммой цифр 3?
+
+<Fragment slot="answer">
+
+Если тысячи 3, остальные нули (1). Если 2, одна из остальных цифр 1 (3). Если 1, остаток 2: либо одна цифра 2 (3), либо две единицы (3). Всего 10.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="56" id="arithmetic-powers-and-expressions-056" difficulty="hard">
+
+Найдите все трёхзначные числа, в которых удаление средней цифры уменьшает число ровно в 9 раз.
+
+<Fragment slot="answer">
+
+Из $100a+10b+c=9(10a+c)$ следует $10(a+b)=8c$, то есть $5(a+b)=4c$. Поэтому $c=5$ (нуль невозможен), $a+b=4$. Ответ 135, 225, 315, 405.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="57" id="arithmetic-powers-and-expressions-057" difficulty="hard">
+
+Найдите сумму всех шестизначных чисел, составленных перестановкой цифр 1, 2, 3, 4, 5, 6, не перечисляя числа.
+
+<Fragment slot="answer">
+
+Каждая цифра занимает каждый разряд $5\cdot4\cdot3\cdot2=120$ раз. В каждом разряде сумма коэффициентов $120\cdot21=2520$. Итого $2520\cdot111111=279999720$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="58" id="arithmetic-powers-and-expressions-058" difficulty="hard">
+
+Найдите все четырёхзначные числа с попарно различными цифрами, у которых сумма первых двух цифр равна сумме последних двух и общая сумма цифр равна 6.
+
+<Fragment slot="answer">
+
+Четыре различные неотрицательные цифры дают минимум $0+1+2+3=6$, значит, набор именно такой. Пары суммы 3 — (0,3), (1,2). Если первая пара (0,3), начало только 30: 3012,3021. Если первая (1,2): 1203,1230,2103,2130. Других нет.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="59" id="arithmetic-powers-and-expressions-059" difficulty="hard">
+
+Сколько трёхзначных чисел имеют цифры $a,b,c$ с $a+c=b$ и делятся на 9?
+
+<Fragment slot="answer">
+
+Сумма цифр $2b$ кратна 9; $b$ от 1 до 9, поэтому $b=9$. Тогда $a=1,\ldots,9$, $c=9-a$. Ровно 9 чисел.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="60" id="arithmetic-powers-and-expressions-060" difficulty="hard">
+
+Найдите все трёхзначные числа, которые при переносе первой цифры в конец увеличиваются на 207.
+
+<Fragment slot="answer">
+
+Пусть $N=100a+10b+c$, $t=10b+c$. После переноса $10t+a$. Условие даёт $9t=207+99a$, то есть $t=23+11a$. При $1\le a\le9$ и $t\le99$ получаем $a=1,\ldots,6$. Ответ 134,245,356,467,578,689.
+
+</Fragment>
+
+</Problem>
+
+## Числовые выражения и порядок выполнения операций
+
+Теория: [Числовые выражения и порядок выполнения операций](/theory/elementary/arithmetic/powers_and_expressions/order_of_operations/)
+
+<Problem number="61" id="arithmetic-powers-and-expressions-061" difficulty="easy">
+
+Запишите одним выражением и вычислите: из 120 деталей после сборки 7 наборов по 12 оставшиеся распределили по 4 контейнерам поровну.
+
+<Fragment slot="answer">
+
+$(120-7\cdot12):4=36:4=9$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="62" id="arithmetic-powers-and-expressions-062" difficulty="easy">
+
+Добавьте одну пару скобок в $8+4\cdot3$, чтобы получить 36. Сравните с исходным значением.
+
+<Fragment slot="answer">
+
+$(8+4)\cdot3=36$, исходное $8+12=20$; разность 16.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="63" id="arithmetic-powers-and-expressions-063" difficulty="easy">
+
+Найдите разность значений $96:8\cdot3$ и $96:(8\cdot3)$. Объясните её причину.
+
+<Fragment slot="answer">
+
+$12\cdot3-96:24=36-4=32$. В первом случае множитель 3 применяется к частному, во втором — к делителю.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="64" id="arithmetic-powers-and-expressions-064" difficulty="easy">
+
+Три ящика содержат по $4^2$ деталей, ещё два — по $3^3$. Сколько деталей останется после удаления 17?
+
+<Fragment slot="answer">
+
+$3\cdot4^2+2\cdot3^3-17=48+54-17=85$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="65" id="arithmetic-powers-and-expressions-065" difficulty="easy">
+
+В выражении $80-24:3\cdot2$ ученик сначала вычел 24, затем разделил на 3 и умножил на 2. Найдите правильное значение и объясните, почему его вычисление недопустимо даже в нашей области чисел.
+
+<Fragment slot="answer">
+
+$80-(24:3)\cdot2=64$. Кроме нарушения приоритета, $56:3$ не является точным делением.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="66" id="arithmetic-powers-and-expressions-066" difficulty="easy">
+
+Запишите выражение для числа единичных кубиков в двух кубах с рёбрами 4 и 5 после удаления из каждого по одному полному слою. Вычислите.
+
+<Fragment slot="answer">
+
+$(4^3-4^2)+(5^3-5^2)=48+100=148$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="67" id="arithmetic-powers-and-expressions-067" difficulty="easy">
+
+Определите, какое из выражений допустимо: $36:(9-3)\cdot2$ или $36:(9-3\cdot2)$. Найдите значения допустимых выражений.
+
+<Fragment slot="answer">
+
+Оба: $36:6\cdot2=12$ и $36:3=12$. Равенство значений здесь случайное.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="68" id="arithmetic-powers-and-expressions-068" difficulty="easy">
+
+Какой знак, $+$ или $\cdot$, нужно поставить между 7 и 5 в $7\square5+3^2$, чтобы получить 44?
+
+<Fragment slot="answer">
+
+При сложении $7+5+9=21$, при умножении $35+9=44$. Нужен знак умножения.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="69" id="arithmetic-powers-and-expressions-069" difficulty="easy">
+
+Вычислите $2\cdot(24:(5+3)+4^2)$ и укажите внешнюю операцию.
+
+<Fragment slot="answer">
+
+$2\cdot(3+16)=38$; внешняя операция — умножение.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="70" id="arithmetic-powers-and-expressions-070" difficulty="easy">
+
+Из 200 записей удалили три группы по 12, затем добавили две группы по 15. Разделите итог на два равных блока и запишите одним выражением.
+
+<Fragment slot="answer">
+
+$(200-3\cdot12+2\cdot15):2=194:2=97$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="71" id="arithmetic-powers-and-expressions-071" difficulty="medium">
+
+Восстановите $x$: $3\cdot(2^3+x)-7=38$.
+
+<Fragment slot="answer">
+
+До вычитания было 45, скобка равна 15. $x=15-8=7$. Проверка $3\cdot15-7=38$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="72" id="arithmetic-powers-and-expressions-072" difficulty="medium">
+
+Расставьте одну пару скобок в $24:4+2\cdot3$ так, чтобы получить 24.
+
+<Fragment slot="answer">
+
+$(24:4+2)\cdot3=(6+2)\cdot3=24$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="73" id="arithmetic-powers-and-expressions-073" difficulty="medium">
+
+Вставьте вместо двух квадратов знаки $+$ и $\cdot$ (каждый ровно один раз), чтобы $2\square3^2\square4=38$.
+
+<Fragment slot="answer">
+
+$2+9\cdot4=38$, другой вариант $2\cdot9+4=22$. Ответ: $+$, затем $\cdot$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="74" id="arithmetic-powers-and-expressions-074" difficulty="medium">
+
+Найдите наименьшее из значений $48:4\cdot2+4$, $48:(4\cdot2)+4$ и $48:(4\cdot2+4)$.
+
+<Fragment slot="answer">
+
+$28$, $10$, $4$; минимум 4, у третьего выражения.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="75" id="arithmetic-powers-and-expressions-075" difficulty="medium">
+
+Найдите все натуральные $x$ и нуль, при которых $36:(x+2)$ является точным делением и значение больше 4.
+
+<Fragment slot="answer">
+
+Делитель не меньше 2 и меньше 9; делители 36 в этом диапазоне — 2,3,4,6. Значит, $x=0,1,2,4$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="76" id="arithmetic-powers-and-expressions-076" difficulty="medium">
+
+Выражение $100-(a+4)\cdot6$ равно 16. Восстановите $a$ и объясните единственность.
+
+<Fragment slot="answer">
+
+Произведение равно 84, скобка 14, $a=10$. Все обратные действия однозначны.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="77" id="arithmetic-powers-and-expressions-077" difficulty="medium">
+
+В записи $6+2\cdot5^2$ измените ровно один знак операции на другой из $+$, $-$, $\cdot$, $:$, не меняя степень, чтобы получить 75. Обоснуйте единственность.
+
+<Fragment slot="answer">
+
+Замена первого знака даёт недопустимое вычитание, 300 или $6:2\cdot25=75$; замена второго — 33, недопустимое вычитание или неточное $2:25$. Подходит только деление вместо первого плюса.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="78" id="arithmetic-powers-and-expressions-078" difficulty="medium">
+
+Найдите все положительные $x$, для которых $72:(x\cdot3)$ — натуральное число не меньше 4.
+
+<Fragment slot="answer">
+
+$72:(3x)=24:x$. Нужно $x\le6$ и $x$ делит 24. Ответ 1,2,3,4,6.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="79" id="arithmetic-powers-and-expressions-079" difficulty="medium">
+
+Найдите значение выражения $3\cdot(5+7)^2-2\cdot(7+5)^2$ двумя способами, один из которых не требует двух возведений в степень.
+
+<Fragment slot="answer">
+
+$432-288=144$. Или суммы в скобках одинаковы, значит, три одинаковых квадрата минус два — один квадрат $12^2=144$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="80" id="arithmetic-powers-and-expressions-080" difficulty="medium">
+
+Вставьте по одному знаку $+$, $-$ и $\cdot$ в $9\square4\square3\square2$, чтобы получить 19, без скобок.
+
+<Fragment slot="answer">
+
+$9+4\cdot3-2=19$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="81" id="arithmetic-powers-and-expressions-081" difficulty="hard">
+
+Перечислите все значения, получаемые полной расстановкой скобок в $24:6:2+1$ без изменения порядка чисел и знаков. Учитывайте только допустимые вычисления.
+
+<Fragment slot="answer">
+
+Пять структур: $((24:6):2)+1=3$; $(24:(6:2))+1=9$; $(24:6):(2+1)$ недопустимо; $24:((6:2)+1)=6$; $24:(6:(2+1))=12$. Ответ 3,6,9,12.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="82" id="arithmetic-powers-and-expressions-082" difficulty="hard">
+
+Можно ли получить 30 из $2+3\cdot4+5$, добавив ровно одну пару скобок? Докажите.
+
+<Fragment slot="answer">
+
+Скобки вокруг одного числа или всего выражения не меняют 19. Остальные интервалы: $(2+3)\cdot4+5=25$; $2+(3\cdot4)+5=19$; $2+3\cdot(4+5)=29$; $(2+3\cdot4)+5=19$; $2+(3\cdot4+5)=19$. Значения 30 нет.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="83" id="arithmetic-powers-and-expressions-083" difficulty="hard">
+
+Найдите все способы поставить $+$ или $\cdot$ между числами 2,3,4,5 (в этом порядке, без скобок), чтобы результат был кратен 5.
+
+<Fragment slot="answer">
+
+Восемь вариантов по знакам: $+++\to14$, $++\cdot\to25$, $+\cdot+\to19$, $+\cdot\cdot\to62$, $\cdot++\to15$, $\cdot+\cdot\to26$, $\cdot\cdot+\to29$, $\cdot\cdot\cdot\to120$. Подходят $2+3+4\cdot5$, $2\cdot3+4+5$, $2\cdot3\cdot4\cdot5$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="84" id="arithmetic-powers-and-expressions-084" difficulty="hard">
+
+Найдите максимальное значение полной расстановки скобок в $2+3\cdot4+5\cdot2$ без изменения порядка. Обоснуйте без перебора всех расстановок.
+
+<Fragment slot="answer">
+
+Разделим по внешней операции. После первого $+$ справа максимум $(3\cdot(4+5))\cdot2=54$ (разбиения дают 54,22,54), итог 56. После первого $\cdot$ слева 5, справа максимум $(4+5)\cdot2=18$, итог 90. После второго $+$ слева максимум 20, справа 10, итог 30. После последнего $\cdot$ слева максимум $(2+3)\cdot(4+5)=45$ (разбиения 29,45,25), итог 90. Максимум 90.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="85" id="arithmetic-powers-and-expressions-085" difficulty="hard">
+
+Используя четыре четвёрки, три знака из $+$, $-$, $\cdot$, $:$ и скобки, получите 7. Докажите, что без деления это невозможно.
+
+<Fragment slot="answer">
+
+$4+4-4:4=7$. Без деления каждое подвыражение кратно 4: сумма, допустимая разность и произведение кратных 4 также кратны 4. Поэтому итог не может равняться 7.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="86" id="arithmetic-powers-and-expressions-086" difficulty="hard">
+
+Найдите все положительные $x$, для которых оба выражения $48:(x+2)$ и $48:(x+4)$ допустимы. Докажите полноту.
+
+<Fragment slot="answer">
+
+Два делителя 48 должны различаться на 2, меньший не меньше 3. Делители: 1,2,3,4,6,8,12,16,24,48. Пары (4,6) и (6,8); $x=2,4$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="87" id="arithmetic-powers-and-expressions-087" difficulty="hard">
+
+Вставьте $+$ или $\cdot$ в четыре промежутка между пятью двойками. Найдите все различные значения и докажите полноту без перебора 16 записей.
+
+<Fragment slot="answer">
+
+Группы произведений разделены плюсами. Длины групп образуют разбиение 5: 5 даёт 32; 4+1 — 18; 3+2 — 12; 3+1+1 — 12; 2+2+1 — 10; 2+1+1+1 — 10; 1+1+1+1+1 — 10. Значения 10,12,18,32; порядок групп не меняет сумму.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="88" id="arithmetic-powers-and-expressions-088" difficulty="hard">
+
+Найдите все допустимые значения полной расстановки скобок в $16-8:4-2$.
+
+<Fragment slot="answer">
+
+Пять форм: $((16-8):4)-2=0$; $(16-(8:4))-2=12$; $(16-8):(4-2)=4$; $16-((8:4)-2)=16$; $16-(8:(4-2))=12$. Ответ 0,4,12,16.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="89" id="arithmetic-powers-and-expressions-089" difficulty="hard">
+
+Докажите, что любая запись из нечётных натуральных чисел, знаков $+$ и $\cdot$ без скобок имеет нечётное значение тогда и только тогда, когда число знаков сложения чётно.
+
+<Fragment slot="answer">
+
+Каждый блок умножений даёт нечётное число. Блоков на один больше числа плюсов. Сумма нечётных чисел нечётна ровно при нечётном количестве слагаемых (пары дают чётные суммы). Следовательно, плюсов должно быть чётное число.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="90" id="arithmetic-powers-and-expressions-090" difficulty="hard">
+
+Вставьте знаки $+$ или $\cdot$ между шестью двойками без скобок. Сколькими способами можно получить 12? Обоснуйте полноту.
+
+<Fragment slot="answer">
+
+Одиночная двойка даёт 2, пара — 4, а блок длины не меньше 3 даёт больше удвоенной длины (начиная с $2^3=8>6$, при удвоении неравенство сохраняется). Значит, все блоки длины 1 или 2. Без пар 1 способ, с одной 5, с двумя 6 (начала двух непересекающихся пар), с тремя 1. Всего 13.
+
+</Fragment>
+
+</Problem>
+
+## Вычисления с использованием законов арифметических операций
+
+Теория: [Вычисления с использованием законов арифметических операций](/theory/elementary/arithmetic/powers_and_expressions/arithmetic_computations/)
+
+<Problem number="91" id="arithmetic-powers-and-expressions-091" difficulty="easy">
+
+Вычислите $25\cdot36+25\cdot64+75\cdot8$ удобным способом.
+
+<Fragment slot="answer">
+
+$25\cdot(36+64)+75\cdot8=2500+600=3100$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="92" id="arithmetic-powers-and-expressions-092" difficulty="easy">
+
+Сравните $47\cdot99$ и $46\cdot101$ без вычисления обоих произведений столбиком.
+
+<Fragment slot="answer">
+
+$47\cdot(100-1)=4700-47$, $46\cdot(100+1)=4600+46$; разность $100-93=7$, первое больше.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="93" id="arithmetic-powers-and-expressions-093" difficulty="easy">
+
+Вычислите $125\cdot24\cdot5$ с помощью удобных множителей.
+
+<Fragment slot="answer">
+
+$(125\cdot8)\cdot(3\cdot5)=1000\cdot15=15000$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="94" id="arithmetic-powers-and-expressions-094" difficulty="easy">
+
+Вычислите $999+398+602+101$ и объясните группировку.
+
+<Fragment slot="answer">
+
+$(999+101)+(398+602)=1100+1000=2100$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="95" id="arithmetic-powers-and-expressions-095" difficulty="easy">
+
+Вычислите $504\cdot17-496\cdot17$ без двух отдельных произведений.
+
+<Fragment slot="answer">
+
+$(504-496)\cdot17=8\cdot17=136$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="96" id="arithmetic-powers-and-expressions-096" difficulty="easy">
+
+Две группы имеют 48 и 52 одинаковых блока по 125 деталей. Третья — 4 блока по 125. Найдите общее число деталей одним произведением.
+
+<Fragment slot="answer">
+
+$(48+52+4)\cdot125=104\cdot125=13000$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="97" id="arithmetic-powers-and-expressions-097" difficulty="easy">
+
+Вычислите $1260:9$ разложением делимого на две круглые части и проверьте результат.
+
+<Fragment slot="answer">
+
+$(900+360):9=100+40=140$, $140\cdot9=1260$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="98" id="arithmetic-powers-and-expressions-098" difficulty="easy">
+
+Вычислите $1002-687+298$ двумя способами.
+
+<Fragment slot="answer">
+
+$315+298=613$; или $(1002+298)-687=1300-687=613$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="99" id="arithmetic-powers-and-expressions-099" difficulty="easy">
+
+Вычислите $49\cdot18+51\cdot18-18\cdot25$ с одним итоговым умножением.
+
+<Fragment slot="answer">
+
+$(49+51-25)\cdot18=75\cdot18=1350$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="100" id="arithmetic-powers-and-expressions-100" difficulty="easy">
+
+Вычислите $1000-297-203+99$ рациональной группировкой.
+
+<Fragment slot="answer">
+
+$(1000-(297+203))+99=500+99=599$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="101" id="arithmetic-powers-and-expressions-101" difficulty="medium">
+
+Найдите неизвестный множитель: $37x+63x+500=2500$.
+
+<Fragment slot="answer">
+
+$(37+63)x=2000$, $x=20$. Проверка $100\cdot20+500=2500$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="102" id="arithmetic-powers-and-expressions-102" difficulty="medium">
+
+Не вычисляя произведения полностью, найдите разность $103\cdot97$ и $100\cdot100$. Какое больше?
+
+<Fragment slot="answer">
+
+$103\cdot97=(100+3)\cdot97=9700+291=9991$; или $100\cdot(100-3)+3\cdot(100-3)=10000-9$. Второе больше на 9.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="103" id="arithmetic-powers-and-expressions-103" difficulty="medium">
+
+Вычислите $25\cdot48+75\cdot32$ так, чтобы в преобразованном выражении остались только удобные множители 25 и 100.
+
+<Fragment slot="answer">
+
+$25\cdot(32+16)+75\cdot32=100\cdot32+25\cdot16=3200+400=3600$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="104" id="arithmetic-powers-and-expressions-104" difficulty="medium">
+
+Вычислите $999\cdot37+37\cdot2-37$ с одним умножением.
+
+<Fragment slot="answer">
+
+$37\cdot(999+2-1)=37\cdot1000=37000$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="105" id="arithmetic-powers-and-expressions-105" difficulty="medium">
+
+Сравните $19\cdot42+21\cdot58$ и $20\cdot100$ без вычисления двух исходных произведений.
+
+<Fragment slot="answer">
+
+$19\cdot42+21\cdot58=20\cdot42+20\cdot58+(58-42)=2000+16$. Первое больше на 16.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="106" id="arithmetic-powers-and-expressions-106" difficulty="medium">
+
+Два числа имеют сумму 160. Одно умножили на 25, другое на 25, но в первом произведении ошибочно увеличили множитель 25 на 2. Результат суммы 4120. Найдите оба числа.
+
+<Fragment slot="answer">
+
+Правильная сумма $160\cdot25=4000$. Ошибка 120 равна удвоенному первому числу, значит, первое 60, второе 100.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="107" id="arithmetic-powers-and-expressions-107" difficulty="medium">
+
+Найдите сумму $3+6+9+\cdots+60$, не складывая все слагаемые по очереди.
+
+<Fragment slot="answer">
+
+20 слагаемых образуют 10 пар с суммой 63: $10\cdot63=630$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="108" id="arithmetic-powers-and-expressions-108" difficulty="medium">
+
+Найдите значение $125\cdot32+25\cdot64-75\cdot16$ с помощью общего множителя 25.
+
+<Fragment slot="answer">
+
+$25\cdot(5\cdot32+64-3\cdot16)=25\cdot176=4400$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="109" id="arithmetic-powers-and-expressions-109" difficulty="medium">
+
+Найдите все пары натуральных чисел $a,b$, если $a+b=15$ и $7a+9b=121$.
+
+<Fragment slot="answer">
+
+$7(a+b)+2b=105+2b=121$, значит, $b=8$, $a=7$. Оба значения однозначны.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="110" id="arithmetic-powers-and-expressions-110" difficulty="medium">
+
+Найдите число $x$, если $99\cdot x+101\cdot x=1800$, и проверьте результат без отдельных произведений.
+
+<Fragment slot="answer">
+
+$200x=1800$, $x=9$; проверка $9\cdot200=1800$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="111" id="arithmetic-powers-and-expressions-111" difficulty="hard">
+
+Докажите, что при $a>b$ замена множителей $a,b$ на $a-1,b+1$ увеличивает произведение, если $a-b>1$, и сохраняет его при $a-b=1$.
+
+<Fragment slot="answer">
+
+Новое произведение $(a-1)b+(a-1)$, старое $(a-1)b+b$. Их общая часть одинакова; остаётся сравнить $a-1$ и $b$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="112" id="arithmetic-powers-and-expressions-112" difficulty="hard">
+
+Четыре числа 2, 3, 8, 9 разбивают на две пары. Найдите максимум суммы произведений пар и докажите его, сравнивая варианты с помощью распределительного закона.
+
+<Fragment slot="answer">
+
+Вариант $2\cdot3+8\cdot9=78$. По сравнению с $2\cdot8+3\cdot9$ прирост $5\cdot(9-2)=35$. По сравнению с $2\cdot9+3\cdot8$ прирост $6\cdot(8-2)=36$. Все три разбиения рассмотрены.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="113" id="arithmetic-powers-and-expressions-113" difficulty="hard">
+
+Докажите, что среди пар положительных чисел с суммой 40 максимальное произведение получается только у равных чисел.
+
+<Fragment slot="answer">
+
+Если пара неравна, разность чётная и не меньше 2. Перенос единицы от большего к меньшему увеличивает произведение: при $a>b$, старое $(a-1)b+b$, новое $(a-1)b+(a-1)$. Повторяем до 20 и 20; все другие пары имеют результат меньше 400.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="114" id="arithmetic-powers-and-expressions-114" difficulty="hard">
+
+Найдите сумму $1+3+5+\cdots+199$ двумя существенно разными способами и объясните, почему оба дают один результат.
+
+<Fragment slot="answer">
+
+100 слагаемых, 50 пар по 200 дают 10000. Второй способ: каждый нечётный член $2k-1$ — число новых клеток при расширении квадрата со стороной $k-1$ до $k$ (полоса из $k$ и полоса из $k-1$ клеток). Все слои образуют квадрат $100^2=10000$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="115" id="arithmetic-powers-and-expressions-115" difficulty="hard">
+
+Найдите сумму $1\cdot99+2\cdot98+\cdots+99\cdot1$ без вычисления 99 отдельных произведений.
+
+<Fragment slot="answer">
+
+Считаем тройки различных чисел от 0 до 100 по среднему числу $k$: слева $k$ вариантов, справа $100-k$. Каждая неупорядоченная тройка имеет 6 порядков; упорядоченных троек $101\cdot100\cdot99$. Итого $101\cdot100\cdot99:6=166650$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="116" id="arithmetic-powers-and-expressions-116" difficulty="hard">
+
+Найдите максимум произведения трёх положительных натуральных чисел с суммой 20 и все тройки, где он достигается.
+
+<Fragment slot="answer">
+
+Если любые два отличаются хотя бы на 2, перенос единицы увеличивает их произведение (общая часть $(a-1)b$, оставшиеся части $b$ и $a-1$), а третий положительный множитель сохраняет строгость. В максимуме числа различаются не более чем на 1. При сумме 20 это только 6,7,7 в любом порядке; произведение 294.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="117" id="arithmetic-powers-and-expressions-117" difficulty="hard">
+
+Числа 1,2,3,4,5,6 нужно разбить на три пары. Найдите минимум суммы произведений и докажите его.
+
+<Fragment slot="answer">
+
+В минимуме 1 должна быть с 6: если пары $(1,a),(6,b)$, замена на $(1,6),(a,b)$ уменьшает сумму на $(6-a)(b-1)>0$. Для оставшихся 2,3,4,5 тот же обмен заставляет спарить 2 и 5, затем 3 и 4. Минимум $6+10+12=28$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="118" id="arithmetic-powers-and-expressions-118" difficulty="hard">
+
+Вычислите $1\cdot2+2\cdot3+\cdots+19\cdot20$ без прямого суммирования всех произведений. Подсказка: посчитайте упорядоченные тройки по наибольшему элементу.
+
+<Fragment slot="answer">
+
+Из чисел 1–21 выбираем упорядоченные тройки различных чисел: $21\cdot20\cdot19$. Если максимум $m$, есть 3 позиции для него и $(m-1)(m-2)$ способов заполнить остальные. Сумма исходных произведений составляет треть общего числа: $21\cdot20\cdot19:3=2660$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="119" id="arithmetic-powers-and-expressions-119" difficulty="hard">
+
+Вычислите $2+2^2+2^3+\cdots+2^{12}$, не складывая все степени. Обоснуйте сокращение.
+
+<Fragment slot="answer">
+
+Обозначим сумму $S$. Удвоив каждое слагаемое, получим $2S=2^2+2^3+\cdots+2^{13}$, так как к каждому произведению добавляется двойка. Общие слагаемые сокращаются при вычитании $S$ из $2S$, остаётся $S=2^{13}-2=8190$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="120" id="arithmetic-powers-and-expressions-120" difficulty="hard">
+
+Докажите, что если $a+b=c+d$ и $a<c\le d<b$, то $ab<cd$, используя только распределительный закон и сравнение произведений.
+
+<Fragment slot="answer">
+
+Пусть $t=c-a=b-d>0$. Тогда $ab=a(d+t)=ad+at$, а $cd=(a+t)d=ad+td$. Поскольку $d\ge c>a$, имеем $td>ta$, значит $cd>ab$.
+
+</Fragment>
+
+</Problem>
