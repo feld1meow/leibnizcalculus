@@ -1,6 +1,6 @@
 ---
 title: Profile
-description: Track your progress by topic, see which problems you’ve solved, and back up your progress as a JSON file.
+description: Account settings and learning progress.
 template: splash
 pagefind: false
 head:
@@ -12,14 +12,6 @@ head:
       }
 ---
 
-import Aside from "@/components/user-components/Aside.astro";
-import ProgressDashboard from "~/components/ProgressDashboard.astro";
+import ProgressDashboard from "@/components/ProgressDashboard.astro";
 
-<ProgressDashboard>
-<Aside type="caution" title="Your progress is stored only in this browser">
-The platform currently runs without a backend or database, so your name and progress are saved only in this browser’s local storage (`localStorage`). Clearing the site’s data erases your progress. If you open the site in another browser or on another device, your progress stays in the original browser.
-
-Until the platform uses a database, you’re responsible for keeping a backup. Download a copy of your progress as a JSON file from time to time. To restore it, select **Load from file** and choose your backup.
-
-</Aside>
-</ProgressDashboard>
+<ProgressDashboard />
