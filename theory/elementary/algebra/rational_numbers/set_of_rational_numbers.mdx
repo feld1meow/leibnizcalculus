@@ -7,6 +7,7 @@ lastUpdated: 2026-12-22
 import Problem from "~/components/user-components/Problem.astro";
 import PracticeLink from "@/components/user-components/PracticeLink.astro";
 import FractionBars from "@/components/theory-components/FractionBars.astro";
+import NumberSets from "@/components/theory-components/NumberSets.astro";
 
 Монтажёр отметил начало фрагмента как $0{,}4$ секунды, а программа показывает $10$ делений по $\frac1{25}$ секунды. Появилась ли задержка? Чтобы отличить изменение момента от смены шкалы, понадобятся [целые числа](/theory/elementary/arithmetic/positive_and_negative_numbers/integers/), делимость и основное свойство дроби.
 
@@ -31,7 +32,14 @@ $$
 | $-3$       | $\frac{-3}1$                     | Целое и рациональное             |
 | $-0{,}375$ | $\frac{-375}{1000}=-\frac38$     | Рациональное, дробное            |
 
-Каждое целое $a$ равно $\frac a1$. Обратное утверждение опровергает $\frac12$. Поэтому пишут $\mathbb N\subsetneq\mathbb Z\subsetneq\mathbb Q$. Знак $\subsetneq$ означает, что все числа слева входят в множество справа и справа есть ещё другие числа. Любую конечную десятичную дробь можно выразить в десятых, сотых, тысячных или более мелких десятичных долях. Значит, она рациональна.
+Каждое целое $a$ равно $\frac a1$. Обратное утверждение опровергает $\frac12$. Поэтому пишут $\mathbb N\subsetneq\mathbb Z\subsetneq\mathbb Q$. Знак $\subsetneq$ означает, что все числа слева входят в множество справа и справа есть ещё другие числа.
+
+<NumberSets set="rationals">
+  Число $3$ входит во все три множества, $-3$ — в два, а $-\frac38$ — только в
+  $\mathbb Q$.
+</NumberSets>
+
+Любую конечную десятичную дробь можно выразить в десятых, сотых, тысячных или более мелких десятичных долях. Значит, она рациональна.
 
 ## Когда две записи равны
 
