@@ -1,8 +1,10 @@
 ---
 title: "Сравнение десятичных дробей"
 description: "Сравнение по разрядам, приведение к одинаковому числу знаков и строгие неравенства."
-lastUpdated: 2026-12-12
+lastUpdated: 2026-12-22
 ---
+
+import PercentGrid from "@/components/theory-components/PercentGrid.astro";
 
 import PracticeLink from "@/components/user-components/PracticeLink.astro";
 import Problem from "~/components/user-components/Problem.astro";
@@ -23,6 +25,10 @@ import Problem from "~/components/user-components/Problem.astro";
 | $4{,}52$  |       4 |       5 |     2 |        0 |
 
 Цифры единиц и десятых совпадают, а в разряде сотых $0<2$. Следовательно, $4{,}507<4{,}52$.
+
+<PercentGrid decimal />
+
+Что больше, $0{,}59$ или $0{,}6$? Черта под шестым рядом показывает шесть десятых. В каждом ряду по десять сотых, поэтому до черты ровно $60$ клеток. Добавьте одну клетку к $59$ закрашенным. Получили $0{,}60=0{,}6$. Если сравнивать $59$ и $6$ без учёта разрядов, мы сравним количество сотых с количеством десятых.
 
 ## Почему алгоритм верен
 

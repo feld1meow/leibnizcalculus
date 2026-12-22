@@ -1,8 +1,10 @@
 ---
 title: "Основное свойство дроби"
 description: "Эквивалентные записи дробей, доказательство основного свойства и критерий равенства."
-lastUpdated: 2026-12-12
+lastUpdated: 2026-12-22
 ---
+
+import FractionBars from "@/components/theory-components/FractionBars.astro";
 
 import PracticeLink from "@/components/user-components/PracticeLink.astro";
 import Problem from "~/components/user-components/Problem.astro";
@@ -21,125 +23,9 @@ $$
 
 **Обоснование.** Разделим каждую из $b$ исходных долей ещё на $k$ равных частей. Всего в единице будет $bk$ новых долей, а в выбранной части — $ak$. Границы выбранной области не перемещаются, поэтому число остаётся прежним. В обратном направлении можно разделить числитель и знаменатель на общий положительный делитель: это объединение мелких долей в более крупные.
 
-<figure>
-  <svg
-    viewBox="0 0 360 120"
-    role="img"
-    aria-label="Две трети и четыре шестых занимают одинаковую длину."
-  >
-    <rect
-      x="32"
-      y="12"
-      width="96"
-      height="30"
-      fill="currentColor"
-      stroke="currentColor"
-      stroke-width="1"
-      fill-opacity="0.20"
-    />
-    <path d="M37 37 L123 17" stroke="currentColor" stroke-width="1.5" />
-    <rect
-      x="128"
-      y="12"
-      width="96"
-      height="30"
-      fill="currentColor"
-      stroke="currentColor"
-      stroke-width="1"
-      fill-opacity="0.20"
-    />
-    <path d="M133 37 L219 17" stroke="currentColor" stroke-width="1.5" />
-    <rect
-      x="224"
-      y="12"
-      width="96"
-      height="30"
-      fill="none"
-      stroke="currentColor"
-      stroke-width="1"
-    />
-    <rect
-      x="32"
-      y="60"
-      width="48"
-      height="30"
-      fill="currentColor"
-      stroke="currentColor"
-      stroke-width="1"
-      fill-opacity="0.20"
-    />
-    <path d="M37 85 L75 65" stroke="currentColor" stroke-width="1.5" />
-    <rect
-      x="80"
-      y="60"
-      width="48"
-      height="30"
-      fill="currentColor"
-      stroke="currentColor"
-      stroke-width="1"
-      fill-opacity="0.20"
-    />
-    <path d="M85 85 L123 65" stroke="currentColor" stroke-width="1.5" />
-    <rect
-      x="128"
-      y="60"
-      width="48"
-      height="30"
-      fill="currentColor"
-      stroke="currentColor"
-      stroke-width="1"
-      fill-opacity="0.20"
-    />
-    <path d="M133 85 L171 65" stroke="currentColor" stroke-width="1.5" />
-    <rect
-      x="176"
-      y="60"
-      width="48"
-      height="30"
-      fill="currentColor"
-      stroke="currentColor"
-      stroke-width="1"
-      fill-opacity="0.20"
-    />
-    <path d="M181 85 L219 65" stroke="currentColor" stroke-width="1.5" />
-    <rect
-      x="224"
-      y="60"
-      width="48"
-      height="30"
-      fill="none"
-      stroke="currentColor"
-      stroke-width="1"
-    />
-    <rect
-      x="272"
-      y="60"
-      width="48"
-      height="30"
-      fill="none"
-      stroke="currentColor"
-      stroke-width="1"
-    />
-    <text
-      x="180"
-      y="53"
-      fill="currentColor"
-      text-anchor="middle"
-      font-size="13"
-    >
-      {"2/3"}
-    </text>
-    <text
-      x="180"
-      y="105"
-      fill="currentColor"
-      text-anchor="middle"
-      font-size="13"
-    >
-      {"4/6"}
-    </text>
-  </svg>
-</figure>
+<FractionBars />
+
+Разбейте каждую треть на четыре части. В целой полосе теперь $3\cdot4=12$ мелких долей, в закрашенной части $2\cdot4=8$. Чтобы прочитать равенство справа налево, объедините каждые четыре мелкие доли в одну. Конец закрашенного отрезка остаётся на месте при обоих действиях.
 
 Например, $\frac23=\frac46=\frac8{12}$. Умножать на нуль нельзя: получилась бы недопустимая запись $\frac00$. Прибавление одинакового числа к числителю и знаменателю в общем случае не сохраняет значение: $\frac12\ne\frac23$ (в шестых это соответственно 3 и 4 доли).
 

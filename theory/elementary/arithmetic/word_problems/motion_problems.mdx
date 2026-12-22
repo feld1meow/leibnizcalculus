@@ -1,8 +1,10 @@
 ---
 title: "Задачи на движение (скорость, время, расстояние)"
 description: "Равномерное движение, встреча, догонка, средняя скорость и движение по участкам."
-lastUpdated: 2026-12-12
+lastUpdated: 2026-12-22
 ---
+
+import Meeting from "@/components/theory-components/Meeting.astro";
 
 import PracticeLink from "@/components/user-components/PracticeLink.astro";
 import Problem from "~/components/user-components/Problem.astro";
@@ -25,104 +27,9 @@ $$
 
 Два объекта начинают движение из разных точек навстречу друг другу по одному маршруту. За каждый час первый проходит 60 км, второй — 40 км. Их начальное расстояние 300 км.
 
-<figure>
-  <svg
-    viewBox="0 0 360 94"
-    role="img"
-    aria-label="Два тела движутся навстречу от A и B"
-  >
-    <path
-      d="M25 56 L335 56"
-      stroke="currentColor"
-      stroke-width="1.5"
-      fill="none"
-    />
-    <path
-      d="M25 49 L25 63"
-      stroke="currentColor"
-      stroke-width="1.5"
-      fill="none"
-    />
-    <path
-      d="M335 49 L335 63"
-      stroke="currentColor"
-      stroke-width="1.5"
-      fill="none"
-    />
-    <text x="25" y="80" fill="currentColor" text-anchor="middle" font-size="12">
-      {"A"}
-    </text>
-    <text
-      x="335"
-      y="80"
-      fill="currentColor"
-      text-anchor="middle"
-      font-size="12"
-    >
-      {"B"}
-    </text>
-    <path
-      d="M40 37 L140 37"
-      stroke="currentColor"
-      stroke-width="1.5"
-      fill="none"
-    />
-    <path
-      d="M140 37 L130 31"
-      stroke="currentColor"
-      stroke-width="1.5"
-      fill="none"
-    />
-    <path
-      d="M140 37 L130 43"
-      stroke="currentColor"
-      stroke-width="1.5"
-      fill="none"
-    />
-    <path
-      d="M320 37 L220 37"
-      stroke="currentColor"
-      stroke-width="1.5"
-      fill="none"
-    />
-    <path
-      d="M220 37 L230 31"
-      stroke="currentColor"
-      stroke-width="1.5"
-      fill="none"
-    />
-    <path
-      d="M220 37 L230 43"
-      stroke="currentColor"
-      stroke-width="1.5"
-      fill="none"
-    />
-    <text x="90" y="24" fill="currentColor" text-anchor="middle" font-size="12">
-      {"60 км/ч"}
-    </text>
-    <text
-      x="270"
-      y="24"
-      fill="currentColor"
-      text-anchor="middle"
-      font-size="12"
-    >
-      {"40 км/ч"}
-    </text>
-    <text
-      x="180"
-      y="72"
-      fill="currentColor"
-      text-anchor="middle"
-      font-size="12"
-    >
-      {"300 км"}
-    </text>
-  </svg>
-  <figcaption>
-    За один час промежуток уменьшается на сумму пройденных путей.
-  </figcaption>
-</figure>
+<Meeting />
+
+Кружок и квадрат отмечают положения участников, рядом указаны скорости в км/ч. Установите $90$ минут. За это время первый прошёл $90$ км, второй $60$ км. Промежуток между ними сократился вдвое. Пройдут ли они оставшуюся половину быстрее? Если скорости сохранятся, на каждые следующие $150$ км сближения уйдут те же полтора часа.
 
 До встречи расстояние уменьшается на $60+40=100$ км за час, поэтому встреча состоится через $300:100=3$ ч. Первый пройдёт 180 км, второй — 120 км; сумма равна начальному расстоянию. Если объекты удаляются друг от друга вдоль одной прямой, расстояние, наоборот, увеличивается на сумму скоростей за единицу времени.
 
