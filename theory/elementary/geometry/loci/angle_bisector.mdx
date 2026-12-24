@@ -1,7 +1,7 @@
 ---
 title: "Биссектриса угла как геометрическое место точек"
 description: "Почему равенство расстояний выделяет один луч внутри угла и две прямые на всей плоскости."
-lastUpdated: 2026-12-23
+lastUpdated: 2026-12-24
 ---
 
 import PracticeLink from "@/components/user-components/PracticeLink.astro";
@@ -11,7 +11,54 @@ import Problem from "~/components/user-components/Problem.astro";
 
 ## До чего измеряют расстояние
 
-Пусть $0^\circ<\angle ASB<180^\circ$. Пока ищем точки **строго внутри** этого угла. Под расстояниями до сторон понимаем расстояния до **прямых** $SA$ и $SB$. Такая договорённость существенна. Например, если $\angle ASP=110^\circ$, основание перпендикуляра из $P$ на прямую $SA$ лежит за $S$. До самого луча кратчайший путь тогда ведёт к $S$.
+Пусть $0^\circ<\angle ASB<180^\circ$. Пока ищем точки **строго внутри** этого угла. Под расстояниями до сторон понимаем расстояния до **прямых** $SA$ и $SB$. Такая договорённость существенна. Например, если $\angle ASP=110^\circ$, основание $H$ перпендикуляра из $P$ на прямую $SA$ лежит за $S$. До самого луча кратчайший путь тогда ведёт к $S$. Действительно, для любой другой точки $X$ луча имеем $HX>HS$, поэтому по [сравнению наклонных](/theory/elementary/geometry/right_triangles/perpendicular_and_oblique/) $PX>PS$.
+
+<figure>
+  <svg
+    viewBox="0 0 360 190"
+    role="img"
+    aria-label="P внутри тупого угла ASB. Перпендикуляр PH к прямой SA попадает на продолжение за S. Ближайшая к P точка луча SA — его начало S."
+  >
+    <g fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M20 156L118 156 34 72M76 146h10v10" />
+      <path
+        d="M118 156H336M118 156L76 40.606"
+        stroke="var(--lc-color-accent-text)"
+        stroke-width="3"
+      />
+      <path d="M76 41V156" stroke-dasharray="5 4" />
+      <path d="M149 156A31 31 0 0 0 107.398 126.87" />
+    </g>
+    <g fill="currentColor" text-anchor="middle">
+      <circle cx="76" cy="156" r="3.5" />
+      <text x="76" y="178">
+        {"H"}
+      </text>
+      <circle cx="76" cy="40.606" r="3.5" />
+      <text x="75" y="29">
+        {"P"}
+      </text>
+      <circle cx="118" cy="156" r="3.5" />
+      <text x="118" y="178">
+        {"S"}
+      </text>
+      <circle cx="318" cy="156" r="3.5" />
+      <text x="318" y="178">
+        {"A"}
+      </text>
+      <circle cx="34" cy="72" r="3.5" />
+      <text x="21" y="66">
+        {"B"}
+      </text>
+      <text x="168" y="124">
+        {"110°"}
+      </text>
+    </g>
+  </svg>
+  <figcaption>
+    До прямой SA измеряем PH, до луча SA — PS. Отрезок PH короче PS.
+  </figcaption>
+</figure>
 
 **Теорема.** Внутренняя точка $P$ равноудалена от прямых сторон тогда и только тогда, когда лежит на биссектрисе угла.
 

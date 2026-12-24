@@ -1,7 +1,7 @@
 ---
 title: "Второй признак равенства треугольников"
 description: "Как по стороне и двум прилежащим углам восстановить вершину и измерить недоступный отрезок."
-lastUpdated: 2026-12-23
+lastUpdated: 2026-12-24
 ---
 
 import PracticeLink from "@/components/user-components/PracticeLink.astro";
@@ -19,10 +19,16 @@ import Problem from "~/components/user-components/Problem.astro";
   <svg
     viewBox="0 0 360 157"
     role="img"
-    aria-label="Треугольники ABC и DEF. Вершине A соответствует D, вершине B соответствует E, вершине C соответствует F"
+    aria-label="Треугольники ABC и DEF. Равные основания AB и DE отмечены штрихами. Одной дугой отмечены углы A и D, двумя — углы B и E."
   >
     <g stroke="currentColor" stroke-width="2" fill="none">
-      <path d="M20 125L65 30 155 125ZM340 125L295 30 205 125ZM87.5 118v14M272.5 118v14M44 125A24 24 0 0 0 30.28 103.31M316 125A24 24 0 0 1 329.72 103.31M130 125A25 25 0 0 1 137.81 106.85M125 125A30 30 0 0 1 134.37 103.22M230 125A25 25 0 0 0 222.19 106.85M235 125A30 30 0 0 0 225.63 103.22" />
+      <path d="M20 125L71.75 15.75M155 125L51.5 15.75M340 125L288.25 15.75M205 125L308.5 15.75" />
+      <path
+        d="M20 125H155M340 125H205"
+        stroke="var(--lc-color-accent-text)"
+        stroke-width="3"
+      />
+      <path d="M87.5 118v14M272.5 118v14M44 125A24 24 0 0 0 30.28 103.31M316 125A24 24 0 0 1 329.72 103.31M130 125A25 25 0 0 1 137.81 106.85M125 125A30 30 0 0 1 134.37 103.22M230 125A25 25 0 0 0 222.19 106.85M235 125A30 30 0 0 0 225.63 103.22" />
     </g>
     <g fill="currentColor" text-anchor="middle">
       <text x="17" y="147">
@@ -31,7 +37,8 @@ import Problem from "~/components/user-components/Problem.astro";
       <text x="158" y="147">
         {"B"}
       </text>
-      <text x="65" y="21">
+      <circle cx="65" cy="30" r="3.5" />
+      <text x="41" y="40">
         {"C"}
       </text>
       <text x="343" y="147">
@@ -40,11 +47,16 @@ import Problem from "~/components/user-components/Problem.astro";
       <text x="202" y="147">
         {"E"}
       </text>
-      <text x="295" y="21">
+      <circle cx="295" cy="30" r="3.5" />
+      <text x="319" y="40">
         {"F"}
       </text>
     </g>
   </svg>
+  <figcaption>
+    От концов каждой заданной стороны выходят два луча, по одному из каждого
+    конца. Их пересечение определяет третью вершину.
+  </figcaption>
 </figure>
 
 Пусть $AB=DE$, $\angle CAB=\angle FDE$ и $\angle ABC=\angle DEF$.

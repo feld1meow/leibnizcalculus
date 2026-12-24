@@ -1,10 +1,10 @@
 ---
 title: "Сумма внутренних углов многоугольника"
 description: "Как вычислить сумму углов по числу сторон, учесть угол при выемке и проверить результаты съёмки участка."
-lastUpdated: 2026-12-23
+lastUpdated: 2026-12-24
 ---
 
-import Diagonals from "@/components/theory-components/Diagonals.astro";
+import PolygonAngleSum from "@/components/theory-components/PolygonAngleSum.astro";
 import PracticeLink from "@/components/user-components/PracticeLink.astro";
 import Problem from "~/components/user-components/Problem.astro";
 
@@ -85,9 +85,9 @@ import Problem from "~/components/user-components/Problem.astro";
 
 В [выпуклом многоугольнике](/theory/elementary/geometry/polygonal_chains_and_polygons/convex_and_nonconvex_polygons/) все диагонали лежат в фигуре. Проведём из вершины $A$ все $n-3$ диагонали. Они встречаются только в $A$. Первая делит фигуру на две части, каждая следующая добавляет ещё одну часть. В конце каждая сторона, не проходящая через $A$, служит основанием одного треугольника.
 
-<Diagonals />
+<PolygonAngleSum />
 
-Оставьте режим «Из вершины A». Установите сначала пять, затем шесть вершин. Под рисунком подсчитаны диагонали. Треугольников каждый раз на один больше. При трёх вершинах диагоналей нет, а треугольник уже есть.
+Начните с трёх вершин. Диагоналей нет, но на рисунке уже есть один треугольник. Увеличьте число вершин до пяти, затем до шести. Проследите, сколько пронумерованных частей добавляется за один шаг и на сколько градусов растёт сумма углов.
 
 Всего получилось $(n-3)+1=n-2$ треугольников. Новых вершин внутри фигуры мы не создавали. При каждой исходной вершине углы треугольников вместе дают в точности внутренний угол многоугольника. По [теореме о сумме углов треугольника](/theory/elementary/geometry/parallel_lines_and_polygon_angles/triangle_angle_sum/) каждый треугольник даёт $180^\circ$.
 

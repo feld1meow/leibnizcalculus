@@ -1,7 +1,7 @@
 ---
 title: "Первый признак равенства треугольников"
 description: "Почему две стороны и угол между ними определяют треугольник и чем опасна замена угла."
-lastUpdated: 2026-12-23
+lastUpdated: 2026-12-24
 ---
 
 import PracticeLink from "@/components/user-components/PracticeLink.astro";
@@ -17,10 +17,16 @@ import Problem from "~/components/user-components/Problem.astro";
   <svg
     viewBox="0 0 360 157"
     role="img"
-    aria-label="Треугольники ABC и DEF. Вершине A соответствует D, вершине B соответствует E, вершине C соответствует F"
+    aria-label="Треугольники ABC и DEF. Один штрих отмечает AC и DF, два штриха — AB и DE. Дугами отмечены равные углы между этими сторонами."
   >
     <g stroke="currentColor" stroke-width="2" fill="none">
-      <path d="M20 125L65 30 155 125ZM340 125L295 30 205 125ZM35 74l14 7M311 81l14 -7M83 118v14M91 118v14M269 118v14M277 118v14M44 125A24 24 0 0 0 30.28 103.31M316 125A24 24 0 0 1 329.72 103.31" />
+      <path
+        d="M65 30L20 125H155M295 30L340 125H205"
+        stroke="var(--lc-color-accent-text)"
+        stroke-width="3"
+      />
+      <path d="M65 30L155 125M295 30L205 125" stroke-dasharray="5 4" />
+      <path d="M35 74l14 7M311 81l14 -7M83 118v14M91 118v14M269 118v14M277 118v14M44 125A24 24 0 0 0 30.28 103.31M316 125A24 24 0 0 1 329.72 103.31" />
     </g>
     <g fill="currentColor" text-anchor="middle">
       <text x="17" y="147">
@@ -43,6 +49,10 @@ import Problem from "~/components/user-components/Problem.astro";
       </text>
     </g>
   </svg>
+  <figcaption>
+    Две стороны и угол при их общей вершине заданы. Равенство пунктирных сторон
+    BC и EF ещё предстоит вывести.
+  </figcaption>
 </figure>
 
 Пусть $AB=DE$, $AC=DF$ и $\angle BAC=\angle EDF$. Общие концы известных сторон — $A$ и $D$. Именно при них должны быть заданы углы.
@@ -123,7 +133,7 @@ $\angle KLM$ и $\angle PQR$. Общие концы сторон — $L$ и $Q$.
 
 <Problem number="2" id="c5221df8-376c-4d4e-b7fe-aeed5db21308">
 
-Отрезки $AB$ и $CD$ пересекаются в их общей середине $O$. Почему $AC=BD$?
+Отрезки $AB$ и $CD$ лежат на разных прямых и пересекаются в общей середине $O$. Почему $AC=BD$?
 
 <Fragment slot="answer">
 
