@@ -1,7 +1,7 @@
 ---
 title: "Арифметический метод решения текстовых задач"
 description: "Построение арифметической модели, решение по действиям, сравнение величин и обратный ход."
-lastUpdated: 2026-12-12
+lastUpdated: 2026-12-26
 ---
 
 import PracticeLink from "@/components/user-components/PracticeLink.astro";
@@ -21,75 +21,60 @@ import Problem from "~/components/user-components/Problem.astro";
 
 Если известны сумма двух величин и превышение большей над меньшей, сначала исключите превышение из суммы. Останутся две одинаковые меньшие величины. Деление пополам даёт меньшую, прибавление разности — большую.
 
+В двух ёмкостях $86$ л воды, во второй на $24$ л больше. Представим всю воду одной полосой. Отметим на ней объём первой ёмкости, столько же воды из второй и ещё $24$ л.
+
 <figure>
   <svg
-    viewBox="0 0 360 120"
+    viewBox="0 0 360 130"
     role="img"
-    aria-label="Два отрезка: I и II, второй длиннее первого"
+    aria-label="Из 86 литров выделяем 24 литра превышения. Остаются две равные части общим объёмом 62 литра."
+    fill="currentColor"
+    font-size="15"
+    text-anchor="middle"
   >
-    <rect
-      x="75"
-      y="18"
-      width="124"
-      height="24"
-      stroke="currentColor"
-      stroke-width="1.5"
-      fill="none"
-    />
-    <rect
-      x="75"
-      y="57"
-      width="124"
-      height="24"
-      stroke="currentColor"
-      stroke-width="1.5"
-      fill="none"
-    />
-    <rect
-      x="199"
-      y="57"
-      width="96"
-      height="24"
-      stroke="currentColor"
-      stroke-width="1.5"
-      fill="currentColor"
-      fill-opacity="0.15"
-    />
-    <text x="40" y="34" fill="currentColor" text-anchor="middle" font-size="12">
-      {"I"}
-    </text>
-    <text x="40" y="73" fill="currentColor" text-anchor="middle" font-size="12">
-      {"II"}
-    </text>
-    <text
-      x="247.0"
-      y="73"
-      fill="currentColor"
-      text-anchor="middle"
-      font-size="12"
-    >
-      {"разность"}
-    </text>
     <path
-      d="M75 95 L295 95"
+      d="M8 31V24H352V31 M8 84V92H256V84"
+      stroke="currentColor"
+      fill="none"
+      stroke-width="1.5"
+    />
+    <text x="180" y="17">
+      {"86 л"}
+    </text>
+    <rect
+      x="256"
+      y="38"
+      width="96"
+      height="40"
+      fill="var(--lc-color-accent-text)"
+      fill-opacity=".2"
+    />
+    <path
+      d="M8 38H352V78H8Z M132 38V78 M256 38V78"
       stroke="currentColor"
       stroke-width="1.5"
       fill="none"
     />
-    <text
-      x="185.0"
-      y="108"
-      fill="currentColor"
-      text-anchor="middle"
-      font-size="12"
-    >
-      {"большая величина"}
+    <text x="70" y="63">
+      {"Первая"}
+    </text>
+    <text x="194" y="63">
+      {"Столько же"}
+    </text>
+    <text x="304" y="63">
+      {"24 л"}
+    </text>
+    <text x="132" y="115">
+      {"86 − 24 = 62 л"}
     </text>
   </svg>
-  <figcaption>После удаления разности оба отрезка одинаковы.</figcaption>
+  <figcaption>
+    Делим пополам только ту часть полосы, которая осталась после вычитания
+    превышения.
+  </figcaption>
 </figure>
 
-Например, в двух ёмкостях 86 л воды, во второй на 24 л больше. Меньшая содержит $(86-24):2=31$ л, большая — $31+24=55$ л. Сумма и разность проверяются независимо. Если искомые количества должны быть целыми, а результат деления пополам не целый, исходные условия несовместимы.
+В первой ёмкости $(86-24):2=31$ л, во второй $31+24=55$ л. Проверим обе связи. Всего $31+55=86$ л, разность равна $55-31=24$ л. Если бы речь шла о неделимых предметах, после вычитания превышения должно было бы остаться чётное число предметов.
 
 При кратном сравнении обе величины выражаются одинаковыми долями. Если одна в 4 раза больше другой, а их сумма 75, всего имеется 5 равных долей. Меньшая величина равна $75:5=15$, большая — 60.
 

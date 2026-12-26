@@ -1,13 +1,13 @@
 ---
 title: "Вычисления с использованием переместительного, сочетательного и распределительного законов"
 description: "Систематический выбор преобразований: компенсация, группировка, вынесение множителя, сравнение без полного вычисления."
-lastUpdated: 2026-12-12
+lastUpdated: 2026-12-26
 ---
 
 import PracticeLink from "@/components/user-components/PracticeLink.astro";
 import Problem from "~/components/user-components/Problem.astro";
 
-Опираясь на [ранее изученные законы](/theory/elementary/arithmetic/arithmetic_operations/arithmetic_laws/), рациональное вычисление заменяет исходную запись равной ей, но более удобной для вычисления. Размер чисел не определяет сложность: иногда достаточно распознать общий множитель, разность соседних чисел или дополнение до круглого числа.
+Как выбрать удобный способ вычисления? С помощью [законов арифметики](/theory/elementary/arithmetic/arithmetic_operations/arithmetic_laws/) будем менять запись выражения, сохраняя его значение. Размер чисел не определяет сложность: иногда достаточно распознать общий множитель, разность соседних чисел или дополнение до круглого числа.
 
 ## Законы и их роль
 
@@ -32,115 +32,51 @@ $$
 
 <figure>
   <svg
-    viewBox="0 0 360 145"
+    viewBox="0 0 360 124"
     role="img"
-    aria-label="24 на 13: части 20 на 10, 4 на 10, 20 на 3, 4 на 3"
+    aria-label="В каждой из 387 строк 48 клеток слева и 52 справа. Обе части вместе дают по 100 клеток в строке."
+    fill="currentColor"
+    font-size="15"
+    text-anchor="middle"
   >
-    <rect
-      x="60"
-      y="35"
-      width="200"
-      height="70"
-      fill="currentColor"
-      fill-opacity="0.14"
+    <path
+      d="M30 26V19H330V26 M30 94v6h144v-6 M174 94v6h156v-6"
       stroke="currentColor"
+      fill="none"
     />
+    <text x="180" y="14">
+      {"100"}
+    </text>
     <rect
-      x="260"
-      y="35"
-      width="40"
-      height="70"
-      fill="currentColor"
-      fill-opacity="0.14"
-      stroke="currentColor"
+      x="30"
+      y="32"
+      width="144"
+      height="56"
+      fill="var(--lc-color-accent-text)"
+      fill-opacity=".2"
     />
-    <rect
-      x="60"
-      y="105"
-      width="200"
-      height="21"
-      fill="currentColor"
-      fill-opacity="0.14"
+    <path
+      d="M30 32H330V88H30Z M174 32V88"
+      fill="none"
       stroke="currentColor"
+      stroke-width="1.5"
     />
-    <rect
-      x="260"
-      y="105"
-      width="40"
-      height="21"
-      fill="currentColor"
-      fill-opacity="0.14"
-      stroke="currentColor"
-    />
-    <text
-      x="160"
-      y="25"
-      text-anchor="middle"
-      font-size="12"
-      fill="currentColor"
-    >
-      {"20"}
+    <text x="102" y="66" font-size="18">
+      {"387 × 48"}
     </text>
-    <text
-      x="280"
-      y="25"
-      text-anchor="middle"
-      font-size="12"
-      fill="currentColor"
-    >
-      {"4"}
+    <text x="252" y="66" font-size="18">
+      {"387 × 52"}
     </text>
-    <text x="48" y="74" text-anchor="middle" font-size="12" fill="currentColor">
-      {"10"}
+    <text x="102" y="116">
+      {"48"}
     </text>
-    <text
-      x="48"
-      y="119"
-      text-anchor="middle"
-      font-size="12"
-      fill="currentColor"
-    >
-      {"3"}
-    </text>
-    <text
-      x="160"
-      y="74"
-      text-anchor="middle"
-      font-size="12"
-      fill="currentColor"
-    >
-      {"200"}
-    </text>
-    <text
-      x="280"
-      y="74"
-      text-anchor="middle"
-      font-size="12"
-      fill="currentColor"
-    >
-      {"40"}
-    </text>
-    <text
-      x="160"
-      y="120"
-      text-anchor="middle"
-      font-size="12"
-      fill="currentColor"
-    >
-      {"60"}
-    </text>
-    <text
-      x="280"
-      y="120"
-      text-anchor="middle"
-      font-size="12"
-      fill="currentColor"
-    >
-      {"12"}
+    <text x="252" y="116">
+      {"52"}
     </text>
   </svg>
   <figcaption>
-    Разбиение произведения на четыре частичных произведения.
+    В обеих частях по 387 строк. В каждой строке объединяем 48 и 52 клетки. По
+    высоте схема сжата.
   </figcaption>
 </figure>
 

@@ -1,7 +1,7 @@
 ---
 title: "Задачи на движение (скорость, время, расстояние)"
 description: "Равномерное движение, встреча, догонка, средняя скорость и движение по участкам."
-lastUpdated: 2026-12-22
+lastUpdated: 2026-12-26
 ---
 
 import Meeting from "@/components/theory-components/Meeting.astro";
@@ -39,98 +39,60 @@ $$
 
 <figure>
   <svg
-    viewBox="0 0 360 94"
+    viewBox="0 0 360 218"
     role="img"
-    aria-label="Быстрое тело догоняет медленное, оба движутся вправо"
+    aria-label="Положения участников на общей шкале через каждый час. Отставание сокращается с 60 до 40, затем до 20 километров. Через три часа оба в 210 километрах от старта первого."
+    fill="currentColor"
+    font-size="15"
+    text-anchor="middle"
   >
-    <path
-      d="M20 60 L340 60"
-      stroke="currentColor"
-      stroke-width="1.5"
-      fill="none"
-    />
-    <path
-      d="M65 40 L150 40"
-      stroke="currentColor"
-      stroke-width="1.5"
-      fill="none"
-    />
-    <path
-      d="M150 40 L140 34"
-      stroke="currentColor"
-      stroke-width="1.5"
-      fill="none"
-    />
-    <path
-      d="M150 40 L140 46"
-      stroke="currentColor"
-      stroke-width="1.5"
-      fill="none"
-    />
-    <path
-      d="M210 40 L265 40"
-      stroke="currentColor"
-      stroke-width="1.5"
-      fill="none"
-    />
-    <path
-      d="M265 40 L255 34"
-      stroke="currentColor"
-      stroke-width="1.5"
-      fill="none"
-    />
-    <path
-      d="M265 40 L255 46"
-      stroke="currentColor"
-      stroke-width="1.5"
-      fill="none"
-    />
-    <text
-      x="100"
-      y="26"
-      fill="currentColor"
-      text-anchor="middle"
-      font-size="12"
-    >
-      {"70 км/ч"}
-    </text>
-    <text
-      x="240"
-      y="26"
-      fill="currentColor"
-      text-anchor="middle"
-      font-size="12"
-    >
-      {"50 км/ч"}
-    </text>
-    <path
-      d="M65 54 L65 66"
-      stroke="currentColor"
-      stroke-width="1.5"
-      fill="none"
-    />
-    <path
-      d="M210 54 L210 66"
-      stroke="currentColor"
-      stroke-width="1.5"
-      fill="none"
-    />
-    <text
-      x="135"
-      y="79"
-      fill="currentColor"
-      text-anchor="middle"
-      font-size="12"
-    >
-      {"60 км"}
-    </text>
+    <g stroke="currentColor" stroke-opacity=".4" stroke-dasharray="3 4">
+      {[0, 70, 140, 210].map((km) => (
+        <path d={`M${58 + km * 1.2} 24V185`} />
+      ))}
+    </g>
+    {[0, 1, 2, 3].map((t) => (
+      <g transform={`translate(58 ${39 + t * 45})`}>
+        <text x="-32" y="5">
+          {t + " ч"}
+        </text>
+        <path d="M0 0H252" stroke="currentColor" stroke-opacity=".45" />
+        <path
+          d={`M${84 * t} 0H${72 + 60 * t}`}
+          stroke="var(--lc-color-accent-text)"
+          stroke-width="4"
+        />
+        <rect
+          x={65 + 60 * t}
+          y="-7"
+          width="14"
+          height="14"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+        />
+        <circle cx={84 * t} r="4.5" />
+        <text x={36 + 72 * t} y="-13">
+          {60 - 20 * t + " км"}
+        </text>
+      </g>
+    ))}
+    {[0, 70, 140, 210].map((km) => (
+      <text x={58 + km * 1.2} y="207">
+        {km + " км"}
+      </text>
+    ))}
   </svg>
-  <figcaption>За час отставание сокращается на разность скоростей.</figcaption>
+  <figcaption>
+    Круг движется со скоростью 70 км/ч, квадрат — 50 км/ч. Число над каждой
+    парой показывает отставание. В момент встречи круг оказывается внутри
+    квадрата.
+  </figcaption>
 </figure>
 
-За час отставание уменьшается на $70-50=20$ км. Догонка произойдёт через $60:20=3$ ч. При положительном начальном отставании и равных скоростях догонки не будет; при меньшей скорости заднего объекта расстояние увеличится.
+Через час первый находится в $70$ км от своего старта, второй в $60+50=110$ км от той же точки. Между ними $40$ км. За каждый час отставание уменьшается на $70-50=20$ км. Догонка произойдёт через $60:20=3$ ч. При положительном начальном отставании и равных скоростях догонки не будет; при меньшей скорости заднего объекта расстояние увеличится.
 
-Если объекты стартуют в разные моменты, сначала найдите расстояние между ними в тот момент, когда оба начали движение. Формула времени сближения применяется только с этого момента и до встречи.
+Если объекты стартуют в разные моменты, проверьте, не встретились ли они к моменту второго старта. Если встреча впереди, найдите расстояние между ними в момент второго старта. С этого момента учитывайте обе скорости.
 
 ## Движение по участкам и средняя скорость
 
