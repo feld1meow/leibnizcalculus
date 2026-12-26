@@ -26,6 +26,90 @@ import Problem from "~/components/user-components/Problem.astro";
 
 **Межквартильный размах** равен $Q_3-Q_1$. Он показывает ширину центральной части ряда. Здесь это $8-4=4$ и $10-2=8$. Обычный [размах](/theory/elementary/probability_and_statistics/descriptive_statistics/range/) в обоих случаях равен $10$.
 
+<figure>
+  <svg
+    viewBox="0 0 340 152"
+    role="img"
+    aria-label="На общей шкале от 1 до 11 верхний отрезок квартилей идёт от 4 до 8, нижний от 2 до 10. Обе медианы равны 6."
+    fill="currentColor"
+    font-size="15"
+    text-anchor="middle"
+  >
+    <path d="M20 37H320M20 97H320" stroke="currentColor" opacity=".45" />
+    <path
+      d="M110 37H230M50 97H290"
+      stroke="var(--lc-color-accent-text)"
+      stroke-width="7"
+    />
+    <path
+      d="M110 27V47M230 27V47M50 87V107M290 87V107M170 22V52M170 82V112"
+      stroke="currentColor"
+      stroke-width="2"
+    />
+    <circle cx="20" cy="37" r="4.5" />
+    <circle cx="110" cy="37" r="4.5" />
+    <circle cx="140" cy="37" r="4.5" />
+    <circle cx="170" cy="37" r="4.5" />
+    <circle cx="200" cy="37" r="4.5" />
+    <circle cx="230" cy="37" r="4.5" />
+    <circle cx="320" cy="37" r="4.5" />
+    <circle cx="20" cy="97" r="4.5" />
+    <circle cx="50" cy="97" r="4.5" />
+    <circle cx="80" cy="97" r="4.5" />
+    <circle cx="170" cy="97" r="4.5" />
+    <circle cx="260" cy="97" r="4.5" />
+    <circle cx="290" cy="97" r="4.5" />
+    <circle cx="320" cy="97" r="4.5" />
+    <text x="170" y="15">
+      {"8 − 4 = 4"}
+    </text>
+    <text x="170" y="75">
+      {"10 − 2 = 8"}
+    </text>
+    <path
+      d="M20 120H320M20 120v6M50 120v6M80 120v6M110 120v6M140 120v6M170 120v6M200 120v6M230 120v6M260 120v6M290 120v6M320 120v6"
+      stroke="currentColor"
+    />
+    <text x="20" y="145">
+      {"1"}
+    </text>
+    <text x="50" y="145">
+      {"2"}
+    </text>
+    <text x="80" y="145">
+      {"3"}
+    </text>
+    <text x="110" y="145">
+      {"4"}
+    </text>
+    <text x="140" y="145">
+      {"5"}
+    </text>
+    <text x="170" y="145">
+      {"6"}
+    </text>
+    <text x="200" y="145">
+      {"7"}
+    </text>
+    <text x="230" y="145">
+      {"8"}
+    </text>
+    <text x="260" y="145">
+      {"9"}
+    </text>
+    <text x="290" y="145">
+      {"10"}
+    </text>
+    <text x="320" y="145">
+      {"11"}
+    </text>
+  </svg>
+  <figcaption>
+    Точки показывают наблюдения, длинная засечка — медиану. Во втором ряду
+    отрезок от первого квартиля до третьего вдвое длиннее.
+  </figcaption>
+</figure>
+
 Почему разность квартилей неотрицательна? Все числа нижней половины не превосходят $Q_2$, все числа верхней не меньше $Q_2$. Медиана каждой половины лежит между её крайними значениями. Значит,
 
 $$

@@ -7,7 +7,7 @@ lastUpdated: 2026-12-26
 import PracticeLink from "@/components/user-components/PracticeLink.astro";
 import Problem from "~/components/user-components/Problem.astro";
 
-В какие дни библиотеке понадобилось больше всего бланков выдачи? В [таблице](/theory/elementary/probability_and_statistics/data_analysis/tables/) удобно искать точные числа. Чтобы сразу сопоставить пять дней, изобразим числа длинами. Понадобится умение читать шкалу и работать с отношениями.
+В какой день библиотека выдала больше всего книг? В [таблице](/theory/elementary/probability_and_statistics/data_analysis/tables/) удобно искать точные числа. Чтобы сразу сопоставить пять дней, изобразим числа длинами. Понадобится умение читать шкалу и работать с отношениями.
 
 ## Что показывает высота
 
@@ -126,6 +126,72 @@ import Problem from "~/components/user-components/Problem.astro";
 ## Почему основание важно
 
 Пусть выдали $90$ и $100$ книг. Если начать оба столбца с отметки $80$, видимые длины будут относиться как $10:20$. Второй столбец окажется вдвое выше первого, хотя отношение выдач равно $100/90=10/9$. Вычитание одинакового числа сохраняет разность, но здесь меняет отношение. Для сравнения высот верните нулевую линию, а небольшую разницу покажите числовыми подписями.
+
+<figure>
+  <svg
+    viewBox="0 0 340 184"
+    role="img"
+    aria-label="Значения 90 и 100. Слева высоты от нуля относятся как 9 к 10, справа от 80 — как 1 к 2."
+    fill="currentColor"
+    font-size="15"
+    text-anchor="middle"
+  >
+    <text x="88" y="16">
+      {"От нуля"}
+    </text>
+    <text x="258" y="16">
+      {"От отметки 80"}
+    </text>
+    <g fill="var(--lc-color-accent-text)">
+      <rect x="56" y="54" width="36" height="90" />
+      <rect x="110" y="44" width="36" height="100" />
+      <rect x="226" y="94" width="36" height="50" />
+      <rect x="280" y="44" width="36" height="100" />
+    </g>
+    <path d="M40 32V144H158M210 32V144H328" fill="none" stroke="currentColor" />
+    <path
+      d="M40 44H158M40 54H158M40 64H158M210 44H328M210 94H328"
+      stroke="currentColor"
+      opacity=".55"
+      stroke-dasharray="3 3"
+    />
+    <text x="19" y="48">
+      {"100"}
+    </text>
+    <text x="19" y="69">
+      {"80"}
+    </text>
+    <text x="19" y="149">
+      {"0"}
+    </text>
+    <text x="189" y="48">
+      {"100"}
+    </text>
+    <text x="189" y="99">
+      {"90"}
+    </text>
+    <text x="189" y="149">
+      {"80"}
+    </text>
+    <text x="74" y="172">
+      {"90"}
+    </text>
+    <text x="128" y="172">
+      {"100"}
+    </text>
+    <text x="244" y="172">
+      {"90"}
+    </text>
+    <text x="298" y="172">
+      {"100"}
+    </text>
+  </svg>
+  <figcaption>
+    Данные одни и те же. Справа показана только часть шкалы от 80 до 100 книг с
+    пятикратным увеличением по вертикали. Сравните отношения высот внутри каждой
+    пары.
+  </figcaption>
+</figure>
 
 ## Итоги
 
