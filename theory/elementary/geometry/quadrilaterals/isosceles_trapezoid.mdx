@@ -8,7 +8,7 @@ import PracticeLink from "@/components/user-components/PracticeLink.astro";
 import Problem from "~/components/user-components/Problem.astro";
 import Trapezoid from "@/components/theory-components/Trapezoid.astro";
 
-Если короткое основание сдвинуть вдоль его прямой, обе прямые оснований останутся на месте. В каком положении диагонали сравняются? Найдём его с помощью [осевой симметрии](/theory/elementary/geometry/axial_symmetry/line_symmetry/) и треугольника из [предыдущего конспекта](/theory/elementary/geometry/quadrilaterals/trapezoid/).
+Если короткое основание сдвинуть вдоль его прямой, обе прямые оснований останутся на месте. В каком положении диагонали сравняются? Найдём его с помощью [осевой симметрии](/theory/elementary/geometry/axial_symmetry/line_symmetry/) и вспомогательного треугольника из [конспекта о трапеции](/theory/elementary/geometry/quadrilaterals/trapezoid/).
 
 ## Равные стороны и равные углы
 
@@ -59,13 +59,13 @@ import Trapezoid from "@/components/theory-components/Trapezoid.astro";
   </figcaption>
 </figure>
 
-Проведём $CE\parallel AD$, где $E$ лежит на $AB$. Тогда $EC=AD$ и $\angle CEB=\angle DAB$. Поэтому равенство $AD=BC$ равносильно равенству $EC=BC$, а оно — равенству углов при $E$ и $B$ треугольника $EBC$.
+Проведём $CE\parallel AD$, где $E$ лежит на $AB$. Тогда $EC=AD$ и $\angle CEB=\angle DAB$. Поэтому равенство $AD=BC$ равносильно равенству $EC=BC$, а оно — [равенству углов при $E$ и $B$](/theory/elementary/geometry/triangles/isosceles_criterion/) треугольника $EBC$.
 
 Итак, **трапеция равнобедренная тогда и только тогда, когда углы при одном основании равны**. При втором основании они тоже равны как дополнения до $180^\circ$. Углы при большем основании острые, поскольку это углы при основании равнобедренного треугольника. Отсюда следует ещё один признак. Если $\angle A+\angle C=180^\circ$, то из $\angle B+\angle C=180^\circ$ следует $\angle A=\angle B$.
 
 ## Ось симметрии и диагонали
 
-Опустим высоты $DH$ и $CK$. Из остроты углов при $A$ и $B$ обе точки попадают внутрь $AB$. Прямоугольные треугольники $AHD$ и $BKC$ равны по гипотенузе и катету. Так как $HK=CD$, то
+Опустим высоты $DH$ и $CK$. Из остроты углов при $A$ и $B$ обе точки попадают внутрь $AB$. Прямоугольные треугольники $AHD$ и $BKC$ равны [по гипотенузе и катету](/theory/elementary/geometry/right_triangles/congruence_criteria/). Так как $HK=CD$, то
 
 $$
 AH=KB=\frac{AB-CD}{2}.

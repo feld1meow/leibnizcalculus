@@ -8,7 +8,7 @@ import Problem from "~/components/user-components/Problem.astro";
 import PracticeLink from "@/components/user-components/PracticeLink.astro";
 import Circumcenter from "@/components/theory-components/Circumcenter.astro";
 
-У двух треугольников общая сторона $AB$, но третьи вершины лежат по разные стороны от неё. Можно ли по углам узнать, совпадают ли центры описанных окружностей? Перейдём от [построения центра](/theory/elementary/geometry/loci/circumcircle/) к расчёту с помощью вписанного угла и теоремы Пифагора.
+У двух треугольников общая сторона $AB$, но третьи вершины лежат по разные стороны от неё. Можно ли по углам узнать, совпадают ли центры описанных окружностей? Перейдём от [построения центра](/theory/elementary/geometry/loci/circumcircle/) к расчёту с помощью [вписанного угла](/theory/elementary/geometry/circle_angles/inscribed_angles/) и [теоремы Пифагора](/theory/elementary/geometry/pythagorean_theorem/theorem_and_applications/).
 
 ## Как выбрать сторону от хорды
 
@@ -22,18 +22,70 @@ import Circumcenter from "@/components/theory-components/Circumcenter.astro";
 
 ## Радиус по стороне и углу
 
-Обозначим через $\alpha$ меньший из углов $\gamma$ и $180^\circ-\gamma$. Если хорда не диаметр, меньший центральный угол $AOB$ равен $2\alpha$. Перпендикуляр из $O$ в середину $M$ хорды делит его пополам. В прямоугольном треугольнике $AOM$ получаем
+Пока $\gamma\ne90^\circ$. Обозначим через $\alpha$ меньший из углов $\gamma$ и $180^\circ-\gamma$. Тогда [центральный угол](/theory/elementary/geometry/circle_angles/central_angles/) $AOB$ равен $2\alpha$. Перпендикуляр из $O$ в середину $M$ хорды делит его пополам. В прямоугольном треугольнике $AOM$ получаем
 
 $$
 \sin\alpha=\frac{AM}{OA},\qquad
 R=\frac{AB}{2\sin\alpha}.
 $$
 
+<figure>
+  <svg
+    viewBox="0 0 360 266"
+    role="img"
+    aria-label="Угол ACB тупой. Вершина C и центр O по разные стороны от хорды AB. Перпендикуляр OM делит угол AOB пополам."
+  >
+    <g fill="none" stroke="currentColor" stroke-width="2">
+      <circle cx="180" cy="132" r="104" />
+      <path d="M96.8 69.6L180 28L263.2 69.6ZM96.8 69.6L180 132L263.2 69.6" />
+      <path d="M168 69.6V81.6H180" />
+      <path
+        d="M96.8 69.6L180 132V69.6Z"
+        stroke="var(--lc-color-accent-text)"
+        stroke-width="2.5"
+        fill="var(--lc-color-accent-text)"
+        fill-opacity=".1"
+      />
+      <path d="M156 114A30 30 0 0 1 180 102M156.74 39.63A26 26 0 0 0 203.26 39.63" />
+    </g>
+    <g fill="currentColor" text-anchor="middle" font-size="16">
+      <text x="80" y="65">
+        {"A"}
+      </text>
+      <text x="280" y="65">
+        {"B"}
+      </text>
+      <text x="180" y="19">
+        {"C"}
+      </text>
+      <text x="196" y="89">
+        {"M"}
+      </text>
+      <text x="180" y="153">
+        {"O"}
+      </text>
+      <text x="160" y="98">
+        {"α"}
+      </text>
+      <text x="180" y="46">
+        {"γ"}
+      </text>
+      <text x="128" y="115">
+        {"R"}
+      </text>
+    </g>
+  </svg>
+  <figcaption>
+    Если γ тупой, то α = 180° − γ. В прямоугольном треугольнике AOM напротив
+    угла α лежит половина хорды.
+  </figcaption>
+</figure>
+
 Для прямого угла достаточно взять $R=AB/2$. Например, при $AB=10$ см и $\gamma=150^\circ$ надо использовать $\alpha=30^\circ$. Получаем $R=10$ см, как и при $\gamma=30^\circ$. Радиусы совпадают, но при выборе центра важно учесть полуплоскость. Если вершины находятся по разные стороны от $AB$ и углы равны $30^\circ$ и $150^\circ$, оба центра лежат со стороны острого угла на одном расстоянии $\sqrt{10^2-5^2}=5\sqrt3$ см от $M$. Значит, они совпадают.
 
 ## Если известна площадь
 
-Пусть $a=BC$, $b=CA$, $c=AB$, $S$ — площадь треугольника. Высота из $B$ к прямой $CA$ равна $a\sin\alpha$. При тупом угле $C$ основание высоты попадает на продолжение, поэтому в прямоугольном треугольнике возникает именно смежный острый угол. Получаем
+Пусть $a=BC$, $b=CA$, $c=AB$, $S$ — площадь треугольника. При $\gamma\ne90^\circ$ высота из $B$ к прямой $CA$ равна $a\sin\alpha$. При тупом угле $C$ основание высоты попадает на продолжение, поэтому в прямоугольном треугольнике возникает именно смежный острый угол. Получаем
 
 $$
 S=\frac{ab\sin\alpha}{2}=\frac{abc}{4R},
@@ -60,7 +112,7 @@ $$
 
 <Problem number="1" id="e04fe6ab-eb6f-4f3a-ab06-481dc396d030">
 
-Хорда длиной $12$ см видна под углом $45^\circ$. Чему равен радиус?
+Из точки окружности хорда длиной $12$ см видна под углом $45^\circ$. Чему равен радиус?
 
 <Fragment slot="answer">
 
@@ -88,7 +140,7 @@ $$
 
 <Fragment slot="answer">
 
-Числитель $abc$ увеличится в $27$ раз, площадь в $9$ раз. Радиус вырастет втрое.
+Числитель $abc$ увеличится в $27$ раз, [площадь в $9$ раз](/theory/elementary/geometry/figure_areas/similar_areas/). Радиус вырастет втрое.
 
 </Fragment>
 

@@ -8,7 +8,7 @@ import PracticeLink from "@/components/user-components/PracticeLink.astro";
 import Problem from "~/components/user-components/Problem.astro";
 import Trapezoid from "@/components/theory-components/Trapezoid.astro";
 
-Если на двух непараллельных кромках отметить середины, какова ширина детали между отметками? Докажем формулу для любой [трапеции](/theory/elementary/geometry/quadrilaterals/trapezoid/), опираясь только на равенство треугольников и свойства параллелограмма.
+Если на двух непараллельных кромках отметить середины, какова ширина детали между отметками? Докажем формулу для любой [трапеции](/theory/elementary/geometry/quadrilaterals/trapezoid/), опираясь только на равенство треугольников и [свойства параллелограмма](/theory/elementary/geometry/quadrilaterals/parallelogram/).
 
 ## Середины боковых сторон
 
@@ -81,7 +81,7 @@ $$
   </figcaption>
 </figure>
 
-**Шаг 1.** Через $D$ проведём параллель $AC$ до пересечения с построенной прямой в $F$. В параллелограмме $DFXC$ имеем $FX=CD$ и $DF=XC$. Треугольники $DMF$ и $AMX$ равны по стороне $DM=MA$ и двум прилежащим углам. Углы при $M$ вертикальные, а углы при $D$ и $A$ накрест лежащие. Значит, $FM=MX$ и $AX=DF=XC$. Тем самым $MX=CD/2$, а $X$ — середина диагонали.
+**Шаг 1.** Через $D$ проведём параллель $AC$ до пересечения с построенной прямой в $F$. В параллелограмме $DFXC$ имеем $FX=CD$ и $DF=XC$. Треугольники $DMF$ и $AMX$ равны [по стороне и двум прилежащим углам](/theory/elementary/geometry/triangles/second_congruence_criterion/). По построению $DM=MA$. Углы при $M$ вертикальные, а углы при $D$ и $A$ накрест лежащие. Значит, $FM=MX$ и $AX=DF=XC$. Тем самым $MX=CD/2$, а $X$ — середина диагонали.
 
 **Шаг 2.** Через $B$ проведём параллель $AC$ до пересечения с той же прямой в $G$. В параллелограмме $ABGX$ получаем $XG=AB$ и $BG=AX=XC$. Треугольники $BGN'$ и $CXN'$ равны по стороне и двум прилежащим углам при параллельных $BG$ и $CX$. Отсюда $BN'=CN'$ и $GN'=XN'$. Итак, $N'=N$ и $XN=AB/2$.
 
