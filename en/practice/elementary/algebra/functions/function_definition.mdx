@@ -1,0 +1,219 @@
+---
+title: "Functional relationships and the concept of a function"
+description: "Advanced problems with solutions on functional relationships and the concept of a function."
+lastUpdated: 2026-12-24
+---
+
+import Problem from "~/components/user-components/Problem.astro";
+
+Theory: [Functional relationships and the concept of a function](/theory/elementary/algebra/functions/function_definition/)
+
+[Problems 1–30 with worked solutions are available in Russian](?lc-locale=ru). The advanced problems below continue the same numbering.
+
+## Inverse and composite functions
+
+<Problem number="31" id="c3d0fd4d-7001-41b8-b6b4-1d4dab8cd588" difficulty="easy">
+
+Prove that $f(x) = x^2 - 4x + 1$ is invertible on $[2;\, +\infty)$. Find its inverse, the domain of the inverse, and its range.
+
+<Fragment slot="answer">
+
+$f^{-1}(x) = 2 + \sqrt{x + 3}$, $D(f^{-1}) = [-3;\, +\infty)$, $E(f^{-1}) = [2;\, +\infty)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="32" id="503f4ec7-3f3e-461a-9f75-c8ef57a3d88f" difficulty="easy">
+
+Let $f(x) = \sqrt{x - 1}$ and $g(x) = 4 - x^2$. Find the domain of $f(g(x))$.
+
+<Fragment slot="answer">
+
+$[-\sqrt{3};\, \sqrt{3}]$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="33" id="8f1672fa-be2d-4900-9020-da77336fe1b1" difficulty="medium">
+
+Let $f(x) = \dfrac{x - 1}{x + 1}$. Find $\underbrace{f(f(\ldots f}_{2026}(x)\ldots))$.
+
+<Fragment slot="answer">
+
+$-\dfrac{1}{x}$ for $x \notin \{-1;\, 0;\, 1\}$. Verify that $f(f(x)) = -\dfrac{1}{x}$ and that applying $f$ four times returns $x$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="34" id="8e113f0c-c85b-4dbc-b7f6-50076e201ee3" difficulty="medium">
+
+Let $f(x) = x^2 - 2x$. Solve $f(f(x)) = 3$.
+
+<Fragment slot="answer">
+
+$-1$; $1$; $3$. First find $t = f(x)$ from $t^2 - 2t = 3$: $t = 3$ or $t = -1$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="35" id="48983435-0805-49db-83b8-e6ba86f9b879" difficulty="hard">
+
+Solve the equation $x^3 + 1 = 2\sqrt[3]{2x - 1}$.
+
+<Fragment slot="answer">
+
+$1$; $\dfrac{-1 \pm \sqrt{5}}{2}$. The functions $f(x) = \dfrac{x^3 + 1}{2}$ and $f^{-1}(x) = \sqrt[3]{2x - 1}$ are increasing and inverse to each other. For an increasing function, $f(x) = f^{-1}(x)$ is equivalent to $f(x) = x$, that is, $x^3 - 2x + 1 = 0$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="36" id="244c3d40-89ff-46bc-a9c3-09d8d9daeeef" difficulty="hard">
+
+a) Is there a function $f\colon \mathbb{R} \to \mathbb{R}$ such that $f(f(x)) = -x$ for every $x$?
+
+b) Prove that such a function cannot be monotone.
+
+<Fragment slot="answer">
+
+a) Yes. Set $f(0) = 0$. For an integer $n \geqslant 0$ and $x \in (2n;\, 2n + 1]$, set $f(x) = x + 1$; for $x \in (2n + 1;\, 2n + 2]$, set $f(x) = 1 - x$; and for $x < 0$, set $f(x) = -f(-x)$. To check, the half-open interval $(2n;\, 2n + 1]$ maps to $(2n + 1;\, 2n + 2]$, which in turn maps to $[-2n - 1;\, -2n)$, and so on.
+
+b) If $f$ is monotone, meaning nondecreasing or nonincreasing, then $f(f(x))$ is nondecreasing in either case, but $-x$ is decreasing.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="37" id="d23ce62b-6cfd-4f43-80fe-b9bbe123373d" difficulty="hard">
+
+The function $f\colon \mathbb{R} \to \mathbb{R}$ satisfies $f(f(x)) = x^2 - x + 1$ for every $x$. Find $f(1)$.
+
+<Fragment slot="answer">
+
+$f(1) = 1$. Let $f(1) = a$. Then $f(a) = f(f(1)) = 1$ and $f(1) = f(f(a)) = a^2 - a + 1$, so $a^2 - 2a + 1 = 0$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="38" id="8553b828-2712-4c59-a1e0-8231ce4a2365" difficulty="hard">
+
+The increasing function $f\colon \mathbb{N} \to \mathbb{N}$ satisfies $f(f(n)) = 3n$ for every $n$. Find $f(5)$ and $f(2026)$.
+
+<Fragment slot="answer">
+
+$f(5) = 8$, $f(2026) = 3891$. The condition gives $f(1) = 2$, $f(2) = 3$, and $f(3) = 6$. By induction, $3^k \leqslant n \leqslant 2 \cdot 3^k$ gives $f(n) = n + 3^k$, and $2 \cdot 3^k \leqslant n \leqslant 3^{k+1}$ gives $f(n) = 3n - 3^{k+1}$.
+
+</Fragment>
+
+</Problem>
+
+## Functional equations
+
+<Problem number="39" id="4fa8c321-a895-4d9c-9345-d1931e99d210" difficulty="easy">
+
+Find the function $f$ if $f(x + 1) = x^2 - 3x + 2$ holds for every $x$.
+
+<Fragment slot="answer">
+
+$f(x) = x^2 - 5x + 6$. Substitute $x - 1$ for $x$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="40" id="adc147ed-2335-4d10-a9a4-945521ffeb39" difficulty="medium">
+
+Find all functions $f$ defined for $x \neq 0$ that satisfy the following for all $x \neq 0$:
+
+$$
+f(x) + 2f\left(\frac{1}{x}\right) = 3x.
+$$
+
+<Fragment slot="answer">
+
+$f(x) = \dfrac{2}{x} - x$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="41" id="a02e162a-75e5-4634-90d1-226db8337e74" difficulty="medium">
+
+Find all functions $f\colon \mathbb{R} \to \mathbb{R}$ that satisfy the following for all $x$:
+
+$$
+f(x) + x f(-x) = x + 1.
+$$
+
+<Fragment slot="answer">
+
+$f(x) = 1$. Replace $x$ with $-x$ and solve the resulting system of two equations for $f(x)$ and $f(-x)$ to obtain $(1 + x^2)\,f(x) = 1 + x^2$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="42" id="e3b08fe9-44a6-413c-bd3f-e3724253db47" difficulty="hard">
+
+Find all functions $f\colon \mathbb{R} \to \mathbb{R}$ that satisfy the following for all $x$ and $y$:
+
+$$
+f(x)\,f(y) - f(xy) = x + y.
+$$
+
+<Fragment slot="answer">
+
+$f(x) = x + 1$. Setting $x = y = 0$ gives $f(0) \in \{0;\, 1\}$. If $f(0) = 0$, then setting $y = 0$ yields $0 = x$ for every $x$, a contradiction. Hence $f(0) = 1$, and substituting $y = 0$ gives $f(x) = x + 1$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="43" id="c54d8c53-fdf2-43e2-9194-537ef71c5f95" difficulty="hard">
+
+Find all functions $f\colon \mathbb{R} \to \mathbb{R}$ that satisfy the following for all $x$ and $y$:
+
+a) $f(x + y) + f(x - y) = 2x^2 + 2y^2$;
+
+b) $f(x + y) + f(x - y) = 2x^2$.
+
+<Fragment slot="answer">
+
+a) $f(x) = x^2$; b) there are no such functions. Setting $y = 0$ gives $f(x) = x^2$ in both cases, but in the second case substitution yields $2x^2 + 2y^2 = 2x^2$ for all $y$, a contradiction.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="44" id="a358c78b-9517-460f-8ce9-3e37809d4a51" difficulty="hard">
+
+Prove that no injective function $f\colon \mathbb{R} \to \mathbb{R}$ satisfies the inequality $f(x^2) - f(x)^2 \geqslant \dfrac{1}{4}$ for every $x$.
+
+<Fragment slot="answer">
+
+Taking the inputs $x = 0$ and $x = 1$ gives $f(t) - f(t)^2 \geqslant \dfrac{1}{4}$, that is, $\left(f(t) - \dfrac{1}{2}\right)^2 \leqslant 0$. Hence $f(0) = f(1) = \dfrac{1}{2}$, a contradiction.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="45" id="20bcca10-5ec3-4efc-aab8-efa2807683d5" difficulty="hard">
+
+Find all functions $f$ defined for $x \neq 0$ and $x \neq 1$ that satisfy
+
+$$
+f(x) + f\left(\frac{x - 1}{x}\right) = 1 + x.
+$$
+
+<Fragment slot="answer">
+
+$f(x) = \dfrac{x^3 - x^2 - 1}{2x(x - 1)}$. The map $x \mapsto \dfrac{x - 1}{x}$ returns to $x$ after three steps: $x \to \dfrac{x - 1}{x} \to \dfrac{1}{1 - x} \to x$. Write the equation at the three points of the cycle and solve the resulting system.
+
+</Fragment>
+
+</Problem>

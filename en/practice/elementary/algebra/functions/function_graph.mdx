@@ -1,0 +1,135 @@
+---
+title: "The graph of a function"
+description: "Advanced problems with solutions on the graph of a function."
+lastUpdated: 2026-12-24
+---
+
+import Problem from "~/components/user-components/Problem.astro";
+
+Theory: [The graph of a function](/theory/elementary/algebra/functions/function_graph/)
+
+[Problems 1–30 with worked solutions are available in Russian](?lc-locale=ru). The advanced problems below continue the same numbering.
+
+## Parity and periodicity
+
+<Problem number="31" id="068de247-b204-452c-8b80-09782c6ef3f3" difficulty="easy">
+
+The function $f$ is defined on $\mathbb{R}$, is odd and periodic with period $4$, and satisfies $f(x) = x(2 - x)$ for $x \in [0;\, 2]$. Find $f(2026{,}5)$ and the number of zeros of the function on $[-10;\, 10]$.
+
+<Fragment slot="answer">
+
+$f(2026{,}5) = -\dfrac{3}{4}$; there are $11$ zeros, namely all the even integers in the interval.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="32" id="dc2eca91-a3bb-4bc1-a07d-8cbb2471c9ea" difficulty="easy">
+
+Determine whether each function is even, odd, or neither:
+
+a) $f(x) = |x + 2| + |x - 2|$;
+
+b) $f(x) = |x + 1| - |x - 1|$;
+
+c) $f(x) = \sqrt{x + 1} + \sqrt{1 - x} + x$.
+
+<Fragment slot="answer">
+
+a) Even; b) odd; c) neither even nor odd: $f(1) = \sqrt{2} + 1$, whereas $f(-1) = \sqrt{2} - 1$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="33" id="f279e6cc-7ab3-4138-b444-0155b4d5b1e1" difficulty="easy">
+
+The function $f$ is periodic with period $3$, and $f(x) = x^2$ for $x \in [-1;\, 2)$. Find $f(10)$ and $f(-7{,}5)$.
+
+<Fragment slot="answer">
+
+$f(10) = 1$, $f(-7{,}5) = \dfrac{9}{4}$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="34" id="fce21cdc-7a3d-4171-8ccc-8ca468fc08d2" difficulty="medium">
+
+The function $f$ is defined on $\mathbb{R}$ and for every $x$ satisfies $f(x + 1) = \dfrac{1}{1 - f(x)}$ (all expressions are defined). Prove that $f$ is periodic, and give one of its periods.
+
+<Fragment slot="answer">
+
+A period is $3$: $f(x + 2) = \dfrac{f(x) - 1}{f(x)}$ and $f(x + 3) = f(x)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="35" id="a03d1b71-4302-4a5e-94e6-c93c7cd98c13" difficulty="hard">
+
+The function $f$ is defined on $\mathbb{R}$, and for some $a > 0$ the following identity holds for every $x$:
+
+$$
+f(x + a) = \frac{1}{2} + \sqrt{f(x) - f(x)^2}.
+$$
+
+Prove that $f$ is periodic.
+
+<Fragment slot="answer">
+
+A period is $2a$. Set $g(x) = f(x) - \dfrac{1}{2}$. Then $f(x) - f(x)^2 = \dfrac{1}{4} - g(x)^2$ and $g(x + a) = \sqrt{\dfrac{1}{4} - g(x)^2}$. It follows that $g \geqslant 0$ everywhere, since every $x$ can be written as $(x - a) + a$. Apply the identity twice to obtain $g(x + 2a) = \sqrt{g(x)^2} = |g(x)| = g(x)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="36" id="8a9f1de3-5849-4194-8a1a-64981b6f9739" difficulty="hard">
+
+Prove that every function $f$ defined on $\mathbb{R}$ can be written uniquely as the sum of an even function and an odd function.
+
+<Fragment slot="answer">
+
+The functions $g(x) = \dfrac{f(x) + f(-x)}{2}$ and $h(x) = \dfrac{f(x) - f(-x)}{2}$ work. If $g_1 + h_1 = g_2 + h_2$, then $g_1 - g_2 = h_2 - h_1$ is both even and odd, so it must be zero.
+
+</Fragment>
+
+</Problem>
+
+## Graphs and function analysis
+
+<Problem number="37" id="fef8bebd-4cd0-43ec-bd1c-868c48fea94a" difficulty="medium">
+
+For which values of the parameter $a$ does $x|x - 2| = a$ have exactly two roots?
+
+<Fragment slot="answer">$a \in \{0;\, 1\}$.</Fragment>
+
+</Problem>
+
+<Problem number="38" id="5f2bab6b-9fa2-4b74-88bb-4e4af69952e9" difficulty="medium">
+
+Find the maximum and minimum values of $f(x) = x^2 - 4|x| + 3$ on $[-1;\, 3]$.
+
+<Fragment slot="answer">
+
+The maximum is $3$ at $x = 0$, and the minimum is $-1$ at $x = 2$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="39" id="f826b6cd-b8e0-4735-afc8-4a7791d836d2" difficulty="medium">
+
+How many roots does $x^2 - 4|x| + 3 = a$ have for each value of the parameter $a$?
+
+<Fragment slot="answer">
+
+- for $a < -1$, none;
+- for $a = -1$, $2$;
+- for $-1 < a < 3$, $4$;
+- for $a = 3$, $3$;
+- for $a > 3$, $2$.
+
+</Fragment>
+
+</Problem>
