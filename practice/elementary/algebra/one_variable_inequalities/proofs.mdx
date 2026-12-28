@@ -1,0 +1,369 @@
+---
+title: "Доказательство неравенств"
+description: "30 задач на доказательство оценок, подбор квадратов, равенство и наилучшие константы."
+lastUpdated: 2026-12-28
+---
+
+import Problem from "~/components/user-components/Problem.astro";
+
+Теория: [Доказательство неравенств](/theory/elementary/algebra/one_variable_inequalities/proofs/)
+
+<Problem number="1" id="502afbda-7e54-481e-8e42-f9c05b7fa051" difficulty="easy">
+
+Докажите $5x^2+4\gt 8x$ и объясните, почему строгий знак сохраняется даже при $x=1$.
+
+<Fragment slot="answer">
+
+Разность равна $(2x-2)^2+x^2$. Для нуля понадобились бы сразу $x=1$ и $x=0$. При единице второй квадрат положителен.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="2" id="f9c1cfbb-b0c9-4728-8772-8b104078a383" difficulty="easy">
+
+При $a,b\gt 0$ докажите $a/b+b/a\ge2$.
+
+<Fragment slot="answer">
+
+Приведя разность с двойкой к знаменателю $ab$, получаем $(a-b)^2/(ab)\ge0$. Равенство при $a=b$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="3" id="e0cf36cf-9aad-4884-b9a0-355936d307c4" difficulty="easy">
+
+Докажите $|a+b|\le|a|+|b|$ и укажите условие равенства.
+
+<Fragment slot="answer">
+
+Обе части неотрицательны. Разность квадратов правой и левой частей равна $2(|ab|-ab)\ge0$. Она нулевая при $ab\ge0$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="4" id="639440ab-bec1-4231-bb14-00b7b6722707" difficulty="easy">
+
+При $0\le t\le1$ обоснуйте $t^3\le t^2\le t$. Когда все три числа совпадают?
+
+<Fragment slot="answer">
+
+Умножаем $t\le1$ сначала на $t$, затем на $t^2$. Равенство $t^2=t$ требует $t=0$ или $1$, оба подходят.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="5" id="be6c5a8b-eefd-40ca-9de4-dcda709a1233" difficulty="easy">
+
+У прямоугольника площадь $18$. Докажите, что сумма одной стороны и удвоенной другой не меньше $12$.
+
+<Fragment slot="answer">
+
+У $a$ и $2b$ произведение $36$. Их сумма не меньше $2\sqrt{36}=12$ с равенством при $a=2b$, то есть $a=6,b=3$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="6" id="8f563f08-52c2-4af2-858d-861271f50cfa" difficulty="easy">
+
+Из $x^4+1\ge2x^2$ сделали вывод $x^4+1\ge2x$ при $x\ge0$. Найдите пропуск и проверьте вывод.
+
+<Fragment slot="answer">
+
+Для перехода нужно $x^2\ge x$, что неверно между нулём и единицей. При $x=1/2$ вывод ещё верен, но при $x=0{,}8$ имеем $1{,}4096\lt 1{,}6$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="7" id="4c9c5ba3-5b74-4461-bf2b-d881af58338e" difficulty="easy">
+
+При $a\gt b\gt 0$ докажите $\sqrt a-\sqrt b\lt \sqrt{a-b}$.
+
+<Fragment slot="answer">
+
+Квадрат левой части равен $a-b-2\sqrt b(\sqrt a-\sqrt b)\lt a-b$. Обе стороны положительны.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="8" id="12be5ea2-ef4d-4ae9-b670-122538b588df" difficulty="easy">
+
+Докажите, что из $u+v=6$ следует $u^2+v^2\ge18$.
+
+<Fragment slot="answer">
+
+Удвоенная сумма квадратов равна $(u+v)^2+(u-v)^2\ge36$. Равенство при $u=v=3$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="9" id="ca7de892-2a2d-4edb-a240-9b22807354b3" difficulty="easy">
+
+При $x\ge1$ сравните $x^3+1$ и $x^2+x$.
+
+<Fragment slot="answer">
+
+Разность $(x-1)^2(x+1)$ неотрицательна. Первое число больше при $x\gt 1$, при единице равны.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="10" id="ead731a1-d338-431f-955c-629191fa7581" difficulty="easy">
+
+Можно ли усилить $x^2+6x+11\ge1$, заменив единицу целым числом побольше?
+
+<Fragment slot="answer">
+
+Выражение равно $(x+3)^2+2$. Подходит $2$, а при $x=-3$ никакое большее число не годится.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="11" id="b4334c18-0866-425a-8fe6-79734f899d22" difficulty="medium">
+
+Докажите $a^2+b^2+c^2\ge ab+bc+ca+3$ для попарно различных целых чисел. Когда оценка точна?
+
+<Fragment slot="answer">
+
+Удвоенная разность суммы квадратов и суммы произведений равна $(a-b)^2+(b-c)^2+(c-a)^2$. Два расстояния хотя бы единица, крайние числа отстоят хотя бы на два. Получаем $1+1+4=6$. Равенство для трёх последовательных целых в любом порядке.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="12" id="7a1273dc-202b-4a7c-8ff2-7c5883550bda" difficulty="medium">
+
+Для $a,b\gt 0$ докажите $1/a+1/b\ge4/(a+b)$.
+
+<Fragment slot="answer">
+
+После умножения на $ab(a+b)\gt 0$ требуется $(a+b)^2\ge4ab$. Разность $(a-b)^2$, равенство при $a=b$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="13" id="50184b1c-0a24-4434-9ad2-95c9666587ad" difficulty="medium">
+
+При $x+y=9$ и $x\le y$ найдите минимум $x^2+2y^2$. Почему одной оценки через квадрат недостаточно?
+
+<Fragment slot="answer">
+
+После подстановки имеем $3(y-3)^2+54$. Нуль квадрата запрещён, поскольку $y\ge9/2$. Ближайшее к трём значение $9/2$ даёт минимум $243/4$ при $x=y$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="14" id="70a3d423-11ca-479e-9c00-d6bc2affd4c8" difficulty="medium">
+
+При $a,b\ge0$ докажите $\sqrt{a+b}\ge(\sqrt a+\sqrt b)/\sqrt2$ двумя сравнениями квадратов.
+
+<Fragment slot="answer">
+
+После первого возведения в квадрат требуется $a+b\ge2\sqrt{ab}$. Обе стороны неотрицательны, а после второго остаётся $(a-b)^2\ge0$. Равенство при $a=b$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="15" id="cadcf084-6d50-4e0b-9c07-d47f48deb606" difficulty="medium">
+
+Установите наименьшее $k$, при котором $(a+2b)^2\le k(a^2+b^2)$ для любых действительных $a,b$.
+
+<Fragment slot="answer">
+
+При $(1;2)$ нужно $k\ge5$. Для пяти разность правой и левой частей равна $(2a-b)^2$, так что $5$ достаточно.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="16" id="de617f1d-1d51-4fa6-a188-29b2fb772b94" difficulty="medium">
+
+Докажите $x^4+4\ge4x$ и выясните, возможно ли равенство.
+
+<Fragment slot="answer">
+
+Имеем $x^4+4-4x=(x^2-1)^2+2(x-1)^2+1$. Разность не меньше единицы, равенство невозможно.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="17" id="1b25fa6c-e820-4363-ad77-d40e5c6997fa" difficulty="medium">
+
+При $x,y\gt 0$ и $xy=1$ докажите $(1+x)(1+y)\ge4$ и оцените $(1+x^2)(1+y^2)$ снизу при $x+y\ge3$.
+
+<Fragment slot="answer">
+
+Первое произведение равно $2+x+y\ge4$. Второе равно $(x+y)^2\ge9$. Граница $9$ достигается на корнях $t^2-3t+1=0$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="18" id="44452d57-51fb-4c55-b97d-838c236fe2b8" difficulty="medium">
+
+Докажите, что из $a^2+b^2\lt 1$ следует $|a+b|\lt \sqrt2$. Верно ли обратное?
+
+<Fragment slot="answer">
+
+Имеем $(a+b)^2=2(a^2+b^2)-(a-b)^2\lt 2$. Обратное неверно при $a=2,b=-2$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="19" id="c1952dc3-2566-4e7e-ac85-7d2e6a678b07" difficulty="medium">
+
+Найдите наибольшее целое $m$, при котором $n^2-5n+8\ge m$ для любого целого $n$.
+
+<Fragment slot="answer">
+
+Выражение равно $(n-2)(n-3)+2$. Между соседними целыми нет целого, поэтому произведение неотрицательно. При $n=2$ достигается $m=2$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="20" id="f943bbb9-242b-4ac7-b0a2-de8b7e726d0b" difficulty="medium">
+
+Положительные $a,b,c$ таковы, что $a/b+b/c+c/a=3$. Докажите, что все они равны, если дополнительно $b^2=ac$.
+
+<Fragment slot="answer">
+
+Два первых отношения равны одному числу $t\gt 0$, третье равно $1/t^2$. Тогда $0=2t+1/t^2-3=(t-1)^2(2t+1)/t^2$. Остаётся $t=1$, то есть $a=b=c$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="21" id="63789aaf-6559-4e3c-b019-24e0af3b192c" difficulty="hard">
+
+Для $a,b,c\gt 0$ докажите $(a+b+c)(1/a+1/b+1/c)\ge9$. Когда достигается граница?
+
+<Fragment slot="answer">
+
+При раскрытии скобок три единицы и три пары $u/v+v/u\ge2$. Итого не меньше девяти. Все три разности $(u-v)^2/(uv)$ нулевые только при $a=b=c$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="22" id="7735bae5-bb3d-4378-ae20-85aecf553e7b" difficulty="hard">
+
+Докажите $a^4+b^4+c^4\ge abc(a+b+c)$ для любых действительных чисел.
+
+<Fragment slot="answer">
+
+Сумма четвёртых степеней не меньше $a^2b^2+b^2c^2+c^2a^2$ по сумме квадратов разностей $a^2,b^2,c^2$. Ту же оценку применяем к $ab,bc,ca$. Получаем $ab\cdot bc+bc\cdot ca+ca\cdot ab=abc(a+b+c)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="23" id="b5a0016f-c4cf-4db5-96da-94cf49491e43" difficulty="hard">
+
+При $x,y,z\ge0$ и $x+y+z=1$ найдите максимум $xy+yz+2xz$.
+
+<Fragment slot="answer">
+
+Положим $s=x+z$. Тогда $xy+yz+2xz\le s(1-s)+s^2/2=1/2-(1-s)^2/2$. Ответ $1/2$ при $x=z=1/2,y=0$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="24" id="7d1fa331-3bbc-4f49-babf-173f82915d25" difficulty="hard">
+
+Докажите, что $a^2+b^2+c^2\ge2$ при $a+b+c=0$ и $a-b=2$, и оцените потерю при $c\ne0$.
+
+<Fragment slot="answer">
+
+Из условий $a=1-c/2$, $b=-1-c/2$. Сумма квадратов равна $2+3c^2/2$, так что точное превышение равно $3c^2/2$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="25" id="06990c21-5f46-4e5b-b118-cab9a4baa586" difficulty="hard">
+
+При $a,b\gt 0$ найдите минимум $(a+b)(4/a+9/b)$ и все пары, дающие его.
+
+<Fragment slot="answer">
+
+Раскрытие даёт $13+4b/a+9a/b$. Произведение двух последних членов $36$, поэтому минимум $25$ при $4b/a=9a/b$, то есть $b=3a/2$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="26" id="38734c45-6b66-4b24-90ac-bdd8f056c5c6" difficulty="hard">
+
+Докажите $\sqrt{x^2+1}+\sqrt{(4-x)^2+9}\ge4\sqrt2$ и установите единственность равенства.
+
+<Fragment slot="answer">
+
+Это длина ломаной из $(0;0)$ через $(x;1)$ в $(4;4)$. Она не короче отрезка между концами, а равна ему только на прямой $y=x$ между концами. Требуется $x=1$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="27" id="ebedc450-e1c7-4123-8bd4-b8d0deed4132" difficulty="hard">
+
+При $0\lt x,y\lt 1$ докажите, что хотя бы одна из величин $x(1-y)$ и $y(1-x)$ не больше $1/4$. Можно ли заменить $1/4$ на меньшее число?
+
+<Fragment slot="answer">
+
+Если $x\le y$, то $x(1-y)\le x(1-x)=1/4-(x-1/2)^2$. При $y\lt x$ меняем роли. В точке $x=y=1/2$ обе величины равны $1/4$, так что уменьшить границу нельзя.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="28" id="9c2c254c-9dcd-447a-aee1-816b70061e03" difficulty="hard">
+
+При $x,y,z\ge0$, $x+y+z=3$ докажите $4xyz+(z-1)^2\le4$. Найдите наибольший допустимый коэффициент перед квадратом.
+
+<Fragment slot="answer">
+
+Имеем $4xyz\le z(3-z)^2$. Разность $4-z(3-z)^2=(z-1)^2(4-z)$ не меньше $(z-1)^2$ при $z\le3$. В точке $(0;0;3)$ квадрат равен четырём, поэтому коэффициент больше единицы невозможен.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="29" id="866c679f-ea3e-4198-a369-4e212eca184c" difficulty="hard">
+
+Для действительных $x,y$ найдите наибольшее значение $(x+2y)^2$ при $x^2+xy+y^2=7$ и все пары, где оно достигается.
+
+<Fragment slot="answer">
+
+Учетверённое условие даёт $(x+2y)^2+3x^2=28$. Граница $28$ возможна лишь при $x=0$, откуда $y=\pm\sqrt7$. Обе пары подходят.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="30" id="495cf6b7-f897-4b0a-b544-1c1fc3c64955" difficulty="hard">
+
+Четыре действительных числа имеют сумму ноль и сумму квадратов $12$. Докажите, что каждое не превосходит трёх по модулю. Опишите все наборы, достигающие границы.
+
+<Fragment slot="answer">
+
+Выберем число $a$. Для остальных $b,c,d$ разность $3(b^2+c^2+d^2)-(b+c+d)^2$ равна сумме трёх квадратов попарных разностей. Значит, $a^2\le3(12-a^2)$, откуда $|a|\le3$. Равенство требует $b=c=d=-a/3$. Получаем перестановки $(3,-1,-1,-1)$ и противоположного набора.
+
+</Fragment>
+
+</Problem>

@@ -1,0 +1,369 @@
+---
+title: "Простейшие неравенства с параметром"
+description: "30 задач на смену знака коэффициента, движение корней и число решений при разных значениях параметра."
+lastUpdated: 2026-12-28
+---
+
+import Problem from "~/components/user-components/Problem.astro";
+
+Теория: [Простейшие неравенства с параметром](/theory/elementary/algebra/one_variable_inequalities/parameters/)
+
+<Problem number="1" id="73b09b89-ca91-4515-a62b-7e77b2ac62e3" difficulty="easy">
+
+Решите $(a+1)x\gt 3$ для каждого действительного $a$.
+
+<Fragment slot="answer">
+
+При $a\gt -1$ имеем $x\gt 3/(a+1)$, при $a\lt -1$ имеем $x\lt 3/(a+1)$. При $a=-1$ сравнение $0\gt 3$ ложно.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="2" id="f6a52da3-b6fc-4e70-ba84-4779ce7a4a61" difficulty="easy">
+
+Когда $x=2$ удовлетворяет $ax-1\le a+4$, а $x=0$ нет?
+
+<Fragment slot="answer">
+
+Нужно $2a-1\le a+4$ и $-1\gt a+4$. Получаем $a\le5$ и $a\lt -5$. Ответ $a\lt -5$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="3" id="65e63f1d-42fc-4459-b19a-8f5c8d2948c9" difficulty="easy">
+
+При каких $a$ неравенство $(a-4)x\ge a-4$ задаёт левый луч?
+
+<Fragment slot="answer">
+
+Перенос даёт $(a-4)(x-1)\ge0$. Левый луч $x\le1$ возникает только при $a\lt 4$. При равенстве подходит вся прямая.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="4" id="b5e2e65c-09c2-4dfe-8fff-33cfb437ec2f" difficulty="easy">
+
+Определите $a$, при котором $3x+a\lt 7$ равносильно $x\lt -1$.
+
+<Fragment slot="answer">
+
+Оба луча открыты и направлены влево. Приравниваем границы $(7-a)/3=-1$, получаем $a=10$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="5" id="963a4b03-5155-4d56-b210-7fb898530b94" difficulty="easy">
+
+Для каких $a$ отрезок $[a;a+4]$ содержит $0$ и не содержит $3$?
+
+<Fragment slot="answer">
+
+Нужно $-4\le a\le0$. При этом тройка может лежать только правее отрезка, требуется $a+4\lt 3$. Ответ $[-4;-1)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="6" id="9236402f-ed47-433c-8fdf-e4a55a6c4be0" difficulty="easy">
+
+При каких $a$ существует отрицательное решение $x^2\le a$?
+
+<Fragment slot="answer">
+
+У отрицательного числа квадрат строго положителен. При $a\gt 0$ годится $-\sqrt a$, иначе решений требуемого знака нет.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="7" id="ed07bebc-03a3-43c7-8fdc-753a5c77385d" difficulty="easy">
+
+Решите $a^2x\le a$ с учётом нулевого значения параметра.
+
+<Fragment slot="answer">
+
+При $a\ne0$ делим на положительный квадрат и получаем $x\le1/a$. При $a=0$ все $x$ подходят.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="8" id="8224760a-2e24-4f2e-961b-fc741858d731" difficulty="easy">
+
+Когда система $x\ge2a$, $x\le a+3$ имеет единственное решение?
+
+<Fragment slot="answer">
+
+Границы должны совпасть. Из $2a=a+3$ получаем $a=3$, единственное решение $x=6$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="9" id="f4499316-ac02-4793-9007-41de30ad6975" difficulty="easy">
+
+Для каких $a$ длина интервала решений $(x-a)(x+1)\lt 0$ равна пяти?
+
+<Fragment slot="answer">
+
+Расстояние между корнями $|a+1|=5$. Оба порядка возможны, $a=4$ или $a=-6$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="10" id="47947203-f077-4e73-8703-027eea1ed027" difficulty="easy">
+
+Когда $1/(x-a)\gt 0$ для всех $x\ge2$?
+
+<Fragment slot="answer">
+
+Нужно $x\gt a$ для каждого такого $x$. Проверяем наименьшее значение $2$, получаем $a\lt 2$. При $a=2$ дробь там не существует.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="11" id="bfb4d60f-b26a-4e5f-991c-6b54fea3be2f" difficulty="medium">
+
+Решите $(a^2-1)x\lt a-1$ при всех $a$.
+
+<Fragment slot="answer">
+
+При $|a|\gt 1$ получаем $x\lt 1/(a+1)$, при $|a|\lt 1$ получаем $x\gt 1/(a+1)$. Для $a=1$ и $a=-1$ имеем соответственно $0\lt 0$ и $0\lt -2$, решений нет.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="12" id="ea7189b2-f41b-4050-8290-ecaa8ebfbd25" difficulty="medium">
+
+Когда $x^2-2ax+4\gt 0$ при каждом действительном $x$?
+
+<Fragment slot="answer">
+
+Минимум $(x-a)^2+4-a^2$ при $x=a$ должен быть положителен. Нужно $a^2\lt 4$, то есть $-2\lt a\lt 2$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="13" id="b5eddb56-86f0-4a74-9735-7dc400096421" difficulty="medium">
+
+Найдите $a$, при которых множество решений $|x-a|\le2$ содержит $[1;4]$.
+
+<Fragment slot="answer">
+
+Левый конец $a-2\le1$, правый $a+2\ge4$. Этих условий достаточно, ответ $2\le a\le3$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="14" id="7ff1cc3d-7989-4a90-829a-b612c6f2ff68" difficulty="medium">
+
+Для каких $a$ решение системы $x\gt a$, $x\le3-a$ содержит ровно одно целое число при целом $a$?
+
+<Fragment slot="answer">
+
+Число целых равно $3-2a$ при $a\lt 3-a$, иначе нулю. Из $3-2a=1$ получаем $a=1$ с единственным целым $2$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="15" id="4cc50689-b2c1-45f7-a716-b94ca0766c56" difficulty="medium">
+
+Решите $(x-a)/(x-2)\le0$. Что происходит при совпадении отметок?
+
+<Fragment slot="answer">
+
+Между различными отметками знак минус. При $a\lt 2$ ответ $[a;2)$, при $a\gt 2$ ответ $(2;a]$. При $a=2$ дробь равна единице везде, где существует. Решений нет.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="16" id="e665a885-69e6-4852-bbb8-62cd1858d75e" difficulty="medium">
+
+Найдите $a$, при которых $ax+1\ge0$ для всех $x\in[-2;3]$.
+
+<Fragment slot="answer">
+
+Линейное выражение принимает минимум на одном из концов. Условия $1-2a\ge0$ и $1+3a\ge0$ дают $[-1/3;1/2]$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="17" id="4fc84244-212c-4293-a2f7-d559f447fba2" difficulty="medium">
+
+При каких $a$ система $x^2\lt 9$, $x\ge a$ имеет решения, и все они положительны?
+
+<Fragment slot="answer">
+
+Пересекаем $(-3;3)$ с $[a;+\infty)$. Непустота требует $a\lt 3$, исключение нуля и отрицательных требует $a\gt 0$. Ответ $(0;3)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="18" id="172b4ec2-147e-4328-a113-370c28f82635" difficulty="medium">
+
+Для каких $a$ множества решений $x\lt a$ и $2x\gt 6-a$ вместе покрывают прямую?
+
+<Fragment slot="answer">
+
+Открытые лучи должны перекрываться, иначе останется хотя бы одна точка. Нужно $a\gt (6-a)/2$, то есть $a\gt 2$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="19" id="68edecdb-d16b-403e-a3fc-ab3b2fe56453" difficulty="medium">
+
+Определите $a$, если $x^2+ax+1\le0$ имеет единственное решение и оно положительно.
+
+<Fragment slot="answer">
+
+Касание требует $a^2-4=0$. Корень $-a/2\gt 0$, значит, $a=-2$. Тогда решение $1$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="20" id="51ef159b-52d8-4b60-a6db-2bf1c1586327" difficulty="medium">
+
+Сколько целых решений у $|x-1/2|\lt a$ при $0\le a\le3$?
+
+<Fragment slot="answer">
+
+Расстояния до целых идут парами $1/2,3/2,5/2,\ldots$. На $[0;1/2]$ решений нет, на $(1/2;3/2]$ два, на $(3/2;5/2]$ четыре, на $(5/2;3]$ шесть.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="21" id="c0f821ed-fb1a-4ef1-aa11-1940570b8b18" difficulty="hard">
+
+При каких $a$ неравенство $ax^2+2x+a\ge0$ выполняется на всей прямой?
+
+<Fragment slot="answer">
+
+Для $a\lt 0$ ветви вниз, при $a=0$ остаётся $2x\ge0$. При $a\gt 0$ нужен $4-4a^2\le0$, откуда $a\ge1$. Равенство параметра единице даёт квадрат.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="22" id="d089103d-f534-4536-bd7e-33f61138331d" difficulty="hard">
+
+Для каких $a$ множество решений $(x-a)(x-2)\le0$ содержит ровно три целых числа?
+
+<Fragment slot="answer">
+
+При $a\lt 2$ нужны $0,1,2$, но не $-1$, значит, $-1\lt a\le0$. При $a\gt 2$ нужны $2,3,4$, но не $5$, значит, $4\le a\lt 5$. Совпадение корней не подходит.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="23" id="a488273a-41df-4b65-842d-3304888fcd16" difficulty="hard">
+
+Найдите все $a$, при которых из $x^2-4x+3\le0$ следует $x^2-2ax+a\le0$.
+
+<Fragment slot="answer">
+
+На $[1;3]$ парабола с ветвями вверх достигает наибольшего значения на одном из концов, наиболее удалённом от вершины. Требуются $1-a\le0$ и $9-5a\le0$. Ответ $a\ge9/5$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="24" id="c95e171a-91bb-484a-9b10-90f2eeb51c55" difficulty="hard">
+
+При каких $a$ неравенство $(a-1)x^2-2(a-1)x+a\gt 0$ не имеет решений?
+
+<Fragment slot="answer">
+
+Перепишем как $(a-1)(x-1)^2+1\gt 0$. При любом $a$ подходит $x=1$. Таких параметров нет.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="25" id="0e4a8dfd-72e7-4406-89b0-00fb5155c17d" difficulty="hard">
+
+Найдите все $a$, для которых $x^2-2ax+1\lt 0$ имеет решения, но не имеет целых решений.
+
+<Fragment slot="answer">
+
+При $|a|\le1$ минимум неотрицателен. При $a\gt 1$ подходит $x=1$, при $a\lt -1$ подходит $x=-1$. Искомых значений нет.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="26" id="a6813707-dc73-46fc-9a32-0f508563fe97" difficulty="hard">
+
+Определите $a$, при которых $|x-a|+|x+a|\le6$ задаёт ровно отрезок $[-3;3]$.
+
+<Fragment slot="answer">
+
+Между $-|a|$ и $|a|$ сумма расстояний равна $2|a|$, снаружи $2|x|$. При $|a|\gt 3$ решений нет, при $|a|\le3$ получаем нужный отрезок. Ответ $[-3;3]$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="27" id="75f411af-2fc9-438f-9b01-9aa687d00ed3" difficulty="hard">
+
+Когда каждое решение $x^2\le a$ удовлетворяет $x\lt a$, если пустое множество решений первого неравенства допускается?
+
+<Fragment slot="answer">
+
+При $a\lt 0$ условие выполнено автоматически. При $a\ge0$ требуется $\sqrt a\lt a$, то есть $a\gt 1$ после проверки нуля и деления на положительный корень. Ответ $(-\infty;0)\cup(1;+\infty)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="28" id="60bb64fa-275e-4b8b-981a-6cd42af74ce5" difficulty="hard">
+
+При каких $a$ дробь $(x^2-2ax+a^2)/(x-1)$ неположительна ровно на $(-\infty;1)$?
+
+<Fragment slot="answer">
+
+Квадрат в числителе обеспечивает неположительность слева. Справа лишняя точка появится только при $a\gt 1$. При $a=1$ нуль запрещён. Ответ $a\le1$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="29" id="c52f80ee-d84f-4223-bc4e-934fda12fba6" difficulty="hard">
+
+Найдите все $a$, при которых $x^2-2ax+a+2\ge0$ для всех $x\ge0$.
+
+<Fragment slot="answer">
+
+При $a\le0$ вершина слева или на границе, требуется $a+2\ge0$. При $a\gt 0$ минимум равен $-a^2+a+2$, требуется $(a-2)(a+1)\le0$. Объединение даёт $[-2;2]$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="30" id="e8fd9444-5275-4288-a45b-3e878be22636" difficulty="hard">
+
+Найдите наименьшее $a$, при котором существует $x\gt 0$ с $x+1/x\le a$ и $x+1/x\ge2x+1$.
+
+<Fragment slot="answer">
+
+Второе условие даёт $x^2+x-1\le0$, то есть $0\lt x\le r=(\sqrt5-1)/2$. На этом промежутке $x+1/x-(r+1/r)=(r-x)(1/(xr)-1)\ge0$, так как $r\lt 1$. Минимум при $r$ равен $2r+1=\sqrt5$, это искомое $a$.
+
+</Fragment>
+
+</Problem>

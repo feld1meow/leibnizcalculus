@@ -1,0 +1,369 @@
+---
+title: "Метод интервалов для рациональных неравенств"
+description: "30 задач на сравнение дробей, исключённые точки, кратные множители и восстановление таблиц знаков."
+lastUpdated: 2026-12-28
+---
+
+import Problem from "~/components/user-components/Problem.astro";
+
+Теория: [Метод интервалов для рациональных неравенств](/theory/elementary/algebra/one_variable_inequalities/rational_intervals/)
+
+<Problem number="1" id="a2eb4819-5b00-481c-a978-9cfdb1fcddae" difficulty="easy">
+
+Решите $(x-4)/(x+2)\le0$.
+
+<Fragment slot="answer">
+
+Запрет $-2$ и нуль $4$ отделяют средний интервал с разными знаками. Добавляем только $4$. Ответ $(-2;4]$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="2" id="d86547b6-a8c2-410d-8f16-a3c0fa38f0ba" difficulty="easy">
+
+Где $3/(2-x)\gt 1$?
+
+<Fragment slot="answer">
+
+После переноса получаем $(1+x)/(2-x)\gt 0$. Правее $2$ знак минус, оба множителя простые. Ответ $(-1;2)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="3" id="33bb5024-f43b-41b1-a919-5c8f9759649d" difficulty="easy">
+
+При каких $x$ дробь $(x^2-9)/(x-3)$ положительна?
+
+<Fragment slot="answer">
+
+Исключаем $3$, затем сокращаем до $x+3$. Получаем $(-3;3)\cup(3;+\infty)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="4" id="b48b455c-bb17-49dd-a47b-dcb5555f918a" difficulty="easy">
+
+Сколько целых решений у $1/(x-1)^2\ge1$?
+
+<Fragment slot="answer">
+
+При $x\ne1$ нужно $(x-1)^2\le1$. Из отрезка $[0;2]$ убираем середину. Два целых решения $0,2$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="5" id="b81872b2-9089-4f47-b0e8-1aaa8e4ad54e" difficulty="easy">
+
+Решите $1/x\lt 1/(x+1)$.
+
+<Fragment slot="answer">
+
+Разность равна $1/[x(x+1)]$. Знаменатель отрицателен между корнями, ответ $(-1;0)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="6" id="4ce1e031-e29d-4347-81be-012a2849c1e0" difficulty="easy">
+
+Где $x^2/(x-2)\ge0$?
+
+<Fragment slot="answer">
+
+Ненулевой числитель положителен, значит, подходит $x\gt 2$. При $x=0$ дробь равна нулю. Ответ $\{0\}\cup(2;+\infty)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="7" id="2fef6c4f-e8f3-44a8-9b35-0485e957e004" difficulty="easy">
+
+Найдите наибольшее целое отрицательное решение $(x+5)/(x^2+1)\lt 0$.
+
+<Fragment slot="answer">
+
+Знаменатель всегда положителен, поэтому $x\lt -5$. Ответ $-6$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="8" id="445ba5d7-9700-4a4c-b500-afb6bdef24fb" difficulty="easy">
+
+Есть ли решения у $(2x-1)/(1-2x)\ge0$?
+
+<Fragment slot="answer">
+
+При $x=1/2$ дроби нет, на оставшейся области она равна $-1$. Решений нет.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="9" id="c9e48f9f-b2bf-4c1a-9619-4c91b70b0412" difficulty="easy">
+
+Решите $(x^2-1)/x\gt 0$.
+
+<Fragment slot="answer">
+
+Отметки $-1,0,1$ простые, справа плюс. Чередование даёт $(-1;0)\cup(1;+\infty)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="10" id="24f3ff22-d5cb-4e1f-ade3-3896c4e4315f" difficulty="easy">
+
+Где $1/(x+3)+1/(x-3)=0$ или положительно?
+
+<Fragment slot="answer">
+
+Сумма $2x/(x^2-9)$ при $x\ne\pm3$. Знаки через $-3,0,3$ равны $-,+,-,+$. Ответ $(-3;0]\cup(3;+\infty)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="11" id="82d05df9-7e38-4f8a-bfdf-e4e39f35c200" difficulty="medium">
+
+Решите $(x-2)^3/((x+1)^2(x-4))\le0$.
+
+<Fragment slot="answer">
+
+При $-1$ знак сохраняется, при $2$ и $4$ меняется. Справа плюс, отрицательный промежуток $(2;4)$. Допустимый нуль $2$ даёт $[2;4)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="12" id="3e69f15a-26b7-443a-a8f0-6522ff48063a" difficulty="medium">
+
+Когда $x/(x-1)\ge2/(x+1)$?
+
+<Fragment slot="answer">
+
+Разность имеет числитель $x^2-x+2=(x-1/2)^2+7/4\gt 0$. Нужен положительный знаменатель $x^2-1$. Ответ $x\lt -1$ или $x\gt 1$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="13" id="2cae06f3-f8a7-42e5-b4e7-052ec3fa0c13" difficulty="medium">
+
+Найдите все $x$, для которых $0\lt 1/(x-2)\le3$.
+
+<Fragment slot="answer">
+
+Положительность требует $x\gt 2$. Теперь умножаем на $x-2\gt 0$, получаем $1\le3x-6$. Ответ $x\ge7/3$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="14" id="0cbed9bf-b2f0-4553-9b0d-fddeeeb6df5b" difficulty="medium">
+
+Решите $|x/(x+2)|\ge2$.
+
+<Fragment slot="answer">
+
+Исключаем $-2$, возводим в квадрат. Нужно $(x-2(x+2))(x+2(x+2))\ge0$, то есть $(x+4)(3x+4)\le0$. Ответ $[-4;-2)\cup(-2;-4/3]$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="15" id="47048516-4b3e-4c7c-8fa3-f6924c488d27" difficulty="medium">
+
+Найдите целые решения $1/(x-1)+1/(x+1)\gt 1$.
+
+<Fragment slot="answer">
+
+Получаем $(-x^2+2x+1)/(x^2-1)\gt 0$. Отметки $-1,1-\sqrt2,1,1+\sqrt2$ чередуют знак, справа минус. В $( -1;1-\sqrt2)$ целых нет, в $(1;1+\sqrt2)$ только $2$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="16" id="3287d2f3-213a-47e5-9b95-fdc326ff09b0" difficulty="medium">
+
+Решите $\dfrac{1}{1-1/x}\lt 0$.
+
+<Fragment slot="answer">
+
+Исходные запреты $0,1$. Дробь $x/(x-1)$ отрицательна на $(0;1)$. Обе границы исключены.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="17" id="dd0a7cda-dbb0-4230-81e2-134cd8e72cf7" difficulty="medium">
+
+При каких $x$ дробь $(x^2-4)/(x^2-3x+2)$ не больше единицы?
+
+<Fragment slot="answer">
+
+Убираем $1,2$. После сокращения и вычитания единицы остаётся $3/(x-1)\le0$. Ответ $x\lt 1$, запрет $2$ уже вне решения.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="18" id="30918197-062a-4fb2-aa75-dc6895f38ee0" difficulty="medium">
+
+Найдите все $x$ с $x+1/x\ge2$ и $x+1/x\lt 5/2$.
+
+<Fragment slot="answer">
+
+Первое условие $(x-1)^2/x\ge0$ даёт $x\gt 0$. Тогда второе равносильно $(2x-1)(x-2)\lt 0$. Ответ $(1/2;2)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="19" id="5cef46b6-eaf2-4251-8d14-c9719ac8c6d3" difficulty="medium">
+
+Решите $(x+1)/(x-2)\le(x-2)/(x+1)$.
+
+<Fragment slot="answer">
+
+Разность $3(2x-1)/((x-2)(x+1))$ меняет знак при $-1,1/2,2$, справа плюс. Ответ $(-\infty;-1)\cup[1/2;2)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="20" id="b827c7be-011d-470f-9a0c-90fcea046ba5" difficulty="medium">
+
+Найдите область определения $\sqrt{(x-1)/(x+3)}/(x-2)$.
+
+<Fragment slot="answer">
+
+Подкоренная дробь неотрицательна при $x\lt -3$ или $x\ge1$. Удаляем ещё $2$. Ответ $(-\infty;-3)\cup[1;2)\cup(2;+\infty)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="21" id="93c38ce7-afa4-45ef-8c0b-e806e353d38a" difficulty="hard">
+
+Для $f(x)=(x+1)/(x-1)$ решите $f(f(x))\gt 0$. Какие ограничения остаются после упрощения?
+
+<Fragment slot="answer">
+
+Исключаем $1$. Уравнение $f(x)=1$ невозможно, так что других запретов нет. Деление $2x/(x-1)$ на $2/(x-1)$ даёт $x$. Ответ $(0;1)\cup(1;+\infty)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="22" id="d1341079-0a61-439f-a731-49319381355d" difficulty="hard">
+
+Постройте дробь с единственным нулём $0$ и единственным запретом $2$, отрицательную ровно на $(-\infty;0)\cup(0;2)$. Докажите минимальность суммы степеней.
+
+<Fragment slot="answer">
+
+Подходит $x^2/(x-2)$. У нуля знак не меняется, значит, кратность числителя хотя бы два. Знаменатель должен иметь степень хотя бы один. Сумма три минимальна.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="23" id="664144e4-670a-4f1e-9833-60cf2ffd0f2b" difficulty="hard">
+
+Решите $\dfrac{x^2-1}{x^2-4}\ge\dfrac{x-1}{x-2}$.
+
+<Fragment slot="answer">
+
+При $x\ne\pm2$ разность равна $-(x-1)/((x-2)(x+2))$. Через $-2,1,2$ знаки $+,-,+,-$. Ответ $(-\infty;-2)\cup[1;2)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="24" id="a4f68467-8775-4c64-ac84-3dd5f2e71e70" difficulty="hard">
+
+Сколько целых $x$ дают положительное целое значение $(2x+7)/(x-1)$?
+
+<Fragment slot="answer">
+
+Пишем $2+9/(x-1)$. Нужны делители $\pm1,\pm3,\pm9$. Положительные подходят все, из отрицательных только $-9$. Итого четыре.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="25" id="6f268afe-f958-46db-8116-7984a41f9b90" difficulty="hard">
+
+Решите $1/(x-1)+1/(x-2)+1/(x-3)\ge0$.
+
+<Fragment slot="answer">
+
+Положим $t=x-2$. Получаем $(3t^2-1)/(t(t^2-1))$. Пять простых отметок $-1,-1/\sqrt3,0,1/\sqrt3,1$, справа плюс. Ответ для $x$ равен $(1;2-1/\sqrt3]\cup(2;2+1/\sqrt3]\cup(3;+\infty)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="26" id="9bb01848-244b-4d91-8143-03bcc13c6749" difficulty="hard">
+
+Для каких $x$ хотя бы одна из дробей $x/(x-1)$ и $(x-1)/x$ больше $2$? Обе должны существовать.
+
+<Fragment slot="answer">
+
+Исключаем $0,1$. Первое сравнение даёт $(2-x)/(x-1)\gt 0$, то есть $(1;2)$. Второе даёт $(-1-x)/x\gt 0$, то есть $(-1;0)$. Ответ — объединение этих интервалов.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="27" id="fcea3e11-56b6-4ab4-9884-5269a42a8aa3" difficulty="hard">
+
+Решите $\dfrac{x^4-5x^2+4}{x^2-3}\lt 0$ и укажите число компонент ответа.
+
+<Fragment slot="answer">
+
+При $u=x^2\ge0$ имеем $(u-1)(u-4)/(u-3)\lt 0$. Подходят $[0;1)$ и $(3;4)$. Возвращаясь к $x$, получаем три интервала $(-2;-\sqrt3)$, $(-1;1)$, $(\sqrt3;2)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="28" id="4a4c6b49-5cb7-49f9-9173-048bf77a7899" difficulty="hard">
+
+У дроби $P(x)/((x-1)(x-3))$ числитель приведённый квадратный. Решения строгого сравнения с нулём на положительность равны $(-\infty;1)\cup(1;2)\cup(3;+\infty)$. Восстановите $P$.
+
+<Fragment slot="answer">
+
+При $2$ знак меняется без запрета, поэтому нужен корень числителя. При $1$ знак сохраняется вопреки простому множителю знаменателя, нужен ещё корень $1$. Значит, $P=(x-1)(x-2)$. Сокращение с сохранением запрета подтверждает ответ.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="29" id="d1a7471f-7206-4bf4-af68-28f2cc1c8eba" difficulty="hard">
+
+Для целого $n\ge2$ решите $\dfrac{(x-1)(x-2)\cdots(x-n)}{x(x-1)\cdots(x-n+1)}\le0$.
+
+<Fragment slot="answer">
+
+Исключаем целые от $0$ до $n-1$. После сокращения $(x-n)/x\le0$ на $(0;n]$. Удаление запретов даёт все нецелые из $(0;n)$ и число $n$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="30" id="e3d19d08-46f7-4e11-891c-b0731baae41c" difficulty="hard">
+
+Найдите все $x$, при которых $1/(x-1),1/(x-2),1/(x-3)$ образуют строго возрастающую последовательность, но их сумма отрицательна.
+
+<Fragment slot="answer">
+
+Соседние разности равны единице, делённой на произведение соответствующих знаменателей. Для возрастания все знаменатели одного знака, значит, $x\lt 1$ или $x\gt 3$. Во втором случае сумма положительна, в первом отрицательна. Ответ $x\lt 1$.
+
+</Fragment>
+
+</Problem>
