@@ -11,9 +11,10 @@ head:
       }
 ---
 
+import NewsFeed from "~/components/user-components/NewsFeed.astro";
 import NewsCard from "~/components/user-components/NewsCard.astro";
 
-<div class="not-content mx-auto max-w-3xl @container">
+<NewsFeed>
 
 <NewsCard date="2026-12-29" tags={["theory", "practice"]} title="Алгебра и геометрия за 9 класс — 28 конспектов и 840 задач с решениями">
 
@@ -240,4 +241,4 @@ import NewsCard from "~/components/user-components/NewsCard.astro";
 
 </NewsCard>
 
-</div>
+</NewsFeed>
