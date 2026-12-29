@@ -7,7 +7,7 @@ lastUpdated: 2026-12-29
 import Problem from "~/components/user-components/Problem.astro";
 import PracticeLink from "@/components/user-components/PracticeLink.astro";
 
-Восемь человек готовы участвовать в проекте. Сколько способов выбрать троих? Уточнение о ролях меняет ответ в несколько раз. Разберём, как описать один результат, найти повторные записи и проверить, можно ли делить число благоприятных вариантов на число всех вариантов.
+Восемь человек готовы участвовать в проекте. [Сколько способов выбрать троих?](/theory/elementary/probability_and_statistics/combinatorics/combinations/) Уточнение о ролях меняет ответ в несколько раз. Разберём, как описать один результат, найти повторные записи и проверить, можно ли делить число благоприятных вариантов на число всех вариантов.
 
 ## От состава к ролям
 
@@ -29,17 +29,238 @@ import PracticeLink from "@/components/user-components/PracticeLink.astro";
 
 Пусть $i<j<k$ — номера занятых мест. Сразу после первого и после второго занятого места есть хотя бы одно свободное. Вычеркнем по одному такому месту и перенумеруем ряд.
 
-$$
-(2,5,7)\longrightarrow(2,4,5).
-$$
+<figure>
+  <svg
+    viewBox="0 0 360 136"
+    role="img"
+    aria-label="Позиции 3 и 6 вычёркиваем. Занятые места 2, 5 и 7 получают номера 2, 4 и 5."
+    fill="currentColor"
+    font-size="16"
+    text-anchor="middle"
+  >
+    <path
+      d="M100 19l26 26m0 -26l-26 26M226 19l26 26m0 -26l-26 26"
+      fill="none"
+      stroke="var(--lc-color-accent-text)"
+      stroke-width="2"
+    />
+    <rect
+      x="12"
+      y="15"
+      width="34"
+      height="34"
+      fill="none"
+      fill-opacity="0.15"
+      stroke="currentColor"
+      stroke-width="1"
+    />
+    <text x="29" y="37">
+      {"1"}
+    </text>
+    <path
+      d="M71 50L113 86"
+      fill="none"
+      stroke="var(--lc-color-accent-text)"
+      stroke-width="2"
+      stroke-dasharray="4 4"
+    />
+    <rect
+      x="54"
+      y="15"
+      width="34"
+      height="34"
+      fill="var(--lc-color-accent-text)"
+      fill-opacity="0.15"
+      stroke="var(--lc-color-accent-text)"
+      stroke-width="2"
+    />
+    <text x="71" y="37" fill="var(--lc-color-accent-text)" font-weight="600">
+      {"2"}
+    </text>
+    <rect
+      x="96"
+      y="15"
+      width="34"
+      height="34"
+      fill="none"
+      fill-opacity="0.15"
+      stroke="currentColor"
+      stroke-width="1"
+    />
+    <text x="113" y="37">
+      {"3"}
+    </text>
+    <rect
+      x="138"
+      y="15"
+      width="34"
+      height="34"
+      fill="none"
+      fill-opacity="0.15"
+      stroke="currentColor"
+      stroke-width="1"
+    />
+    <text x="155" y="37">
+      {"4"}
+    </text>
+    <path
+      d="M197 50L197 86"
+      fill="none"
+      stroke="var(--lc-color-accent-text)"
+      stroke-width="2"
+      stroke-dasharray="4 4"
+    />
+    <rect
+      x="180"
+      y="15"
+      width="34"
+      height="34"
+      fill="var(--lc-color-accent-text)"
+      fill-opacity="0.15"
+      stroke="var(--lc-color-accent-text)"
+      stroke-width="2"
+    />
+    <text x="197" y="37" fill="var(--lc-color-accent-text)" font-weight="600">
+      {"5"}
+    </text>
+    <rect
+      x="222"
+      y="15"
+      width="34"
+      height="34"
+      fill="none"
+      fill-opacity="0.15"
+      stroke="currentColor"
+      stroke-width="1"
+    />
+    <text x="239" y="37">
+      {"6"}
+    </text>
+    <path
+      d="M281 50L239 86"
+      fill="none"
+      stroke="var(--lc-color-accent-text)"
+      stroke-width="2"
+      stroke-dasharray="4 4"
+    />
+    <rect
+      x="264"
+      y="15"
+      width="34"
+      height="34"
+      fill="var(--lc-color-accent-text)"
+      fill-opacity="0.15"
+      stroke="var(--lc-color-accent-text)"
+      stroke-width="2"
+    />
+    <text x="281" y="37" fill="var(--lc-color-accent-text)" font-weight="600">
+      {"7"}
+    </text>
+    <rect
+      x="306"
+      y="15"
+      width="34"
+      height="34"
+      fill="none"
+      fill-opacity="0.15"
+      stroke="currentColor"
+      stroke-width="1"
+    />
+    <text x="323" y="37">
+      {"8"}
+    </text>
+    <rect
+      x="54"
+      y="87"
+      width="34"
+      height="34"
+      fill="none"
+      fill-opacity="0.15"
+      stroke="currentColor"
+      stroke-width="1"
+    />
+    <text x="71" y="109">
+      {"1"}
+    </text>
+    <rect
+      x="96"
+      y="87"
+      width="34"
+      height="34"
+      fill="var(--lc-color-accent-text)"
+      fill-opacity="0.15"
+      stroke="var(--lc-color-accent-text)"
+      stroke-width="2"
+    />
+    <text x="113" y="109" fill="var(--lc-color-accent-text)" font-weight="600">
+      {"2"}
+    </text>
+    <rect
+      x="138"
+      y="87"
+      width="34"
+      height="34"
+      fill="none"
+      fill-opacity="0.15"
+      stroke="currentColor"
+      stroke-width="1"
+    />
+    <text x="155" y="109">
+      {"3"}
+    </text>
+    <rect
+      x="180"
+      y="87"
+      width="34"
+      height="34"
+      fill="var(--lc-color-accent-text)"
+      fill-opacity="0.15"
+      stroke="var(--lc-color-accent-text)"
+      stroke-width="2"
+    />
+    <text x="197" y="109" fill="var(--lc-color-accent-text)" font-weight="600">
+      {"4"}
+    </text>
+    <rect
+      x="222"
+      y="87"
+      width="34"
+      height="34"
+      fill="var(--lc-color-accent-text)"
+      fill-opacity="0.15"
+      stroke="var(--lc-color-accent-text)"
+      stroke-width="2"
+    />
+    <text x="239" y="109" fill="var(--lc-color-accent-text)" font-weight="600">
+      {"5"}
+    </text>
+    <rect
+      x="264"
+      y="87"
+      width="34"
+      height="34"
+      fill="none"
+      fill-opacity="0.15"
+      stroke="currentColor"
+      stroke-width="1"
+    />
+    <text x="281" y="109">
+      {"6"}
+    </text>
+  </svg>
+  <figcaption>
+    Занятые места выделены. Первое сохраняет номер, второе сдвигается на одну
+    позицию, третье на две.
+  </figcaption>
+</figure>
 
 В общем случае получаем $(i,j-1,k-2)$. Это три строго возрастающих номера от $1$ до $6$. Обратно, к любым трём номерам $a<b<c$ из шести применим замену $(a,b+1,c+2)$. Разности соседних номеров станут не меньше двух, а последний номер не превысит восьми. Обе операции взаимно обратны, поэтому ответ $C_6^3=20$. Он меньше $C_8^3=56$, как и должно быть.
 
 ## Когда выгодно считать дополнение
 
-При выборочном контроле изделий важно оценить риск пропустить дефект. Пусть в партии из двенадцати изделий два дефектны. Проверяют четыре разных изделия, все четвёрки равновероятны, проверка безошибочна. Какова вероятность обнаружить хотя бы один дефект?
+При выборочном контроле изделий важно оценить риск пропустить дефект. Пусть в партии из двенадцати изделий два дефектны. Проверяют четыре разных изделия, все четвёрки равновероятны, проверка безошибочна. Какова [вероятность обнаружить хотя бы один дефект](/theory/elementary/probability_and_statistics/event_operations/complementary_events/)?
 
-Всего четвёрок $C_{12}^4=495$. Единственный способ ничего не обнаружить — отобрать все четыре изделия из десяти исправных. Получаем
+Всего четвёрок $C_{12}^4=495$. Проверка не обнаружит дефектов тогда и только тогда, когда все четыре изделия выбраны из десяти исправных. Получаем
 
 $$
 1-\frac{C_{10}^4}{C_{12}^4}
@@ -50,7 +271,7 @@ $$
 
 ## Как сравнить продолжения разной длины
 
-В 1654 году Паскаль и Ферма обсуждали, как разделить ставку, если игра прервалась. Ферма рассматривал последовательности фиксированной длины, достаточной для определения победителя. Разберём, почему этот приём работает.
+В 1654 году Паскаль и Ферма обсуждали, как разделить ставку, если игра прервалась. Ферма рассматривал последовательности фиксированной длины, достаточной для определения победителя. В [дереве этого опыта](/theory/elementary/probability_and_statistics/conditional_probability_and_independence/experiment_tree/) мы складывали вероятности путей разной длины. Теперь сведём задачу к подсчёту равновероятных продолжений.
 
 Пусть первому игроку до победы нужна ещё одна выигранная партия, второму две. Партии независимы, шансы равны, ничьих нет. Обозначим победителей буквами $A$ и $B$. Реальные окончания игры имеют вид $A$, $BA$, $BB$. Первому подходят два из трёх, но эти записи не равновероятны.
 

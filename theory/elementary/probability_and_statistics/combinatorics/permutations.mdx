@@ -29,6 +29,94 @@ $$
 
 У равенства есть и другое объяснение. В каждом порядке $n-1$ предметов есть $n$ мест для вставки нового предмета, включая оба края. Удаление этого предмета возвращает исходный ряд, а его позиция указывает место вставки.
 
+<figure>
+  <svg
+    viewBox="0 0 360 113"
+    role="img"
+    aria-label="Вставка C перед A, между A и B или после B даёт CAB, ACB или ABC."
+    fill="currentColor"
+    font-size="16"
+    text-anchor="middle"
+  >
+    <path
+      d="M28 29v30m-5 -6l5 6 5 -6"
+      fill="none"
+      stroke="var(--lc-color-accent-text)"
+      stroke-width="2"
+    />
+    <text x="28" y="21" fill="var(--lc-color-accent-text)" font-weight="600">
+      {"C"}
+    </text>
+    <text x="44" y="46">
+      {"A"}
+    </text>
+    <text x="76" y="46">
+      {"B"}
+    </text>
+    <text x="28" y="91" fill="var(--lc-color-accent-text)" font-weight="600">
+      {"C"}
+    </text>
+    <text x="60" y="91">
+      {"A"}
+    </text>
+    <text x="92" y="91">
+      {"B"}
+    </text>
+    <path
+      d="M180 29v30m-5 -6l5 6 5 -6"
+      fill="none"
+      stroke="var(--lc-color-accent-text)"
+      stroke-width="2"
+    />
+    <text x="180" y="21" fill="var(--lc-color-accent-text)" font-weight="600">
+      {"C"}
+    </text>
+    <text x="164" y="46">
+      {"A"}
+    </text>
+    <text x="196" y="46">
+      {"B"}
+    </text>
+    <text x="148" y="91">
+      {"A"}
+    </text>
+    <text x="180" y="91" fill="var(--lc-color-accent-text)" font-weight="600">
+      {"C"}
+    </text>
+    <text x="212" y="91">
+      {"B"}
+    </text>
+    <path
+      d="M332 29v30m-5 -6l5 6 5 -6"
+      fill="none"
+      stroke="var(--lc-color-accent-text)"
+      stroke-width="2"
+    />
+    <text x="332" y="21" fill="var(--lc-color-accent-text)" font-weight="600">
+      {"C"}
+    </text>
+    <text x="284" y="46">
+      {"A"}
+    </text>
+    <text x="316" y="46">
+      {"B"}
+    </text>
+    <text x="268" y="91">
+      {"A"}
+    </text>
+    <text x="300" y="91">
+      {"B"}
+    </text>
+    <text x="332" y="91" fill="var(--lc-color-accent-text)" font-weight="600">
+      {"C"}
+    </text>
+  </svg>
+  <figcaption>
+    Вставка C сохраняет взаимный порядок A и B. Из ряда BA получаются ещё три
+    перестановки.
+  </figcaption>
+</figure>
+
 ## Когда два объекта должны быть рядом
 
 Семь разных докладов поставили в программу. Сколько расписаний содержат доклады $A$ и $B$ подряд в любом порядке?
@@ -59,7 +147,7 @@ $$
 
 <Problem number="1" id="fc9fc9ac-4382-40d8-be6f-8fff47c7623a">
 
-Сколько перестановок одной карточки останется, если её убрать?
+Убрали единственную карточку. Сколько перестановок у оставшегося набора?
 
 <Fragment slot="answer">
 

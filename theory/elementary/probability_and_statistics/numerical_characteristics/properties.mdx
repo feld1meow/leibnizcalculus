@@ -7,7 +7,7 @@ lastUpdated: 2026-12-29
 import Problem from "~/components/user-components/Problem.astro";
 import PracticeLink from "@/components/user-components/PracticeLink.astro";
 
-При переводе метров в сантиметры все расстояния увеличиваются численно в сто раз. Как изменится [дисперсия](/theory/elementary/probability_and_statistics/numerical_characteristics/variance/)? А если перенести нулевую отметку? Разберём преобразования одной величины с конечным распределением. Понадобятся [взвешенное среднее](/theory/elementary/probability_and_statistics/numerical_characteristics/expectation/) и формула квадрата разности.
+При переводе метров в сантиметры все расстояния увеличиваются численно в сто раз. Как изменится [дисперсия](/theory/elementary/probability_and_statistics/numerical_characteristics/variance/)? А если перенести нулевую отметку? Разберём преобразования одной величины с конечным распределением. Понадобятся [взвешенное среднее](/theory/elementary/probability_and_statistics/numerical_characteristics/expectation/) и [формула квадрата разности](/theory/elementary/algebra/special_product_identities/square_of_sum_and_difference/).
 
 ## Смена шкалы
 
@@ -27,6 +27,71 @@ D(Y)=a^2D(X),\qquad \sigma(Y)=|a|\sigma(X).
 $$
 
 При $a=0$ получаем постоянную $b$ без разброса. Отрицательный множитель разворачивает шкалу. Например, если $M(X)=3$ и $D(X)=4$, то для $Y=10-2X$ центр равен $4$, дисперсия $16$, а стандартное отклонение $4$. Отрицательных расстояний не возникает.
+
+<figure>
+  <svg
+    viewBox="0 0 360 157"
+    role="img"
+    aria-label="Равновероятные точки 1 и 5 на верхней оси переходят в точки 8 и 0 на нижней. Центр 3 переходит в 4, расстояние до центра удваивается."
+    fill="currentColor"
+    font-size="16"
+    text-anchor="middle"
+  >
+    <path
+      d="M56 36H332M56 118H332 M94 31v10 M156 31v10 M218 31v10 M63 113v10 M187 113v10 M311 113v10"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="2"
+    />
+    <path
+      d="M94 36L311 118 M218 36L63 118"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="1.5"
+      stroke-dasharray="4 4"
+    />
+    <path
+      d="M156 36L187 118"
+      fill="none"
+      stroke="var(--lc-color-accent-text)"
+      stroke-width="2"
+    />
+    <circle cx="94" cy="36" r="5" fill="currentColor" />
+    <text x="94" y="21">
+      {"1"}
+    </text>
+    <circle cx="156" cy="36" r="5" fill="var(--lc-color-accent-text)" />
+    <text x="156" y="21" fill="var(--lc-color-accent-text)" font-weight="600">
+      {"3"}
+    </text>
+    <circle cx="218" cy="36" r="5" fill="currentColor" />
+    <text x="218" y="21">
+      {"5"}
+    </text>
+    <circle cx="63" cy="118" r="5" fill="currentColor" />
+    <text x="63" y="146">
+      {"0"}
+    </text>
+    <circle cx="187" cy="118" r="5" fill="var(--lc-color-accent-text)" />
+    <text x="187" y="146" fill="var(--lc-color-accent-text)" font-weight="600">
+      {"4"}
+    </text>
+    <circle cx="311" cy="118" r="5" fill="currentColor" />
+    <text x="311" y="146">
+      {"8"}
+    </text>
+    <text x="22" y="41">
+      {"X"}
+    </text>
+    <text x="22" y="123">
+      {"Y"}
+    </text>
+  </svg>
+  <figcaption>
+    Пример с равновероятными значениями 1 и 5. Шкалы одинаковы. Пунктир
+    показывает, как крайние точки меняются местами при переходе к Y = 10 − 2X.
+  </figcaption>
+</figure>
 
 ## Два способа считать дисперсию
 
@@ -63,7 +128,7 @@ M((X-c)^2)&=M(X^2)-2cm+c^2\\
 \end{aligned}
 $$
 
-Первая строка получается тем же раскрытием скобок, вторая — добавлением и вычитанием $m^2$. Вторая часть неотрицательна и исчезает только при $c=m$. Значит, ожидание единственным образом минимизирует средний квадрат ошибки. В примере округление прогноза до $1000$ добавляет к ошибке $0{,}25$.
+Первая строка получается тем же раскрытием скобок, вторая — добавлением и вычитанием $m^2$. Вторая часть неотрицательна и исчезает только при $c=m$. Значит, ожидание единственным образом минимизирует средний квадрат ошибки. В примере замена прогноза $1000{,}5$ на $1000$ увеличивает средний квадрат ошибки на $0{,}25$.
 
 Именно критерий ошибки определяет выбор. Например, при значениях $0$ и $10$ с вероятностями $0{,}9$ и $0{,}1$ прогноз $1$ минимизирует средний квадрат, но средний модуль ошибки у него $1{,}8$, а у прогноза $0$ всего $1$.
 

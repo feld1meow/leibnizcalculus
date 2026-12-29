@@ -6,9 +6,8 @@ lastUpdated: 2026-12-29
 
 import Problem from "~/components/user-components/Problem.astro";
 import PracticeLink from "@/components/user-components/PracticeLink.astro";
-import MassBalance from "@/components/theory-components/MassBalance.astro";
 
-В одной руке спрятаны три монеты, в другой семь. Выбираем руку наугад. Можно ли осмысленно оценить результат в пять монет, если столько не получить ни при каком выборе? Начнём со среднего арифметического и научимся учитывать неравные шансы из [таблицы распределения](/theory/elementary/probability_and_statistics/discrete_random_variables/distribution/).
+В одной руке спрятаны три монеты, в другой семь. Выбираем одну из рук с равными шансами. Можно ли осмысленно оценить результат в пять монет, если столько не получить ни при каком выборе? Начнём со [среднего арифметического](/theory/elementary/probability_and_statistics/descriptive_statistics/arithmetic_mean/) и научимся учитывать неравные шансы из [таблицы распределения](/theory/elementary/probability_and_statistics/discrete_random_variables/distribution/).
 
 ## Цена случайного результата
 
@@ -37,9 +36,11 @@ $$
 
 Для бесконечной таблицы неотрицательных значений складывают всё больше строк. Если суммы вкладов приближаются к конечному числу, оно и есть ожидание. Сумма вероятностей единица ещё не гарантирует конечности среднего. Например, значения $2^k$ с вероятностями $2^{-k}$ при $k=1,2,\ldots$ дают по единице в каждой строке.
 
+Если в бесконечной таблице встречаются оба знака, для конечного ожидания требуем, чтобы сумма $\sum_i |x_i|p_i$ была конечной. Тогда положительные и отрицательные вклады можно сложить отдельно и результат не зависит от порядка строк.
+
 ## Почему среднее удерживает равновесие
 
-Отметим на невесомом стержне координаты $x_i$ и поместим в них грузы с массами $p_i$ в выбранной единице. По правилу рычага равновесие относительно точки $c$ означает равенство сумм произведений масс на плечи слева и справа. Придадим левым плечам отрицательный знак. Тогда
+Отметим на невесомом стержне координаты $x_i$ и поместим в них грузы с массами $p_i$ в выбранной единице. [По правилу рычага](/theory/elementary/geometry/plane_vectors/center_of_mass/) равновесие относительно точки $c$ означает равенство сумм произведений масс на плечи слева и справа. Придадим левым плечам отрицательный знак. Тогда
 
 $$
 \begin{aligned}
@@ -51,11 +52,103 @@ $$
 
 Единственная подходящая координата $c=M(X)$. В примере с билетами левый момент относительно тройки равен $3/4+1/2=5/4$, правый — $5/4$. Между крайними грузами может не быть груза в самой точке опоры.
 
-На модели положим $A=0$, $B=8$. Массы пропорциональны вероятностям, общий множитель в уравнении сокращается. Увеличьте правую массу с двух до шести. Предскажите положение опоры до изменения.
+<figure>
+  <svg
+    viewBox="0 0 360 162"
+    role="img"
+    aria-label="На стержне в точках 0 и 8 по одной четверти массы, в точке 2 две четверти. Опора стоит в точке 3."
+    fill="currentColor"
+    font-size="16"
+    text-anchor="middle"
+  >
+    <path d="M36 88H324" fill="none" stroke="currentColor" stroke-width="4" />
+    <path d="M36 88v8" fill="none" stroke="currentColor" stroke-width="2" />
+    <text x="36" y="118">
+      {"0"}
+    </text>
+    <path d="M72 88v8" fill="none" stroke="currentColor" stroke-width="2" />
+    <text x="72" y="118">
+      {"1"}
+    </text>
+    <path d="M108 88v8" fill="none" stroke="currentColor" stroke-width="2" />
+    <text x="108" y="118">
+      {"2"}
+    </text>
+    <path d="M144 88v8" fill="none" stroke="currentColor" stroke-width="2" />
+    <text x="144" y="118" fill="var(--lc-color-accent-text)" font-weight="600">
+      {"3"}
+    </text>
+    <path d="M180 88v8" fill="none" stroke="currentColor" stroke-width="2" />
+    <text x="180" y="118">
+      {"4"}
+    </text>
+    <path d="M216 88v8" fill="none" stroke="currentColor" stroke-width="2" />
+    <text x="216" y="118">
+      {"5"}
+    </text>
+    <path d="M252 88v8" fill="none" stroke="currentColor" stroke-width="2" />
+    <text x="252" y="118">
+      {"6"}
+    </text>
+    <path d="M288 88v8" fill="none" stroke="currentColor" stroke-width="2" />
+    <text x="288" y="118">
+      {"7"}
+    </text>
+    <path d="M324 88v8" fill="none" stroke="currentColor" stroke-width="2" />
+    <text x="324" y="118">
+      {"8"}
+    </text>
+    <rect
+      x="23"
+      y="62"
+      width="26"
+      height="24"
+      fill="var(--lc-color-plot-blue)"
+      opacity=".7"
+    />
+    <text x="36" y="54">
+      {"1/4"}
+    </text>
+    <rect
+      x="95"
+      y="38"
+      width="26"
+      height="48"
+      fill="var(--lc-color-plot-blue)"
+      opacity=".7"
+    />
+    <text x="108" y="30">
+      {"2/4"}
+    </text>
+    <rect
+      x="311"
+      y="62"
+      width="26"
+      height="24"
+      fill="var(--lc-color-plot-blue)"
+      opacity=".7"
+    />
+    <text x="324" y="54">
+      {"1/4"}
+    </text>
+    <path
+      d="M95 62H121"
+      fill="none"
+      stroke="var(--lc-color-background)"
+      stroke-width="2"
+    />
+    <path d="M144 90l-10 14h20Z" fill="var(--lc-color-accent-text)" />
+    <text x="144" y="149" fill="var(--lc-color-accent-text)" font-weight="600">
+      {"M(X) = 3"}
+    </text>
+  </svg>
+  <figcaption>
+    Каждый прямоугольный груз весит четверть общей массы. Два груза над двойкой
+    уравновешивают часть нагрузки справа.
+  </figcaption>
+</figure>
 
-<MassBalance />
-
-При массах $2$ и $6$ вероятность правого конца равна $6/8$, поэтому $c=8\cdot6/8=6$. Отрезки $AC$ и $CB$ относятся как $6:2$. Более тяжёлый груз оказывается ближе к опоре.
+Если перенести один из двух грузов из точки $2$ в точку $8$, на сколько сдвинется опора? Масса $1/4$ переместится на $6$ единиц, поэтому ожидание увеличится на $6/4=1{,}5$ и станет равным $4{,}5$.
 
 ## Сколько стоит дополнительная проверка
 
