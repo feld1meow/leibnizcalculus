@@ -1,0 +1,369 @@
+---
+title: "Умножение вектора на число"
+description: "Задачи с решениями по подтеме «Умножение вектора на число»."
+lastUpdated: 2026-12-29
+---
+
+import Problem from "~/components/user-components/Problem.astro";
+
+Теория: [Умножение вектора на число](/theory/elementary/geometry/plane_vectors/scaling/)
+
+<Problem number="1" id="ca13fc22-30f4-4de3-b384-ba971ca43a7b" difficulty="easy">
+
+Векторы $\vec{a},\vec{b}$ противоположно направлены, $|\vec{a}|=4$, $|\vec{b}|=10$. Какой множитель переводит $\vec{a}$ в $\vec{a}+\vec{b}$?
+
+<Fragment slot="answer">
+
+Имеем $\vec{b}=-\frac52\vec{a}$. Добавление исходной стрелки даёт коэффициент $1-5/2=-3/2$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="2" id="16c27a5d-9114-47dd-946f-dc3fc0db3e54" difficulty="easy">
+
+Точка $P$ внутри $AB$, причём $\overrightarrow{AP}=\frac38\overrightarrow{AB}$. Выразите $\overrightarrow{AB}$ через $\overrightarrow{PB}$ и найдите $AB$ при $PB=15$.
+
+<Fragment slot="answer">
+
+Остаётся $\overrightarrow{PB}=\frac58\overrightarrow{AB}$, поэтому $\overrightarrow{AB}=\frac85\overrightarrow{PB}$, откуда $AB=24$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="3" id="561c6abb-ceca-4256-86a6-ed30ee04c8fb" difficulty="easy">
+
+Дано $\overrightarrow{AX}=-2\overrightarrow{AB}$ при $A\ne B$. Какую долю $XB$ составляет $AB$? Где находится $A$?
+
+<Fragment slot="answer">
+
+Лучи $AX,AB$ противоположны, поэтому $A$ между $X,B$. Длина $XB=2AB+AB=3AB$, доля равна $1/3$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="4" id="c23b62d8-0b33-4a2a-a4a0-bc9721c85bef" difficulty="easy">
+
+Из $P$ нужно отложить стрелку длины $7$ против направления $\vec{a}+\vec{b}$, где $\vec{a},\vec{b}$ перпендикулярны и имеют длины $5,12$. Запишите стрелку.
+
+<Fragment slot="answer">
+
+По теореме Пифагора модуль суммы равен $13$. Разделив сумму на $13$, получим единичный вектор. Ответ $-\frac7{13}(\vec{a}+\vec{b})$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="5" id="510c18a6-f5a7-4b59-ad8a-99952a072d4e" difficulty="easy">
+
+На луче $AB$ за $B$ выбрана точка $C$ с $AC:BC=5:2$. Найдите $k$ из $\overrightarrow{CA}=k\overrightarrow{AB}$.
+
+<Fragment slot="answer">
+
+Разности $5-2$ соответствуют три части $AB$. Обратная стрелка длины пять частей даёт $k=-5/3$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="6" id="c5e4745e-0fef-4705-9e9a-d8d3df3c4b62" difficulty="easy">
+
+Пусть $M,N$ — середины $AB,CD$. Выразите $\overrightarrow{MN}$ через $\overrightarrow{AC},\overrightarrow{BD}$.
+
+<Fragment slot="answer">
+
+Вычтем выражения для $\overrightarrow{ON}$ и $\overrightarrow{OM}$ с общим началом. После группировки $\overrightarrow{MN}=\frac12((\overrightarrow{OC}-\overrightarrow{OA})+(\overrightarrow{OD}-\overrightarrow{OB}))=\frac12(\overrightarrow{AC}+\overrightarrow{BD})$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="7" id="2fff84d4-7909-489d-a65e-237946f3934d" difficulty="easy">
+
+Из вершины $A$ треугольника проведена медиана $AM$. Найдите $|\overrightarrow{AB}+\overrightarrow{AC}|$, если $AM$ на $3$ длиннее $BM$, а $BC=10$.
+
+<Fragment slot="answer">
+
+Имеем $BM=5$, $AM=8$. По формуле середины $\overrightarrow{AB}+\overrightarrow{AC}=2\overrightarrow{AM}$, значит, длина равна $16$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="8" id="f4ef6ffa-b474-4f60-ab73-3d40c63c64cc" difficulty="easy">
+
+В треугольнике $ABC$ выбраны $\overrightarrow{AP}=-\frac12\overrightarrow{AB}$ и $\overrightarrow{AQ}=-\frac12\overrightarrow{AC}$. Выразите $\overrightarrow{PQ}$ через $\overrightarrow{BC}$ и сравните периметры треугольников $APQ,ABC$.
+
+<Fragment slot="answer">
+
+Разность $\overrightarrow{AQ}-\overrightarrow{AP}=-\frac12(\overrightarrow{AC}-\overrightarrow{AB})=-\frac12\overrightarrow{BC}$. Все три длины уменьшились вдвое, значит, и первый периметр вдвое меньше.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="9" id="579f655a-50dc-4ef7-aa99-e3f533675d07" difficulty="easy">
+
+Пусть $\overrightarrow{AB}=3\overrightarrow{BC}$, $\overrightarrow{CD}=-2\overrightarrow{BC}$. Выразите $\overrightarrow{AD}$ через $\overrightarrow{AB}$ и установите порядок различных точек при $B\ne C$.
+
+<Fragment slot="answer">
+
+В единицах $\overrightarrow{BC}$ отметки от $A$ равны $0,3,4,2$. Поэтому $\overrightarrow{AD}=\frac23\overrightarrow{AB}$, порядок $A,D,B,C$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="10" id="0b5e57e7-6f6f-4437-b2c4-9123b8055fe2" difficulty="easy">
+
+При каких $k$ длина $k\vec{a}-\vec{a}$ равна удвоенной длине ненулевого $\vec{a}$? Сравните направления $k\vec{a}$ и $\vec{a}$.
+
+<Fragment slot="answer">
+
+Получаем $|k-1|=2$, то есть $k=3$ или $k=-1$. В первом случае направление сохраняется, во втором меняется на противоположное.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="11" id="ffff47ef-448c-4bbf-8326-e6bd17bc279c" difficulty="medium">
+
+Решите относительно $\vec{x}$ уравнение $t\vec{x}+\vec{a}=2\vec{x}+t\vec{a}$ для всех действительных $t$, если $\vec{a}\ne\vec{0}$.
+
+<Fragment slot="answer">
+
+Имеем $(t-2)\vec{x}=(t-1)\vec{a}$. При $t=2$ это невозможно, при остальных $t$ единственный ответ $\vec{x}=\frac{t-1}{t-2}\vec{a}$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="12" id="dccc9510-2163-454d-a0d2-56ec92a8a006" difficulty="medium">
+
+Для каких $t$ стрелки $(t-1)\vec{a}$ и $(t+3)\vec{a}$ противоположно направлены и первая не короче второй, если $\vec{a}\ne\vec{0}$?
+
+<Fragment slot="answer">
+
+Разные знаки требуют $-3<t<1$. На этом промежутке $1-t\ge t+3$ даёт $t\le-1$. Ответ $-3<t\le-1$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="13" id="dd70dab8-4742-4991-9291-102e3fef6b69" difficulty="medium">
+
+В треугольнике $ABC$ прямая через $P$ на отрезке $AB$ параллельна $BC$ и пересекает $AC$ в $Q$. При каком положении $P$ периметр $APQ$ равен периметру $PBCQ$?
+
+<Fragment slot="answer">
+
+Положим $\overrightarrow{AP}=t\overrightarrow{AB}$. Тогда $AQ=tAC$, $PQ=tBC$. Общая сторона сокращается. Получаем $t(AB+AC)=(1-t)(AB+AC)+BC$. Значит, $t=\frac12+\frac{BC}{2(AB+AC)}$. Строгое неравенство треугольника даёт $1/2<t<1$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="14" id="e76125f6-6c4d-4205-9247-650be6fee50b" difficulty="medium">
+
+Для двух разных точек $A,B$ найдите все $O$, для которых $\overrightarrow{OB}=k\overrightarrow{OA}$, если $k$ задано.
+
+<Fragment slot="answer">
+
+Так как $\overrightarrow{AB}=(k-1)\overrightarrow{OA}$, при $k=1$ решений нет. Иначе $\overrightarrow{AO}=\frac1{1-k}\overrightarrow{AB}$ единственно задаёт $O$. Обратная подстановка верна, в том числе при $k=0$, когда $O=B$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="15" id="12ce3e25-0e06-4edf-b9da-518c0c3462a0" difficulty="medium">
+
+Ненулевые $\vec{a},\vec{b}$ неколлинеарны. При каком $t$ вектор $t\vec{a}+\vec{b}$ коллинеарен $\vec{a}-2\vec{b}$?
+
+<Fragment slot="answer">
+
+Запишем $t\vec{a}+\vec{b}=k(\vec{a}-2\vec{b})$. Тогда $(t-k)\vec{a}=(-2k-1)\vec{b}$. Ненулевое равенство сделало бы исходные стрелки коллинеарными, поэтому $t=k=-1/2$. Подстановка подтверждает ответ.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="16" id="b06dda5e-6504-473c-a513-6d2608801c4d" difficulty="medium">
+
+В треугольнике $ABC$ положили $\overrightarrow{AX}=\frac1{AB}\overrightarrow{AB}+\frac1{AC}\overrightarrow{AC}$. Докажите, что луч $AX$ пересекает $BC$ в точке $D$ с $\overrightarrow{BD}=\frac{AB}{AB+AC}\overrightarrow{BC}$.
+
+<Fragment slot="answer">
+
+Единичные слагаемые образуют стороны ромба. Диагональ лежит на внутренней биссектрисе. По теореме о биссектрисе $BD:DC=AB:AC$, что даёт нужную долю.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="17" id="12fe801f-5bcd-44c1-87c0-8445a5635bc8" difficulty="medium">
+
+На прямой известны $\overrightarrow{AP}=2\overrightarrow{PB}$ и $\overrightarrow{BQ}=3\overrightarrow{QA}$, где $A\ne B$. Найдите $\overrightarrow{PQ}$ в единицах $\overrightarrow{AB}$.
+
+<Fragment slot="answer">
+
+Первое равенство даёт $\overrightarrow{AP}=\frac23\overrightarrow{AB}$. По второму $\overrightarrow{BA}=4\overrightarrow{QA}$, значит, $\overrightarrow{AQ}=\frac14\overrightarrow{AB}$. Вычитая, получаем $\overrightarrow{PQ}=-\frac5{12}\overrightarrow{AB}$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="18" id="9a6fa208-510c-4050-9118-608ab935017a" difficulty="medium">
+
+Найдите минимум $|\overrightarrow{PA}+2\overrightarrow{PB}|$, когда $P$ лежит на заданной прямой $l$, а $A,B$ фиксированы.
+
+<Fragment slot="answer">
+
+Выберем $C$ с $\overrightarrow{AC}=\frac23\overrightarrow{AB}$. Тогда $\overrightarrow{PA}+2\overrightarrow{PB}=3\overrightarrow{PA}+2\overrightarrow{AB}=3\overrightarrow{PC}$. Минимум равен утроенному расстоянию от $C$ до $l$ и достигается в основании перпендикуляра либо в самой $C$, если она на прямой.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="19" id="0e90ef7c-55cf-4509-9f6c-338e9104f111" difficulty="medium">
+
+Точка $X$ пробегает окружность с центром $O$ радиуса $R$. Найдите множество $Y$, заданных $\overrightarrow{AY}=2\overrightarrow{AX}-\overrightarrow{AO}$.
+
+<Fragment slot="answer">
+
+Вычитая $\overrightarrow{AO}$, получаем $\overrightarrow{OY}=2\overrightarrow{OX}$. Следовательно, $OY=2R$. Каждой точке такой окружности соответствует середина $OY$ на исходной. Ответ — вся окружность с центром $O$ радиуса $2R$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="20" id="22bfaf47-b32b-4c88-af5d-f1dd7e0e16c6" difficulty="medium">
+
+На отрезке $AB$ точка $P$ делит его в отношении $1:2$ от $A$. На $PB$ выбрана $Q$ так, что $\overrightarrow{PQ}=t\overrightarrow{PB}$. Найдите $t$, если $Q$ — середина $AB$, и объясните, почему оно не равно $1/2$.
+
+<Fragment slot="answer">
+
+В единицах $\overrightarrow{AB}$ имеем $1/3+2t/3=1/2$, откуда $t=1/4$. Половина отсчитывается от $A$, а множитель $t$ относится к более короткому отрезку с началом в $P$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="21" id="43a9fb34-2290-4bb0-81ae-33a9000cf157" difficulty="hard">
+
+Даны пять точек $M_1,\ldots,M_5$. Докажите, что существует единственная замкнутая цепочка из пяти звеньев с этими последовательными серединами. Совпадения вершин разрешены.
+
+<Fragment slot="answer">
+
+Выберем $O$, обозначим радиус-векторы вершин через $\vec{x}_i$, середин через $\vec{m}_i$. Тогда $\vec{x}_{i+1}=2\vec{m}_i-\vec{x}_i$. За пять шагов получаем $\vec{x}_6=2(\vec{m}_5-\vec{m}_4+\vec{m}_3-\vec{m}_2+\vec{m}_1)-\vec{x}_1$. Равенство $\vec{x}_6=\vec{x}_1$ однозначно задаёт первую стрелку как сумму в скобках. Последовательное построение остальных теперь замыкается.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="22" id="326b8107-a1d5-4c3b-ba41-0b71474f51b0" difficulty="hard">
+
+Когда четыре точки $K,L,M,N$ могут быть последовательными серединами сторон замкнутой четырёхзвенной ломаной? Сколько тогда решений с отмеченным началом?
+
+<Fragment slot="answer">
+
+По формуле середины $\overrightarrow{OK}+\overrightarrow{OM}=\overrightarrow{OL}+\overrightarrow{ON}$, поскольку обе суммы равны половине суммы радиус-векторов вершин. Обратно, выберем первую вершину произвольно и отразим последовательно относительно $K,L,M,N$. Конечная стрелка из $O$ отличается от начальной на $2(\overrightarrow{ON}-\overrightarrow{OM}+\overrightarrow{OL}-\overrightarrow{OK})=\vec{0}$. Решений бесконечно много.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="23" id="35c9af24-33c1-4bc2-bd3e-514e07701f1b" difficulty="hard">
+
+В треугольнике $ABC$ выбраны $D$ на $BC$, $E$ на $CA$, причём $BD:DC=2:1$, $CE:EA=3:1$. В каком отношении $AD$ делит $BE$?
+
+<Fragment slot="answer">
+
+Для пересечения $P$ запишем $\overrightarrow{AP}=t(\frac13\overrightarrow{AB}+\frac23\overrightarrow{AC})$ и $\overrightarrow{AP}=(1-s)\overrightarrow{AB}+\frac s4\overrightarrow{AC}$, где $s=BP/BE$. Из неколлинеарности сторон коэффициенты совпадают. Поэтому $t/3=1-s$, $2t/3=s/4$, откуда $s=8/9$, $t=1/3$. Обе доли внутренние, $BP:PE=8:1$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="24" id="13ed4efd-0a90-4eeb-8591-8089e7e75f65" difficulty="hard">
+
+На сторонах $AB,AC$ треугольника взяты $P,Q$ с $AP:PB=1:2$, $AQ:QC=2:1$. Где прямая $PQ$ пересекает прямую $BC$?
+
+<Fragment slot="answer">
+
+У точки на $PQ$ стрелка из $A$ равна $(1-t)\overrightarrow{AB}/3+2t\overrightarrow{AC}/3$. На прямой $BC$ она имеет вид $(1-s)\overrightarrow{AB}+s\overrightarrow{AC}$. Из неколлинеарности сумма коэффициентов должна равняться единице. Получаем $(1+t)/3=1$, $t=2$, $s=4/3$. Это точка за $C$ на расстоянии $BC/3$ от неё.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="25" id="ecde4e9d-ba39-4f32-8988-4f3fb755e68a" difficulty="hard">
+
+Пусть $O$ — центр описанной окружности остроугольного треугольника $ABC$. Докажите, что точка $H$ с $\overrightarrow{OH}=\overrightarrow{OA}+\overrightarrow{OB}+\overrightarrow{OC}$ лежит на всех высотах.
+
+<Fragment slot="answer">
+
+Пусть $M$ — середина $BC$. Тогда $\overrightarrow{AH}=\overrightarrow{OB}+\overrightarrow{OC}=2\overrightarrow{OM}$. Медиана $OM$ равнобедренного треугольника $OBC$ перпендикулярна хорде. Поскольку треугольник $ABC$ остроугольный, $BC$ не диаметр. Значит, $H$ на высоте из $A$. Смена ролей вершин даёт две другие высоты.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="26" id="4d06430a-010f-4f34-a9ef-7695fef195b7" difficulty="hard">
+
+Точка $X$ переходит в $Y$ по правилу $\overrightarrow{AY}=k\overrightarrow{AX}$, затем в $Z$ по правилу $\overrightarrow{BZ}=l\overrightarrow{BY}$, где $A\ne B$. Когда для всех $X$ существует один центр $C$ с $\overrightarrow{CZ}=kl\overrightarrow{CX}$?
+
+<Fragment slot="answer">
+
+Имеем $\overrightarrow{AZ}=(1-l)\overrightarrow{AB}+kl\overrightarrow{AX}$. Требуется $(1-kl)\overrightarrow{AC}=(1-l)\overrightarrow{AB}$. При $kl\ne1$ это единственно задаёт $C$. При $kl=1$ условие возможно лишь при $l=1$, тогда $k=1$ и любой центр годится.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="27" id="626cd991-f1cd-4792-a302-84c633b17a40" difficulty="hard">
+
+В произвольном четырёхугольнике докажите, что отрезки между серединами противоположных сторон и отрезок между серединами диагоналей имеют общую середину.
+
+<Fragment slot="answer">
+
+При любом разбиении четырёх вершин на две пары радиус-вектор середины между серединами равен $\frac14(\overrightarrow{OA}+\overrightarrow{OB}+\overrightarrow{OC}+\overrightarrow{OD})$ по двукратному применению формулы. Все три разбиения дают одну и ту же точку, даже если один отрезок вырожден.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="28" id="ebff46ed-267f-4ac8-8d71-e33c4919a175" difficulty="hard">
+
+Найдите минимум $|\overrightarrow{PA}+\overrightarrow{PB}|+|\overrightarrow{PB}+\overrightarrow{PC}|+|\overrightarrow{PC}+\overrightarrow{PA}|$ для $P$ на прямой $AC$ в равнобедренном треугольнике $AB=BC$.
+
+<Fragment slot="answer">
+
+Пусть $M,N,K$ — середины $AB,BC,AC$. Выражение равно $2(PM+PN+PK)$. Отразим $N$ относительно $AC$ в $N'$. По симметрии $K$ — середина $MN'$, поэтому $PM+PN\ge MN'$ с равенством в $K$, где и $PK=0$. Там $KM=KN=AB/2$ по средней линии. Ответ $2AB$, точка единственна.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="29" id="f8c8fb82-9216-44de-abad-c2702db697b4" difficulty="hard">
+
+Диагонали трапеции $ABCD$ с основаниями $AB=a$, $DC=b$ пересекаются в $P$. Докажите, что $P$ и середины $M,N$ оснований лежат на одной прямой, и найдите $PM:PN$.
+
+<Fragment slot="answer">
+
+По подобию $PAB,PCD$ с учётом противоположных направлений $\overrightarrow{PA}=-\frac ab\overrightarrow{PC}$, $\overrightarrow{PB}=-\frac ab\overrightarrow{PD}$. Складывая и деля пополам, получаем $\overrightarrow{PM}=-\frac ab\overrightarrow{PN}$. Отсюда и общая прямая, и отношение $a:b$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="30" id="cbede539-75c1-4c33-99c1-542c44ff2e4c" difficulty="hard">
+
+В треугольнике $ABC$ выбраны $\overrightarrow{AX}=t\overrightarrow{AB}$, $\overrightarrow{BY}=t\overrightarrow{BC}$, $\overrightarrow{CZ}=t\overrightarrow{CA}$ при $0\le t\le1$. Может ли площадь $XYZ$ составлять одну пятую площади $ABC$? Найдите точную нижнюю границу доли и случай равенства.
+
+<Fragment slot="answer">
+
+При $0<t<1$ треугольник $AXZ$ занимает долю $t(1-t)$ площади по двум сторонам и общему углу. У двух других отсечённых треугольников доли такие же. Остаток $1-3t(1-t)=3(t-1/2)^2+1/4$ не меньше четверти. При $t=0,1$ сохраняется целая площадь. Ровно четверть получается только при $t=1/2$, когда взяты середины сторон. Одна пятая невозможна.
+
+</Fragment>
+
+</Problem>
