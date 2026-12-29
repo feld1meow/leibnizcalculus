@@ -16,6 +16,21 @@ import NewsCard from "~/components/user-components/NewsCard.astro";
 
 <NewsFeed>
 
+<NewsCard date="2026-12-29" tags={["features", "interface"]} title="Roadmap progress, profile avatars, and news filters">
+
+- Each roadmap group now displays a completed/total note count that updates when a note’s status changes.
+- Profiles now offer six avatars featuring chaotic attractors. The selected avatar is saved to the account.
+- The one-time passcode (OTP) form now displays digits in individual slots within a single input that supports a numeric keyboard and system autofill. The passcode email template has also been updated.
+- The news feed now supports multi-select category filtering. A post is displayed if it matches at least one selected category.
+
+</NewsCard>
+
+<NewsCard date="2026-12-29" tags={["interface"]} title="Self-hosted web font">
+
+- Rubik is now served from the site as WOFF2 files. The Latin subset is preloaded on every page, and the Cyrillic subset is preloaded in the Russian locale.
+
+</NewsCard>
+
 <NewsCard date="2026-12-29" tags={["theory", "practice"]} title="Grade 9 algebra and geometry — 56 notes and 1680 problems with solutions">
 
 - Methods of proof
@@ -28,6 +43,13 @@ import NewsCard from "~/components/user-components/NewsCard.astro";
 - Bases and the dot product
 - Circumference and area of a circle
 - Isometries of the plane
+
+</NewsCard>
+
+<NewsCard date="2026-12-28" tags={["interface"]} title="Updated site navigation">
+
+- The header is fixed to the top of the viewport on every page. An icon button in the header opens search.
+- The sidebar and table of contents fill the available height below the header. The section selector and filter sit outside the sidebar’s scrollable area.
 
 </NewsCard>
 
@@ -60,6 +82,12 @@ import NewsCard from "~/components/user-components/NewsCard.astro";
 - Quadratic functions
 - Linear fractional functions and function analysis
 - Power functions
+
+</NewsCard>
+
+<NewsCard date="2026-12-27" tags={["features", "interface"]} title="Problem-solving progress without pagination">
+
+- The profile now displays all topics matching the selected level in a single list. You can still filter by level and sort the list.
 
 </NewsCard>
 
@@ -98,6 +126,13 @@ import NewsCard from "~/components/user-components/NewsCard.astro";
 
 </NewsCard>
 
+<NewsCard date="2026-12-26" tags={["laboratories", "interface"]} title="Trigonometry laboratory updates">
+
+- The right-triangle panel has been redesigned. You can adjust the leg lengths by dragging the vertex on the diagram or using the arrow keys. Both methods use the same limits and round lengths to one decimal place.
+- On the unit circle, the tangent and cotangent guides are now clipped at the diagram boundary while preserving their slopes.
+
+</NewsCard>
+
 <NewsCard date="2026-12-26" tags={["theory", "practice"]} title="Notes and practice problems on statistics, graphs, mathematical logic, and probability">
 
 - Data representation and analysis
@@ -106,6 +141,13 @@ import NewsCard from "~/components/user-components/NewsCard.astro";
 - Graphs
 - Mathematical Logic
 - Fundamentals of probability
+
+</NewsCard>
+
+<NewsCard date="2026-12-24" tags={["interface"]} title="Topic navigation and table of contents accessibility">
+
+- The Theory section on the homepage now counts available roadmap topics at each level.
+- The table of contents comes before the main content in the DOM, so keyboard users can reach section links before the article. CSS Grid places the table of contents on the right on wider screens.
 
 </NewsCard>
 
@@ -131,6 +173,12 @@ New notes and practice problems cover the following topics.
 - Right triangles
 - Factoring polynomials
 - Circles
+
+</NewsCard>
+
+<NewsCard date="2026-12-22" tags={["theory", "interface"]} title="Interactive diagrams in theory notes">
+
+- We updated 40 notes and added 20 interactive visualizations. The new diagrams illustrate fractions, percentages, coordinates, angles, and reflection symmetry.
 
 </NewsCard>
 
@@ -163,6 +211,12 @@ New notes and practice problems cover the following topics.
 
 - Data representation
 - Ratios and proportions
+
+</NewsCard>
+
+<NewsCard date="2026-12-17" tags={["features", "interface"]} title="Site search indexing and suggestions">
+
+- Self-check sections are excluded from the site search index. Before you enter a query, the search dialog displays direct links to learning materials from the catalog.
 
 </NewsCard>
 
