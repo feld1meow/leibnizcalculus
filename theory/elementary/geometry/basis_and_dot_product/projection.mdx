@@ -8,7 +8,7 @@ import Problem from "~/components/user-components/Problem.astro";
 import PracticeLink from "@/components/user-components/PracticeLink.astro";
 import DotProduct from "@/components/theory-components/DotProduct.astro";
 
-Где на прямой дороге находится ближайшая к дому точка? Опустим перпендикуляр. Чтобы найти его основание по координатам, достаточно одного [скалярного произведения](/theory/elementary/geometry/basis_and_dot_product/dot_product/) и длины направляющего вектора.
+Где на прямой дороге находится [ближайшая к дому точка](/theory/elementary/geometry/coordinate_geometry/point_line_distance/)? Опустим перпендикуляр. Чтобы найти его основание по координатам, достаточно одного [скалярного произведения](/theory/elementary/geometry/basis_and_dot_product/dot_product/) и длины направляющего вектора.
 
 ## Три разных результата
 
@@ -61,7 +61,58 @@ $$
 
 От $B$ пройдём $(2;1)$, получим $H(3;2)$. Проверка даёт $\overrightarrow{HA}\cdot \overrightarrow{BC}=-4+4=0$. Ближайшая точка находится в середине участка, расстояние до неё $\sqrt5$ м.
 
-Почему важны границы? Для любой точки $X$ прямой выполняется $AX^2=AH^2+HX^2$, в том числе при $X=H$ или $A=H$. Нужно минимизировать $HX$. Когда $0\le t\le1$, берём $H$. При $t<0$ ближайшей точкой отрезка будет $B$, при $t>1$ — $C$. Например, для дома $(8;2)$ получаем $t=30/20>1$, значит, выбираем $C$. Если концы дороги совпадают, выбор единственный и формула с делением не нужна.
+Почему важны границы? Для любой точки $X$ прямой выполняется $AX^2=AH^2+HX^2$, в том числе при $X=H$ или $A=H$. Нужно минимизировать $HX$. Когда $0\le t\le1$, берём $H$. При $t<0$ ближайшей точкой отрезка будет $B$, при $t>1$ — $C$. Например, для второго дома $A'(8;2)$ получаем $t=30/20>1$, значит, выбираем $C$. Если концы дороги совпадают, выбор единственный и формула с делением не нужна.
+
+<figure>
+  <svg
+    viewBox="0 0 360 210"
+    role="img"
+    aria-label="Для дома A основание H лежит на дороге BC. Для второго дома A′ основание H′ за концом дороги C, поэтому ближайшая точка — C."
+  >
+    <g stroke="currentColor" stroke-width="2" fill="none">
+      <path d="M36 174L196 94" stroke-width="4" />
+      <path stroke-dasharray="5 4" d="M196 94L300 42M276 54L316 134" />
+      <path d="M112 126l8 -4 4 8M268 58l4 8 8 -4" />
+      <path
+        d="M76 54L116 134M196 94L316 134"
+        stroke="var(--lc-color-accent-text)"
+        stroke-width="3"
+      />
+      <g fill="currentColor">
+        <circle cx="36" cy="174" r="3" />
+        <circle cx="196" cy="94" r="3" />
+        <circle cx="76" cy="54" r="3" />
+        <circle cx="316" cy="134" r="3" />
+        <circle cx="116" cy="134" r="3" />
+        <circle cx="276" cy="54" r="3" />
+      </g>
+    </g>
+    <g fill="currentColor" text-anchor="middle" font-size="16">
+      <text x="27" y="195">
+        {"B"}
+      </text>
+      <text x="194" y="79">
+        {"C"}
+      </text>
+      <text x="70" y="40">
+        {"A"}
+      </text>
+      <text x="123" y="155">
+        {"H"}
+      </text>
+      <text x="267" y="38">
+        {"H′"}
+      </text>
+      <text x="327" y="153">
+        {"A′"}
+      </text>
+    </g>
+  </svg>
+  <figcaption>
+    Кратчайшие пути к участку BC — AH и A′C. Из второй точки A′ перпендикуляр
+    попадает на продолжение дороги.
+  </figcaption>
+</figure>
 
 ## Итоги
 

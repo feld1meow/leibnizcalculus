@@ -11,7 +11,7 @@ import PracticeLink from "@/components/user-components/PracticeLink.astro";
 
 ## Два направления и две единицы длины
 
-**Базисом плоскости** называют упорядоченную пару неколлинеарных векторов $(\vec{a},\vec{b})$. Каждый задаёт и направление, и размер шага. Равенство
+**Базисом плоскости** называют упорядоченную пару [неколлинеарных векторов](/theory/elementary/geometry/plane_vectors/definition/) $(\vec{a},\vec{b})$. Каждый задаёт и направление, и размер шага. Равенство
 
 $$
 \vec{v}=x\vec{a}+y\vec{b}
@@ -21,41 +21,43 @@ $$
 
 На рисунке $\overrightarrow{OA}=2\vec{a}$, $\overrightarrow{OB}=\vec{b}$. Чтобы попасть из $O$ в $P$, можно сначала дойти до $A$, а затем выполнить шаг, равный $\overrightarrow{OB}$.
 
-<svg
-  viewBox="0 0 360 190"
-  role="img"
-  aria-label="Параллелограмм OAPB. Два шага вдоль OA и один вдоль OB дают диагональ OP."
->
-  <g fill="none" stroke="currentColor" stroke-width="2">
-    <path d="M32 151H216l-10 -5m10 5 -10 5M32 151L96 39l-10 6m10 -6 0 11M124 145v12" />
-    <path d="M96 39H280L216 151" stroke-dasharray="5 4" />
-    <path
-      d="M32 151L280 39l-12 -1m12 1 -7 10"
-      stroke="var(--lc-color-accent-text)"
-      stroke-width="3"
-    />
-  </g>
-  <g fill="currentColor" text-anchor="middle" font-size="16">
-    <text x="26" y="173">
-      {"O"}
-    </text>
-    <text x="216" y="173">
-      {"A"}
-    </text>
-    <text x="94" y="26">
-      {"B"}
-    </text>
-    <text x="295" y="39">
-      {"P"}
-    </text>
-    <text x="78" y="173">
-      {"a"}
-    </text>
-    <text x="48" y="91">
-      {"b"}
-    </text>
-  </g>
-</svg>
+<figure>
+  <svg
+    viewBox="0 0 360 190"
+    role="img"
+    aria-label="Параллелограмм OAPB. Два шага вдоль OA и один вдоль OB дают диагональ OP."
+  >
+    <g fill="none" stroke="currentColor" stroke-width="2">
+      <path d="M32 151H216l-10 -5m10 5 -10 5M32 151L96 39l-10 6m10 -6 0 11M124 145v12" />
+      <path d="M96 39H280L216 151" stroke-dasharray="5 4" />
+      <path
+        d="M32 151L280 39l-12 -1m12 1 -7 10"
+        stroke="var(--lc-color-accent-text)"
+        stroke-width="3"
+      />
+    </g>
+    <g fill="currentColor" text-anchor="middle" font-size="16">
+      <text x="26" y="173">
+        {"O"}
+      </text>
+      <text x="216" y="173">
+        {"A"}
+      </text>
+      <text x="94" y="26">
+        {"B"}
+      </text>
+      <text x="295" y="39">
+        {"P"}
+      </text>
+      <text x="78" y="173">
+        {"a"}
+      </text>
+      <text x="48" y="91">
+        {"b"}
+      </text>
+    </g>
+  </svg>
+</figure>
 
 Если поменять векторы базиса местами, прежняя пара $(2;1)$ превратится в $(1;2)$. Само перемещение сохранится. Длина первого участка равна $2|\vec{a}|$, поэтому число $2$ без указания единицы ещё не даёт расстояния.
 

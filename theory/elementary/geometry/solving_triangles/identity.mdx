@@ -7,7 +7,7 @@ lastUpdated: 2026-12-29
 import Problem from "~/components/user-components/Problem.astro";
 import PracticeLink from "@/components/user-components/PracticeLink.astro";
 
-Можно ли для одного направления получить синус $0{,}8$ и косинус $-0{,}7$? Каждый по отдельности допустим. Чтобы проверить пару, свяжем [координаты точки](/theory/elementary/geometry/solving_triangles/angle_ratios/) теоремой Пифагора. Та же связь позволит заменить две неизвестные одной.
+Можно ли для одного направления получить синус $0{,}8$ и косинус $-0{,}7$? Каждый по отдельности допустим. Чтобы проверить пару, свяжем [координаты точки](/theory/elementary/geometry/solving_triangles/angle_ratios/) [теоремой Пифагора](/theory/elementary/geometry/pythagorean_theorem/theorem_and_applications/). Та же связь позволит заменить две неизвестные одной.
 
 ## Один радиус и две проекции
 
@@ -32,32 +32,35 @@ $$
     aria-label="Горизонталь пересекает полуокружность в двух точках с противоположными абсциссами."
   >
     <g stroke="currentColor" fill="none" stroke-width="2">
-      <path d="M22 182H338M180 194V18M40 182A140 140 0 0 1 320 182M96 70V182M264 70V182" />
+      <path d="M22 182H338M180 194V18M50 182A130 130 0 0 1 310 182M130 62V182M230 62V182" />
       <path
         stroke="var(--lc-color-accent-text)"
         stroke-width="3"
-        d="M96 70L180 182L264 70M96 70H264"
+        d="M130 62L180 182L230 62M130 62H230"
       />
     </g>
     <g fill="currentColor" text-anchor="middle">
-      <text x="77" y="64">
+      <text x="105" y="50">
         {"M₁"}
       </text>
-      <text x="284" y="64">
+      <text x="255" y="50">
         {"M₂"}
       </text>
       <text x="180" y="210">
         {"O"}
       </text>
-      <text x="96" y="207">
-        {"−x"}
+      <text x="130" y="207">
+        {"−5/13"}
       </text>
-      <text x="264" y="207">
-        {"x"}
+      <text x="230" y="207">
+        {"5/13"}
       </text>
     </g>
   </svg>
-  <figcaption>Одинаковая высота допускает два знака косинуса.</figcaption>
+  <figcaption>
+    На высоте $12/13$ горизонталь пересекает полуокружность в точках с
+    абсциссами $-5/13$ и $5/13$.
+  </figcaption>
 </figure>
 
 Если угол тупой, выбираем минус. При синусе $1$ оба корня совпадают. Вообще пара $(x,y)$ задаёт косинус и синус некоторого угла из нашего промежутка тогда и только тогда, когда $x^2+y^2=1$ и $y\ge 0$. Эти условия как раз помещают точку на верхнюю полуокружность.

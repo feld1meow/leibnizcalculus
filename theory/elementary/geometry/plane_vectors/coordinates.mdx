@@ -7,7 +7,7 @@ lastUpdated: 2026-12-29
 import Problem from "~/components/user-components/Problem.astro";
 import PracticeLink from "@/components/user-components/PracticeLink.astro";
 
-У стрелки много возможных начал. Можно ли описать их все одной парой чисел? Вспомним прямоугольные координаты точек, формулу расстояния и равенство векторов. Научимся переходить от чертежа к числам и обратно.
+У стрелки много возможных начал. Можно ли описать их все одной парой чисел? Вспомним прямоугольные координаты точек, [формулу расстояния](/theory/elementary/geometry/coordinate_geometry/circle_equation/) и [равенство векторов](/theory/elementary/geometry/plane_vectors/definition/). Научимся переходить от чертежа к числам и обратно.
 
 ## От положения к изменению
 
@@ -19,50 +19,52 @@ $$
 
 Первое число положительно при движении вправо, второе при движении вверх, если оси направлены привычным образом. В каждом случае берём **конец минус начало**.
 
-<svg
-  viewBox="0 0 360 224"
-  role="img"
-  aria-label="Из точки A с координатами минус два и три переходим в B с координатами четыре и один. Приращения равны шести и минус двум."
->
-  <g fill="none" stroke="currentColor" stroke-width="1.6">
-    <path d="M12 178H342l-9 -4m9 4 -9 4M120 211V12l-4 9m4 -9 4 9M156 174v8M116 142h8" />
-    <path d="M48 178V70H264V178M120 142H264" stroke-dasharray="5 4" />
-    <path
-      d="M48 70L264 142l-12 2m12 -2 -8 -9"
-      stroke="var(--lc-color-accent-text)"
-      stroke-width="3"
-    />
-  </g>
-  <g fill="currentColor" font-size="16" text-anchor="middle">
-    <text x="345" y="167">
-      {"x"}
-    </text>
-    <text x="137" y="19">
-      {"y"}
-    </text>
-    <text x="105" y="198">
-      {"O"}
-    </text>
-    <text x="156" y="198">
-      {"1"}
-    </text>
-    <text x="102" y="147">
-      {"1"}
-    </text>
-    <text x="47" y="56">
-      {"A(−2; 3)"}
-    </text>
-    <text x="302" y="151">
-      {"B(4; 1)"}
-    </text>
-    <text x="192" y="60">
-      {"+6"}
-    </text>
-    <text x="284" y="108">
-      {"−2"}
-    </text>
-  </g>
-</svg>
+<figure>
+  <svg
+    viewBox="0 0 360 224"
+    role="img"
+    aria-label="Из точки A с координатами минус два и три переходим в B с координатами четыре и один. Приращения равны шести и минус двум."
+  >
+    <g fill="none" stroke="currentColor" stroke-width="1.6">
+      <path d="M12 178H342l-9 -4m9 4 -9 4M120 211V12l-4 9m4 -9 4 9M156 174v8M116 142h8" />
+      <path d="M48 178V70H264V178M120 142H264" stroke-dasharray="5 4" />
+      <path
+        d="M48 70L264 142l-12 2m12 -2 -8 -9"
+        stroke="var(--lc-color-accent-text)"
+        stroke-width="3"
+      />
+    </g>
+    <g fill="currentColor" font-size="16" text-anchor="middle">
+      <text x="345" y="167">
+        {"x"}
+      </text>
+      <text x="137" y="19">
+        {"y"}
+      </text>
+      <text x="105" y="198">
+        {"O"}
+      </text>
+      <text x="156" y="198">
+        {"1"}
+      </text>
+      <text x="102" y="147">
+        {"1"}
+      </text>
+      <text x="47" y="56">
+        {"A(−2; 3)"}
+      </text>
+      <text x="302" y="151">
+        {"B(4; 1)"}
+      </text>
+      <text x="192" y="60">
+        {"+6"}
+      </text>
+      <text x="284" y="108">
+        {"−2"}
+      </text>
+    </g>
+  </svg>
+</figure>
 
 Здесь $\overrightarrow{AB}=(4-(-2);1-3)=(6;-2)$. Числа $(4;1)$ указывают положение $B$. Они были бы координатами стрелки $\overrightarrow{OB}$ из начала координат $O$. Такую стрелку называют **радиус-вектором** точки $B$.
 

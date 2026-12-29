@@ -7,7 +7,7 @@ lastUpdated: 2026-12-29
 import Problem from "~/components/user-components/Problem.astro";
 import PracticeLink from "@/components/user-components/PracticeLink.astro";
 
-Какой участок зеркала нужен, чтобы видеть предмет? Почему луч иногда остаётся внутри световода? Примем физические законы отражения и преломления как исходные данные. С помощью симметрии, подобия и синуса выведем из них проверяемые геометрические следствия.
+Какой участок зеркала нужен, чтобы видеть предмет? Почему луч иногда остаётся внутри световода? Примем физические законы отражения и преломления как исходные данные. С помощью [симметрии](/theory/elementary/geometry/axial_symmetry/line_symmetry/), [подобия](/theory/elementary/geometry/triangle_similarity/similarity_criteria/) и [синуса](/theory/elementary/geometry/solving_triangles/angle_ratios/) выведем из них проверяемые геометрические следствия.
 
 ## Как измеряют угол падения
 
@@ -26,12 +26,15 @@ import PracticeLink from "@/components/user-components/PracticeLink.astro";
     aria-label="Луч идёт от S через точку P зеркала к E. Его продолжение за зеркалом проходит через образ S′."
   >
     <g stroke="currentColor" fill="none" stroke-width="2">
-      <path d="M14 121H346M54 121H64V111H54" />
-      <path stroke-dasharray="5 4" d="M162 19V206M54 49V193L162 121" />
+      <path d="M14 121H346M54 121H64V111H54M278 121H268V111H278" />
+      <path
+        stroke-dasharray="5 4"
+        d="M143.6 19V206M54 57V185L143.6 121M278 25V121"
+      />
       <path
         stroke="var(--lc-color-accent-text)"
         stroke-width="3"
-        d="M54 49L162 121L306 25"
+        d="M54 57L143.6 121L278 25"
       />
     </g>
     <g fill="currentColor" text-anchor="middle">
@@ -41,25 +44,26 @@ import PracticeLink from "@/components/user-components/PracticeLink.astro";
       <text x="36" y="200">
         {"S′"}
       </text>
-      <text x="322" y="24">
+      <text x="295" y="24">
         {"E"}
       </text>
-      <text x="176" y="144">
+      <text x="158" y="144">
         {"P"}
       </text>
-      <text x="176" y="27">
+      <text x="158" y="27">
         {"N"}
       </text>
-      <text x="145" y="90">
+      <text x="126" y="90">
         {"i"}
       </text>
-      <text x="180" y="90">
+      <text x="161" y="90">
         {"i"}
       </text>
     </g>
   </svg>
   <figcaption>
-    PN — нормаль. За зеркалом показано продолжение линии EP.
+    PN — нормаль. Продолжение EP проходит через S′. Основания перпендикуляров из
+    S и E находятся по разные стороны от P.
   </figcaption>
 </figure>
 
@@ -84,25 +88,25 @@ $$
     aria-label="Луч пересекает горизонтальную границу в P и приближается к вертикальной нормали во второй среде."
   >
     <g stroke="currentColor" fill="none" stroke-width="2">
-      <path d="M18 110H342M180 12V208M151.42 93.5A33 33 0 0 1 180 77M180 150A40 40 0 0 0 200 144.64" />
+      <path d="M18 110H342M180 12V208M160 75.36A40 40 0 0 1 180 70M180 155A45 45 0 0 0 195 152.43" />
       <path
         stroke="var(--lc-color-accent-text)"
         stroke-width="3"
-        d="M38 28L180 110L232 200M100 54L109 69L91 69M218 158L218 176L202 167"
+        d="M125 14.74L180 110L212 200.51M143 59.91L155 66.7L155 52.98M192 164.1L203 175.05L204 159.86"
       />
     </g>
     <g fill="currentColor" text-anchor="middle">
-      <text x="157" y="61">
+      <text x="164" y="54">
         {"i"}
       </text>
-      <text x="196" y="169">
+      <text x="192" y="182">
         {"r"}
       </text>
       <text x="320" y="93">
-        {"n₁"}
+        {"n₁ = 1"}
       </text>
-      <text x="320" y="138">
-        {"n₂"}
+      <text x="308" y="138">
+        {"n₂ = 1,5"}
       </text>
       <text x="163" y="132">
         {"P"}
@@ -110,7 +114,7 @@ $$
     </g>
   </svg>
   <figcaption>
-    При большем показателе во второй среде угол с нормалью уменьшается.
+    При переходе в среду с большим показателем преломления луч отклоняется к нормали. Здесь $i=30^\circ$, $r\approx19{,}5^\circ$.
   </figcaption>
 </figure>
 

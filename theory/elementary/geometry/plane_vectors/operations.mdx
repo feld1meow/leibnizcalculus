@@ -7,7 +7,7 @@ lastUpdated: 2026-12-29
 import Problem from "~/components/user-components/Problem.astro";
 import PracticeLink from "@/components/user-components/PracticeLink.astro";
 
-Как проверить сложный маршрут, не перестраивая чертёж после каждого поворота? Запишем изменения по горизонтали и вертикали отдельно. Используем координаты вектора, правило треугольника и геометрический смысл умножения на число.
+Как проверить сложный маршрут, не перестраивая чертёж после каждого поворота? Запишем изменения по горизонтали и вертикали отдельно. Используем [координаты вектора](/theory/elementary/geometry/plane_vectors/coordinates/), [правило треугольника](/theory/elementary/geometry/plane_vectors/addition/) и геометрический смысл [умножения на число](/theory/elementary/geometry/plane_vectors/scaling/).
 
 ## Почему координаты складываются
 
@@ -22,44 +22,46 @@ $$
 
 Второе следует из первого. Обращая стрелку, меняем местами начало и конец, так что обе разности координат меняют знак. Остаётся прибавить $-\vec{b}=(-p;-q)$.
 
-<svg
-  viewBox="0 0 360 204"
-  role="img"
-  aria-label="Первый шаг из O на четыре вправо и три вверх, второй из A на два вправо и два вниз. Конец B на шесть правее и на один выше O."
->
-  <g stroke="currentColor" fill="none" stroke-width="2">
-    <path d="M40 162H208V36H292V162" stroke-dasharray="5 4" />
-    <path d="M40 162L208 36l-11 2m11 -2 -5 10M208 36L292 120l-10 -3m10 3 -3 -10" />
-    <path
-      d="M40 162L292 120l-9 7m9 -7 -11 -3"
-      stroke="var(--lc-color-accent-text)"
-      stroke-width="3"
-    />
-  </g>
-  <g fill="currentColor" font-size="16" text-anchor="middle">
-    <text x="26" y="172">
-      {"O"}
-    </text>
-    <text x="208" y="23">
-      {"A(4; 3)"}
-    </text>
-    <text x="324" y="125">
-      {"B(6; 1)"}
-    </text>
-    <text x="247" y="26">
-      {"+2"}
-    </text>
-    <text x="313" y="80">
-      {"−2"}
-    </text>
-    <text x="121" y="185">
-      {"+4"}
-    </text>
-    <text x="187" y="104">
-      {"+3"}
-    </text>
-  </g>
-</svg>
+<figure>
+  <svg
+    viewBox="0 0 360 204"
+    role="img"
+    aria-label="Первый шаг из O на четыре вправо и три вверх, второй из A на два вправо и два вниз. Конец B на шесть правее и на один выше O."
+  >
+    <g stroke="currentColor" fill="none" stroke-width="2">
+      <path d="M40 162H208V36H292V162" stroke-dasharray="5 4" />
+      <path d="M40 162L208 36l-11 2m11 -2 -5 10M208 36L292 120l-10 -3m10 3 -3 -10" />
+      <path
+        d="M40 162L292 120l-9 7m9 -7 -11 -3"
+        stroke="var(--lc-color-accent-text)"
+        stroke-width="3"
+      />
+    </g>
+    <g fill="currentColor" font-size="16" text-anchor="middle">
+      <text x="26" y="172">
+        {"O"}
+      </text>
+      <text x="208" y="23">
+        {"A(4; 3)"}
+      </text>
+      <text x="324" y="125">
+        {"B(6; 1)"}
+      </text>
+      <text x="247" y="26">
+        {"+2"}
+      </text>
+      <text x="313" y="80">
+        {"−2"}
+      </text>
+      <text x="121" y="185">
+        {"+4"}
+      </text>
+      <text x="187" y="104">
+        {"+3"}
+      </text>
+    </g>
+  </svg>
+</figure>
 
 На рисунке $(4;3)+(2;-2)=(6;1)$. Проверка обратным действием даёт $(6;1)-(4;3)=(2;-2)$. По вертикали второй шаг частично погасил первый.
 
