@@ -1,0 +1,371 @@
+---
+title: "Основное тригонометрическое тождество"
+description: "Задачи с решениями по подтеме «Основное тригонометрическое тождество»."
+lastUpdated: 2026-12-29
+---
+
+import Problem from "~/components/user-components/Problem.astro";
+
+Теория: [Основное тригонометрическое тождество](/theory/elementary/geometry/solving_triangles/identity/)
+
+Пусть $0^\circ\le \alpha\le 180^\circ$, $s=\sin\alpha$, $c=\cos\alpha$. В выражениях с дробями и тангенсом учитывайте область определения.
+
+<Problem number="1" id="70ef5309-2ca6-40a9-9dff-f46829011ebe" difficulty="easy">
+
+Известно $s^2=3c^2$, угол тупой. Найдите $s-c$.
+
+<Fragment slot="answer">
+
+Имеем $4c^2=1$. Выбираем $c=-1/2$, $s=\sqrt3/2$. Разность равна $(\sqrt3+1)/2$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="2" id="de25f1ba-3a58-4e3b-8481-a18f7f9d515b" difficulty="easy">
+
+Могут ли $s=2/3$ и $\tg\alpha=-2$ описывать один угол?
+
+<Fragment slot="answer">
+
+Из отношения следует $c=-1/3$. Но $4/9+1/9\ne 1$, поэтому нет.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="3" id="b9e05ecc-3141-4e3c-ba5e-1db37a9804f9" difficulty="easy">
+
+Найдите все $k$, для которых $(c,s)=(3k,-4k)$.
+
+<Fragment slot="answer">
+
+Условие длины даёт $25k^2=1$. Из $-4k\ge 0$ остаётся $k=-1/5$. Точка лежит на верхней дуге.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="4" id="37b3fe1e-e2ed-4a41-bf1b-281c3b24d56c" difficulty="easy">
+
+Упростите $c^2/(1-s)$ и укажите, какое значение угла теряется при замене дроби многочленом.
+
+<Fragment slot="answer">
+
+Числитель $(1-s)(1+s)$. Получаем $1+s$ только при $\alpha\ne 90^\circ$. В этой точке исходная дробь отсутствует.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="5" id="76d3be31-7d9a-4bfc-a7dd-172642a8f297" difficulty="easy">
+
+Если $s+c=1/3$, найдите знак косинуса и произведение $sc$.
+
+<Fragment slot="answer">
+
+Возводим в квадрат. Из $1+2sc=1/9$ получаем $sc=-4/9$, поэтому при $s\ge 0$ косинус отрицателен.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="6" id="c01e9abf-5273-4882-a264-f89e2e9f22e5" difficulty="easy">
+
+Вычислите $(2s-c)^2+(s+2c)^2$ и объясните независимость от угла.
+
+<Fragment slot="answer">
+
+Смешанные слагаемые $-4sc$ и $4sc$ уничтожаются. Остаётся $5(s^2+c^2)=5$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="7" id="293ec9f1-8bdd-403a-8616-59b8c8295ea2" difficulty="easy">
+
+Чему равно $s^4+c^4$, если $\tg\alpha=3$?
+
+<Fragment slot="answer">
+
+Тогда $s=3c$, $10c^2=1$. Квадраты равны $9/10$ и $1/10$, сумма их квадратов $41/50$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="8" id="de7df670-789b-443e-8a6e-10d48d8b60a7" difficulty="easy">
+
+Определите, что больше, $1-s$ или $c^2$, и когда они равны.
+
+<Fragment slot="answer">
+
+Разность $c^2-(1-s)=s(1-s)\ge 0$. Равенство при $s=0$ или $1$, то есть при $0^\circ,90^\circ,180^\circ$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="9" id="17536032-0717-41c1-b97a-68073dbd1c6a" difficulty="easy">
+
+Могли ли оба значения $s,c$ после округления до сотых стать $0{,}71$?
+
+<Fragment slot="answer">
+
+Равные координаты при $45^\circ$ имеют значение $\sqrt2/2\approx 0{,}7071$. Это подходящий пример, хотя сумма квадратов округлений больше единицы.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="10" id="60a970a8-d9df-4a2a-872e-5e7e523ee3c0" difficulty="easy">
+
+Вычислите $1/(1+\tg^2\alpha)+s^2$ и определите, можно ли подставить $90^\circ$.
+
+<Fragment slot="answer">
+
+Первое слагаемое равно $c^2$ при $c\ne 0$. Сумма равна $1$, но подстановка $90^\circ$ в исходную запись невозможна.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="11" id="346e9333-2b34-41db-b24e-2302f06b27ab" difficulty="medium">
+
+Найдите множество значений $5s^2+2c^2$ при тупом угле.
+
+<Fragment slot="answer">
+
+Это $2+3s^2$. На открытой левой четверти каждая высота от нуля до единицы без концов достигается, значит, ответ $(2,5)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="12" id="a6c86ef8-fa33-4473-b3e9-b25a44edf4c2" difficulty="medium">
+
+Решите $\sqrt{1-s^2}=2s$ относительно $c$.
+
+<Fragment slot="answer">
+
+Слева модуль $c$. Из $c^2=4s^2$ следует $s=1/\sqrt5$. Подходят оба знака $c=\pm 2/\sqrt5$, поскольку обе части неотрицательны.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="13" id="24a15d78-b891-4c24-b55b-8ba5a266e121" difficulty="medium">
+
+При каких углах выполняется равенство $(1+c)/s=s/(1-c)$? Укажите, где только одна часть имеет смысл.
+
+<Fragment slot="answer">
+
+При $s\ne 0$ обе дроби определены и равны по $1-c^2=s^2$. При $0^\circ$ обе отсутствуют, при $180^\circ$ определена только правая. Ответ $0^\circ<\alpha<180^\circ$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="14" id="aca65daa-0cef-4946-a09c-650669b43c5f" difficulty="medium">
+
+Если $(s-c)/(s+c)=3$, найдите $\tg\alpha$ и проверьте допустимость.
+
+<Fragment slot="answer">
+
+Перенос даёт $s=-2c$. Тогда $c=-1/\sqrt5$, $s=2/\sqrt5$, поэтому знаменатель ненулевой и $\tg\alpha=-2$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="15" id="ace5d968-5c2f-4432-97b1-ff38674baaa1" difficulty="medium">
+
+Найдите все пары $(s,c)$ при $s+c=-1/5$.
+
+<Fragment slot="answer">
+
+После возведения в квадрат $sc=-12/25$. Корни $z^2+z/5-12/25=0$ равны $3/5,-4/5$. Синус неотрицателен, поэтому подходит только $(3/5,-4/5)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="16" id="724b3bf4-a57f-40e1-8436-e24258be7a74" difficulty="medium">
+
+Сколько углов удовлетворяют $s^2=c+k$ при $k=1$ и при $k=5/4$?
+
+<Fragment slot="answer">
+
+Подстановка даёт $c^2+c+k-1=0$. При $1$ получаем $0,-1$, то есть два угла. При $5/4$ двойной корень $-1/2$ задаёт один угол.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="17" id="bf9c8bfd-19e4-42ef-b935-e66d09b517c1" difficulty="medium">
+
+Зная $s^4-c^4=1/3$, найдите все значения $(s+c)^2$.
+
+<Fragment slot="answer">
+
+Разность четвёртых степеней равна $s^2-c^2$. Поэтому $s^2=2/3$, $c^2=1/3$. Оба знака косинуса допустимы, ответы $1\pm 2\sqrt2/3$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="18" id="27ffbdfd-5eb9-4b2a-8de3-da7c174079fb" difficulty="medium">
+
+Какое наибольшее значение имеет $s/(2+c)$? Укажите угол.
+
+<Fragment slot="answer">
+
+Из $(2+c)^2-3s^2=(2c+1)^2\ge 0$ и положительности знаменателя следует оценка $1/\sqrt3$. Равенство при $c=-1/2$, то есть $120^\circ$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="19" id="c287447a-91a4-4791-9311-8e0ae434063c" difficulty="medium">
+
+При $s\ne 0$ выполнено $s/c+c/s=-2$. Найдите угол.
+
+<Fragment slot="answer">
+
+Условие подразумевает также $c\ne 0$. Левая часть равна $1/(sc)$, значит, $sc=-1/2$ и $(s+c)^2=0$. Подходит $135^\circ$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="20" id="1c31afe3-51f4-49a6-aa92-ec6befcf7ea7" difficulty="medium">
+
+Определите знак $\sqrt{1+2sc}-s-c$ на всём промежутке.
+
+<Fragment slot="answer">
+
+Корень равен $\lvert s+c\rvert$. Разность положительна, когда $c<0$ и $c^2>s^2$, то есть при $135^\circ<\alpha\le 180^\circ$. Иначе равна нулю.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="21" id="9cd6037f-2553-4cce-ab6b-9c22d2188c79" difficulty="hard">
+
+Найдите все углы, для которых $s+c$ и $s-c$ одновременно целые.
+
+<Fragment slot="answer">
+
+Сумма квадратов этих целых равна $2$, поэтому оба по модулю равны $1$. Складывая и вычитая, получаем только точки на осях. Подходят $0^\circ,90^\circ,180^\circ$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="22" id="ed96fbf2-bdc7-4d1e-9834-1cebe60381ce" difficulty="hard">
+
+Докажите, что $3s-4c$ принимает максимум $5$, и найдите минимум.
+
+<Fragment slot="answer">
+
+Из $(3s-4c)^2+(4s+3c)^2=25$ верхняя граница $5$ достигается при $(s,c)=(3/5,-4/5)$. Для минимума оценка $-5$ груба. По $s\ge 0,c\le 1$ минимум $-4$ при $0^\circ$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="23" id="2285ce89-1c7b-4f25-864b-6dc3eeec51c1" difficulty="hard">
+
+Докажите, что при $s>0$ число $u=(1-c)/s$ однозначно определяет угол, и найдите все допустимые $u$.
+
+<Fragment slot="answer">
+
+Так как $(1-c)(1+c)=s^2$, имеем $u=s/(1+c)>0$. Подстановка даёт $c=(1-u^2)/(1+u^2)$, $s=2u/(1+u^2)$. Для любого $u>0$ квадраты в сумме дают единицу и синус положителен. Абсцисса определяет угол однозначно.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="24" id="ee12f589-9d84-4c7a-8571-74ad6fed6d07" difficulty="hard">
+
+Для каких $k$ равенство $s^4+c^4=k(s^6+c^6)$ имеет решение?
+
+<Fragment slot="answer">
+
+Положим $p=s^2c^2$. Из $(s^2-c^2)^2=1-4p$ следует $0\le p\le 1/4$, все значения возможны, так как $s^2=(1+\sqrt{1-4p})/2$ допустимо. Тогда $k=(1-2p)/(1-3p)=1+p/(1-3p)$ возрастает от $1$ до $2$. Обратно, $p=(k-1)/(3k-2)$ подходит на всём $[1,2]$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="25" id="f31fbb6e-5826-47f3-b156-47b4e262f870" difficulty="hard">
+
+Найдите все углы, при которых $s^6+c^6=sc$.
+
+<Fragment slot="answer">
+
+Пусть $p=sc$. Раскрывая куб суммы квадратов, получим $1-3p^2=p$. Отрицательный корень исключён положительностью левой части. Положительный $p=(\sqrt{13}-1)/6$ лежит между $0$ и $1/2$. Тогда $s+c=\sqrt{1+2p}$ и $s-c=\pm \sqrt{1-2p}$. Два угла задаются косинусами $(\sqrt{1+2p}\pm \sqrt{1-2p})/2$, обе пары положительны и удовлетворяют тождеству.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="26" id="1e6fd6e8-23ee-4aa6-b466-763628dc4fd0" difficulty="hard">
+
+Найдите наименьшее $K$, для которого $s^2\le K(1-c)$ при всех углах.
+
+<Fragment slot="answer">
+
+При $c<1$ нужно $K\ge 1+c$, поэтому $2$ подходит, в том числе при $c=1$. Любое меньшее $K$ опровергается выбором $c$ строго между $\max(-1,K-1)$ и $1$. Равенство при $c=1$ само по себе границы не определяет.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="27" id="1226dd70-0066-4994-bdf8-bc789aba0318" difficulty="hard">
+
+Решите $\sqrt{1+2sc}+\sqrt{1-2sc}=\sqrt3$.
+
+<Fragment slot="answer">
+
+Слева сумма модулей $s+c$ и $s-c$, равная удвоенному большему из $s$ и $\lvert c\rvert$ по разбору знаков. Больший модуль равен $\sqrt3/2$, меньший по тождеству $1/2$. Подходят $30^\circ,60^\circ,120^\circ,150^\circ$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="28" id="e8378a6b-4088-4ff9-8876-f3e145206b0f" difficulty="hard">
+
+При каких постоянных $a,b$ равенство $s^4+ac^4=b+2s^2$ верно для всех углов?
+
+<Fragment slot="answer">
+
+Подставив $s^2=1-c^2$, получаем $(1+a)c^4=b+1$. При $c=0$ необходимо $b=-1$, при $c=1$ необходимо $a=-1$. Эти значения обращают обе части преобразованного равенства в нуль тождественно.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="29" id="9fc2e750-b8a4-4a5a-9476-3f1b1816f894" difficulty="hard">
+
+Исследуйте число углов с $s+c=t$ при всех вещественных $t$.
+
+<Fragment slot="answer">
+
+Из $s-c=\pm \sqrt{2-t^2}$ следует $\lvert t\rvert\le \sqrt2$. Для каждого знака $2s=t\pm \sqrt{2-t^2}$, $2c=t\mp \sqrt{2-t^2}$, квадраты дают единицу. Оставляем $s\ge 0$. При $t<-1$ или $t>\sqrt2$ решений нет, при $-1\le t<1$ одно, при $1\le t<\sqrt2$ два, при $t=\sqrt2$ одно из-за совпадения знаков.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="30" id="1e5ce003-276d-4f9b-be14-c59fc493b864" difficulty="hard">
+
+Докажите $s^2c^2(1+4sc)\le 3/4$ и установите, может ли левая часть быть меньше $-1/4$.
+
+<Fragment slot="answer">
+
+Из $(s\pm c)^2\ge 0$ имеем $-1/2\le sc\le 1/2$. Первый множитель от нуля до $1/4$, второй от $-1$ до $3$. Поэтому границы $-1/4$ и $3/4$ верны даже при отрицательном втором множителе. Они достигаются при $135^\circ$ и $45^\circ$ соответственно.
+
+</Fragment>
+
+</Problem>

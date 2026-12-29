@@ -1,0 +1,371 @@
+---
+title: "Формулы приведения"
+description: "Задачи с решениями по подтеме «Формулы приведения»."
+lastUpdated: 2026-12-29
+---
+
+import Problem from "~/components/user-components/Problem.astro";
+
+Теория: [Формулы приведения](/theory/elementary/geometry/solving_triangles/reduction/)
+
+Все углы выражены в градусах и лежат от $0^\circ$ до $180^\circ$, включая аргументы функций. Если не сказано иначе, $0^\circ<x<90^\circ$.
+
+<Problem number="1" id="4c319d3f-b375-454d-8296-81ca01df7dfe" difficulty="easy">
+
+Вычислите $\cos150^\circ+\sin120^\circ-\tg135^\circ$.
+
+<Fragment slot="answer">
+
+Первые два слагаемых равны $-\sqrt3/2$ и $\sqrt3/2$. Тангенс равен $-1$, ответ $1$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="2" id="7081dc89-1a12-4e4b-89a3-4825d2f78ed2" difficulty="easy">
+
+Сравните $\sin112^\circ$ и $\cos19^\circ$ без таблиц.
+
+<Fragment slot="answer">
+
+Первое число равно $\cos22^\circ$. Косинус убывает, значит, второе больше.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="3" id="f49d61ff-71a8-4ef7-82fe-639b13dbc2f8" difficulty="easy">
+
+Упростите $\tg (90^\circ+x)\tg (180^\circ-x)$ и проверьте знаки.
+
+<Fragment slot="answer">
+
+Множители $-\cos x/\sin x$ и $-\sin x/\cos x$ отрицательны и определены. Их произведение равно $1$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="4" id="d8e815f2-1ceb-4c56-8a9d-feb5b4168080" difficulty="easy">
+
+Известно $\cos (90^\circ+x)=-3/5$. Найдите $\tg (180^\circ-x)$.
+
+<Fragment slot="answer">
+
+Имеем $\sin x=3/5$, $\cos x=4/5$. Тангенс искомого угла равен $-3/4$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="5" id="9b9466c1-c0a1-4368-8b58-eb8bb4b51936" difficulty="easy">
+
+Два угла дают в сумме $180^\circ$. Меньший имеет тангенс $\sqrt3$. Найдите разность косинусов в порядке от большего угла к меньшему.
+
+<Fragment slot="answer">
+
+Меньший угол $60^\circ$, больший $120^\circ$. Их косинусы противоположны, разность $-1/2-1/2=-1$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="6" id="45a7a2d3-7368-4230-87f6-8539598bb125" difficulty="easy">
+
+Выразите $\sin (90^\circ-x)-\cos (180^\circ-x)$ через одну функцию. Найдите $x$, если разность равна $1$.
+
+<Fragment slot="answer">
+
+Получаем $2\cos x=1$. На остром промежутке единственный ответ $60^\circ$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="7" id="fd3a0350-9c49-48b0-a11a-4c28a12a9e1f" difficulty="easy">
+
+Почему $\sin^2 17^\circ+\sin^2 73^\circ+\cos^2 90^\circ$ целое?
+
+<Fragment slot="answer">
+
+Второе слагаемое равно $\cos^2 17^\circ$, последнее нулевое. По тождеству сумма равна $1$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="8" id="6dd1b20e-6fdc-416d-8656-9a6b497ba67d" difficulty="easy">
+
+Найдите $\tg8^\circ+\tg82^\circ+\tg98^\circ+\tg172^\circ$ без округления.
+
+<Fragment slot="answer">
+
+Объединяем углы попарно до $180^\circ$. В каждой паре тангенсы определены и противоположны, ответ нуль.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="9" id="d65a1e17-7f48-4e89-a631-684ae6ad4194" difficulty="easy">
+
+Зенитный угол равен $90^\circ+x$. Горизонтальное расстояние равно $12$, понижение $5$. Выразите тангенс зенитного угла через эти числа.
+
+<Fragment slot="answer">
+
+Для угла понижения $\tg x=5/12$. Отсчёт от вертикали даёт $-1/\tg x=-12/5$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="10" id="81d5841d-5590-43c0-91cc-03def4faf7aa" difficulty="easy">
+
+Упростите $\sin (180^\circ-x)/\cos (90^\circ+x)+\cos (90^\circ-x)/\sin x$.
+
+<Fragment slot="answer">
+
+Первая дробь равна $\sin x/(-\sin x)=-1$, вторая $1$. Синус острого угла ненулевой, сумма нуль.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="11" id="a5546b81-d3ab-47ff-ac9f-d39ea0d007cb" difficulty="medium">
+
+Найдите все $x$, если $\sin (3x)=\sin x$ и $3x\le 180^\circ$.
+
+<Fragment slot="answer">
+
+Равные ординаты дают либо $3x=x$, либо $3x=180^\circ-x$. Нуль исключён, остаётся $45^\circ$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="12" id="ab0ac4b1-41ff-4772-93cf-5eef6ed23aaf" difficulty="medium">
+
+Решите $\cos (2x)=-\sin x$.
+
+<Fragment slot="answer">
+
+Справа $\cos (90^\circ+x)$. По однозначности $2x=90^\circ+x$, но $90^\circ$ исключён. Решений нет.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="13" id="c432a72b-3aa0-4eb3-a08b-582e25e5f5a7" difficulty="medium">
+
+В треугольнике $\sin A=\cos B>0$. Каким может быть $C$?
+
+<Fragment slot="answer">
+
+Угол $B$ острый. Из $\sin A=\sin (90^\circ-B)$ получаем $A=90^\circ-B$ или $90^\circ+B$. Поэтому $C=90^\circ$ или $90^\circ-2B$ при $0^\circ<B<45^\circ$. Реализуется любой острый угол и прямой.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="14" id="34c92204-ea40-4282-8fe7-173140ab5097" difficulty="medium">
+
+Для $0^\circ\le u\le 90^\circ$ сравните области определения $\tg (90^\circ+u)$ и $-1/\tg u$. При каких $u$ значения равны?
+
+<Fragment slot="answer">
+
+Первая запись исключает лишь нуль. Вторая исключает также $90^\circ$, где внутренний тангенс отсутствует. На общем открытом промежутке обе равны $-\cos u/\sin u$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="15" id="5274170a-c079-4e5a-8c76-66a8b8d47b3b" difficulty="medium">
+
+Найдите сумму $\cos1^\circ+\cos2^\circ+\ldots+\cos120^\circ$ в виде суммы не более чем $59$ косинусов острых углов.
+
+<Fragment slot="answer">
+
+Углы от $60^\circ$ до $120^\circ$ разбиваются на пары с суммой $180^\circ$ и середину $90^\circ$. Их вклад нулевой, остаются углы от $1^\circ$ до $59^\circ$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="16" id="01572c1a-26c6-4662-a74b-3f1fcb83fee6" difficulty="medium">
+
+При каких $x$ выполнено $\sin (90^\circ+x)>\sin (180^\circ-x)$?
+
+<Fragment slot="answer">
+
+Нужно $\cos x>\sin x=\cos (90^\circ-x)$. Убывание даёт $x<90^\circ-x$, то есть $0^\circ<x<45^\circ$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="17" id="a87ed53b-88ea-4069-9bd0-d334c44dc3d2" difficulty="medium">
+
+Если $\tg (180^\circ-x)+\tg (90^\circ+x)=-5/2$, найдите $x$ через его тангенс. Сколько ответов?
+
+<Fragment slot="answer">
+
+При $t=\tg x>0$ имеем $t+1/t=5/2$, откуда $t=2$ или $1/2$. Каждое положительное отношение катетов задаёт один острый угол. Ответов два.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="18" id="50515c24-eb13-401e-ba56-b79dac95a41c" difficulty="medium">
+
+Хорда длины $8$ видна из точки окружности под углом $130^\circ$. Выразите расстояние от центра до хорды через тангенс острого угла.
+
+<Fragment slot="answer">
+
+С другой дуги угол равен $50^\circ$, меньший центральный угол $100^\circ$. Половина хорды $4$ лежит напротив $50^\circ$ в прямоугольном треугольнике. Расстояние $4/\tg50^\circ=4\tg40^\circ$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="19" id="4453d1d0-27e4-45f9-8604-2442cdacc98d" difficulty="medium">
+
+Докажите, что направления $x$ и $90^\circ+x$ имеют противоположные по знаку тангенсы. При каком $x$ сумма отрицательна?
+
+<Fragment slot="answer">
+
+Сумма $t-1/t$ при $t=\tg x>0$. Знаки различны, сумма отрицательна при $t<1$, когда противолежащий катет меньше прилежащего, то есть $x<45^\circ$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="20" id="1cd44808-37a3-4419-8148-047102510b37" difficulty="medium">
+
+При каких $x$ максимум из $\cos (90^\circ-x)$ и $\sin (90^\circ+x)$ равен $\sqrt3/2$?
+
+<Fragment slot="answer">
+
+Это больший из $\sin x,\cos x$. Одно из них должно равняться $\sqrt3/2$, второе тогда $1/2$. Подходят $30^\circ$ и $60^\circ$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="21" id="3fe74948-19a9-483a-9fef-c99a39ebe0a2" difficulty="hard">
+
+Можно ли переставить числа $\sin1^\circ,\sin2^\circ,\ldots,\sin89^\circ$ так, чтобы сумма произведений каждого исходного числа на стоящее теперь на том же месте равнялась $45$?
+
+<Fragment slot="answer">
+
+Для пар $a,b$ имеем $2ab\le a^2+b^2$. Поэтому сумма не больше суммы исходных квадратов. Попарно дополняя углы до $90^\circ$, получаем $44+1/2<45$. Нельзя.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="22" id="671fb6e4-4e48-442d-b487-d2f4eb84ffbe" difficulty="hard">
+
+Найдите сумму квадратов синусов целых углов от $0^\circ$ до $180^\circ$ включительно, кратных $6^\circ$.
+
+<Fragment slot="answer">
+
+Отражение относительно вертикали удваивает сумму от $0^\circ$ до $84^\circ$ с шагом $6^\circ$, а $90^\circ$ даёт единицу. Внутри $6^\circ,\ldots,84^\circ$ семь пар дополнительных до прямого углов. Ответ $2\cdot 7+1=15$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="23" id="268c71b2-76a7-472b-96ff-388ddc6168eb" difficulty="hard">
+
+Докажите, что $\tg x+\tg (90^\circ-x)\ge 2$. При каком $x$ разность между левой частью и $2$ равна $1$?
+
+<Fragment slot="answer">
+
+Разность равна $(t-1)^2/t$ при $t=\tg x>0$. Для единицы получаем $t^2-3t+1=0$. Оба корня $(3\pm \sqrt5)/2$ положительны и взаимно обратны, поэтому задают два дополняющих друг друга острых угла.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="24" id="8f989e35-cb78-441c-90d7-cfb806e89c18" difficulty="hard">
+
+В треугольнике $\sin A=\sin B$ и $\cos C=-\sin A$. Определите все углы.
+
+<Fragment slot="answer">
+
+Смежность $A,B$ невозможна, значит, $A=B<90^\circ$. Из $\cos C=\cos (90^\circ+A)$ следует $C=90^\circ+A$. Получаем $3A=90^\circ$, то есть $30^\circ,30^\circ,120^\circ$. Эти углы подходят.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="25" id="20e2ed23-1de3-4d5e-a4d3-1ca5e276345b" difficulty="hard">
+
+Вычислите произведение всех определённых тангенсов целых углов от $1^\circ$ до $179^\circ$.
+
+<Fragment slot="answer">
+
+В левой четверти $89$ отрицательных множителей. После отражения их модули повторяют острые. В острой части $44$ пары с произведением $1$ и $\tg45^\circ=1$. Полный ответ $-1$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="26" id="04bd1968-13c1-4286-ab0a-f282f2301d45" difficulty="hard">
+
+Пусть $0^\circ<x<y<90^\circ$. Докажите $\sin (90^\circ+x)\sin (180^\circ-y)>\sin (90^\circ+y)\sin (180^\circ-x)$ и исследуйте случай $y=90^\circ$.
+
+<Fragment slot="answer">
+
+После приведения сравниваем $\cos x\sin y$ и $\cos y\sin x$. Оба множителя слева строго больше соответствующих справа, все положительны. При $y=90^\circ$ левая часть $\cos x>0$, правая нулевая. Делить на $\cos y$ на границе нельзя.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="27" id="47ad6823-27e5-4bc9-8091-48d4f10d8f1a" difficulty="hard">
+
+На верхней единичной дуге три разные точки имеют одинаковую сумму модулей координат. Докажите, что среди соответствующих углов есть два с суммой $180^\circ$.
+
+<Fragment slot="answer">
+
+Отразим левые точки вправо. Для неотрицательных координат $u,v$ сумма фиксирована, а $2uv=(u+v)^2-1$. Поэтому они корни одного квадратного уравнения, возможны не более двух упорядоченных пар. Две из трёх точек совпадут после отражения и были симметричны.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="28" id="ee06e25b-c7c1-4811-a4c6-267d5c495b44" difficulty="hard">
+
+Вычислите сумму $1/(1+\tg1^\circ)+\ldots+1/(1+\tg89^\circ)$. Обоснуйте, можно ли дописать таким же способом члены для $0^\circ$ и $90^\circ$.
+
+<Fragment slot="answer">
+
+Пара с тангенсами $t,1/t$ даёт $1/(1+t)+t/(1+t)=1$. Остаётся половина при $45^\circ$, сумма $89/2$. Для $0^\circ$ член равен $1$, для $90^\circ$ исходное выражение отсутствует, так что дополнить пару нельзя.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="29" id="cebc931d-9511-475c-9b08-e4f4597f452b" difficulty="hard">
+
+Сколько целых $k$ от $1$ до $60$ удовлетворяют $\sin (3k^\circ)>\sin (2k^\circ)$?
+
+<Fragment slot="answer">
+
+Больше синус у угла, который ближе к $90^\circ$ по симметрии и строгому росту на первой четверти. Сравнивая квадраты отклонений, получаем $(3k-90)^2-(2k-90)^2=k(5k-180)<0$. Подходят $1,\ldots,35$, всего $35$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="30" id="2a79bf0f-4386-4397-8653-ce6cdbc4edd0" difficulty="hard">
+
+Угол $u$ от $0^\circ$ до $180^\circ$ разрешено заменять на $180^\circ-u$ и, если $u\le 90^\circ$, на $90^\circ-u$. Для каких исходных углов можно получить ровно два разных значения, считая исходное?
+
+<Fragment slot="answer">
+
+Приведём исходный угол отражением к $v\le 90^\circ$. Обе операции сохраняют набор $v,90^\circ-v,90^\circ+v,180^\circ-v$, и каждый его элемент достижим. При $v=0^\circ$ три значения, при $v=45^\circ$ два, иначе четыре. Ответ $45^\circ$ и $135^\circ$.
+
+</Fragment>
+
+</Problem>

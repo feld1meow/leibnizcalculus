@@ -1,0 +1,371 @@
+---
+title: "Теорема синусов"
+description: "Задачи с решениями по подтеме «Теорема синусов»."
+lastUpdated: 2026-12-29
+---
+
+import Problem from "~/components/user-components/Problem.astro";
+
+Теория: [Теорема синусов](/theory/elementary/geometry/solving_triangles/sine_law/)
+
+В треугольнике $ABC$ обозначения $a,b,c$ соответствуют углам $A,B,C$, а $R$ — радиус описанной окружности. Длины даны в одной единице.
+
+<Problem number="1" id="c92ab8d5-2262-42ef-8cf6-6879184a9f6a" difficulty="easy">
+
+При $A=30^\circ,B=105^\circ,c=8$ найдите $a$.
+
+<Fragment slot="answer">
+
+Третий угол $45^\circ$. Тогда $a=8\sin30^\circ/\sin45^\circ=4\sqrt2$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="2" id="893f72d2-57de-4ca1-905b-6106b2edec61" difficulty="easy">
+
+Найдите диаметр описанной окружности треугольника со стороной $9$ напротив угла, смежного с внешним углом $60^\circ$.
+
+<Fragment slot="answer">
+
+Внутренний угол равен $120^\circ$. Диаметр $9/\sin120^\circ=6\sqrt3$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="3" id="66568edf-d603-4650-b50a-0795154f6537" difficulty="easy">
+
+При $R=5$, $a=5\sqrt3$ и $b>a$ найдите $A$.
+
+<Fragment slot="answer">
+
+Синус угла $A$ равен $\sqrt3/2$. Вариант $120^\circ$ исключён, поскольку $B>A$. Остаётся $60^\circ$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="4" id="176458ca-12f0-4c7e-879d-1af165edd4dd" difficulty="easy">
+
+Если $\sin A:\sin B:\sin C=3:4:5$, а периметр $48$, найдите радиус.
+
+<Fragment slot="answer">
+
+Стороны в том же отношении, поэтому равны $12,16,20$. По обратной теореме Пифагора угол напротив $20$ прямой, $R=10$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="5" id="1dbec96b-3ba3-4b88-8230-cbb529de3d89" difficulty="easy">
+
+В треугольнике $B=45^\circ$, $a=8$, $b=4$. Существует ли такое сочетание?
+
+<Fragment slot="answer">
+
+Из теоремы $\sin A=8\sin45^\circ/4=\sqrt2>1$. Треугольника нет.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="6" id="1ec97c7a-728e-49af-91ab-97c4b43be008" difficulty="easy">
+
+Хорда равна радиусу. Найдите оба вписанных угла, под которыми её можно видеть с двух разных дуг.
+
+<Fragment slot="answer">
+
+Дополним хорду до вписанного треугольника. Синус угла равен $1/2$, а разные дуги дают углы с суммой $180^\circ$. Ответ $30^\circ,150^\circ$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="7" id="be93619c-a707-4285-850c-8f2b61784c48" difficulty="easy">
+
+В двух треугольниках стороны напротив углов $30^\circ$ и $45^\circ$ равны. Найдите отношение радиусов в том же порядке.
+
+<Fragment slot="answer">
+
+Приравниваем $2R_1\sin30^\circ=2R_2\sin45^\circ$. Отсюда $R_1/R_2=\sqrt2$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="8" id="5c4e57f2-b986-4238-a9f3-4ea43b4f92f1" difficulty="easy">
+
+Известно $A=45^\circ,B=60^\circ,a+b=10$. Найдите $b$.
+
+<Fragment slot="answer">
+
+Отношение $a:b=\sqrt2:\sqrt3$. Делим сумму пропорционально этим числам, получаем $b=10\sqrt3/(\sqrt2+\sqrt3)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="9" id="9c1a820b-c098-4826-b9b9-05baa6886776" difficulty="easy">
+
+Если $a=12$ и $\cos A=-3/5$, найдите наибольшую возможную длину хорды описанной окружности.
+
+<Fragment slot="answer">
+
+Имеем $\sin A=4/5$. Самая длинная хорда — диаметр $12/(4/5)=15$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="10" id="09979541-ed52-41cf-86eb-d1b358480dce" difficulty="easy">
+
+Вписанный четырёхугольник $ABCD$ имеет $\angle ACB=30^\circ,\angle CAD=45^\circ$, $CD=6$. Найдите $AB$.
+
+<Fragment slot="answer">
+
+У треугольников общая окружность, поэтому $AB/CD=\sin30^\circ/\sin45^\circ$. Получаем $3\sqrt2$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="11" id="b78d9707-fffd-4966-a887-494c8bc9a4b5" difficulty="medium">
+
+При $A=30^\circ$, $a=8$ найдите все $b$, при которых имеются два решения и в одном из них $B=45^\circ$.
+
+<Fragment slot="answer">
+
+Указанный угол требует $b=16\sin45^\circ=8\sqrt2$. Второй кандидат $135^\circ$ оставляет для $C$ угол $15^\circ$, поэтому длина подходит и единственна.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="12" id="4221e496-c742-42aa-ba4c-600d9111b580" difficulty="medium">
+
+Стороны $5,6,7$ даны без углов. Найдите $R$.
+
+<Fragment slot="answer">
+
+Напротив $7$ косинус $(25+36-49)/60=1/5$, синус $2\sqrt6/5$. Тогда $R=35/(4\sqrt6)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="13" id="f686e21e-e66c-40b5-a523-0e18d8434aeb" difficulty="medium">
+
+Равнобедренный треугольник вписан в окружность радиуса $10$. Основание $16$. Найдите все длины боковой стороны.
+
+<Fragment slot="answer">
+
+Расстояние от центра до основания $\sqrt{100-64}=6$. Вершина на одном из концов перпендикулярного диаметра, высота $4$ или $16$. По Пифагору стороны $4\sqrt5$ или $8\sqrt5$. В обоих случаях синус угла при вершине равен $16/20$ по теореме синусов.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="14" id="cd165926-e7fa-4fec-bb00-4e55904d82e7" difficulty="medium">
+
+Высота $CH$ падает внутрь $AB$. При $A=45^\circ,B=30^\circ,CH=6$ определите отношение $R$ к $AB$, не используя таблицу для $105^\circ$.
+
+<Fragment slot="answer">
+
+Имеем $BC=12$, $AB=6+6\sqrt3$. По паре $BC,A$ находим $R=6\sqrt2$. Искомое отношение $\sqrt2/(1+\sqrt3)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="15" id="7e91e17a-6bc9-44c7-b00e-8170b3ef6111" difficulty="medium">
+
+Известно $\sin A=3/5$, $\sin B=4/5$, причём $A<B$. Найдите все $C$.
+
+<Fragment slot="answer">
+
+Острые кандидаты $u,v$ дополняют друг друга до $90^\circ$ по треугольнику $3,4,5$, $u<v$. Угол $A$ не может быть тупым. При $B=v$ получаем $90^\circ$, при $B=180^\circ-v$ получаем $v-u$, положительный угол с косинусом $24/25$ по теореме косинусов для единичных радиусов с концами $(4/5,3/5),(3/5,4/5)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="16" id="71c1c23a-33f0-474e-8bfc-67b604d638aa" difficulty="medium">
+
+В треугольнике $A=60^\circ$, $R=7$, $b+c=21$. Определите $b,c$.
+
+<Fragment slot="answer">
+
+Сторона $a=7\sqrt3$. Тогда $147=441-3bc$, откуда $bc=98$. Числа $7,14$ в любом порядке подходят по теореме косинусов и формуле радиуса.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="17" id="52fabf76-c3c9-445e-a95e-47c54e3629f5" difficulty="medium">
+
+Точка $D$ лежит внутри отрезка $BC$. Луч $AD$ делит угол $A$ на $30^\circ$ у $AB$ и $45^\circ$ у $AC$. При $AB=6,AC=4$ найдите $BD/DC$.
+
+<Fragment slot="answer">
+
+В двух малых треугольниках $BD=6\sin30^\circ/\sin\angle ADB$, $DC=4\sin45^\circ/\sin\angle ADC$. Смежные углы имеют равные синусы. Отношение $3/(2\sqrt2)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="18" id="e5372e89-e1e0-4637-9a14-91a9256650cc" difficulty="medium">
+
+Окружности, описанные около $ABD$ и $ACD$, имеют радиусы $3,5$. Точка $D$ внутри $BC$. Найдите $AB/AC$ и объясните, зависит ли оно от $AD$.
+
+<Fragment slot="answer">
+
+Для сторон $AB$ и $AC$ углы при $D$ смежные. Сократив их одинаковые синусы, получим отношение диаметров $3/5$. Длина $AD$ не нужна.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="19" id="4c0fbc4c-782c-4e5c-9d81-4e505ee7b8e0" difficulty="medium">
+
+Две хорды $AB,AC$ длиной $6,8$ выходят из одной точки окружности радиуса $5$. Найдите возможные длины $BC$.
+
+<Fragment slot="answer">
+
+Пусть $D$ диаметрально противоположна $A$. Если $B,C$ по разные стороны от $AD$, то углы $BAD,CAD$ дополняют друг друга до прямого и $BC=10$. Если по одну, проекции $AB,AC$ на $AD$ равны $36/10,64/10$, высоты обе $48/10$. Тогда $BC=14/5$. Других расположений с точностью до отражения нет.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="20" id="15459b91-2229-4bd3-8a15-1e5d1c32b5e2" difficulty="medium">
+
+Для $A=120^\circ$ установите точный диапазон $b/R$.
+
+<Fragment slot="answer">
+
+Имеем $0^\circ<B<60^\circ$, поэтому $0<b/R=2\sin B<\sqrt3$. Обратно, для любой такой величины есть острый $B<60^\circ$, и положительный оставшийся угол завершает построение.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="21" id="79806485-ec31-4414-b846-6bf9f5589018" difficulty="hard">
+
+Внутри $ABC$ точка $P$. Докажите, что произведение $\frac{\sin\angle BAP}{\sin\angle PAC}\cdot \frac{\sin\angle CBP}{\sin\angle PBA}\cdot \frac{\sin\angle ACP}{\sin\angle PCB}$ равно единице.
+
+<Fragment slot="answer">
+
+В треугольнике $ABP$ отношение $\sin\angle BAP/\sin\angle PBA=BP/AP$. Перегруппируем остальные множители так же по треугольникам $BCP,CAP$. Получим $(BP/AP)(CP/BP)(AP/CP)=1$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="22" id="ca6fd442-962f-4744-9fbc-d838f1617e86" difficulty="hard">
+
+Два луча $AD,AE$ внутри угла $A$ симметричны относительно его биссектрисы и пересекают $BC$. Докажите $BD\cdot BE/(DC\cdot EC)=c^2/b^2$.
+
+<Fragment slot="answer">
+
+По теореме синусов в частях треугольника, как в задаче 17, $BD/DC=c\sin\angle BAD/(b\sin\angle DAC)$. Для $E$ формула такая же, но синусы меняются местами по симметрии. Умножение даёт требуемое даже при совпадении лучей.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="23" id="d0c42ca1-85a7-4629-9ae2-f6bdf6da7f74" difficulty="hard">
+
+Для выпуклого вписанного $ABCD$ докажите $AC\cdot BD=AB\cdot CD+AD\cdot BC$.
+
+<Fragment slot="answer">
+
+Выберем $K$ на $AC$ так, чтобы $\angle ABK=\angle DBC$. Угол $BAK$ равен $BDC$ по общей хорде. Поэтому $ABK$ подобен $DBC$, откуда $AK\cdot BD=AB\cdot CD$. Далее $\angle KBC=\angle ABD$ и $\angle BCK=\angle BDA$, значит, $KBC$ подобен $ABD$, $KC\cdot BD=AD\cdot BC$. Складываем. Использованы те же равенства вписанных углов, что в доказательстве теоремы синусов.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="24" id="312bbbfb-3346-420d-b770-4fbd5b36b1ab" difficulty="hard">
+
+В остроугольном треугольнике высоты пересекаются в $H$. Докажите, что окружности $ABC,ABH,BCH,CAH$ имеют равные радиусы.
+
+<Fragment slot="answer">
+
+Из перпендикулярности $\angle AHB=180^\circ-C$. В двух окружностях хорда $AB$ видна под углами с равными синусами, поэтому диаметры равны $AB/\sin C$. Для остальных пар повторяем с хордами $BC,CA$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="25" id="52bb9939-e80b-4f21-a7e3-3f3d07858c23" difficulty="hard">
+
+Найдите минимум наибольшей стороны среди всех остроугольных треугольников, вписанных в окружность радиуса $R$. Сохранится ли оценка без ограничения на углы?
+
+<Fragment slot="answer">
+
+Наибольший угол не меньше $60^\circ$ и острый, поэтому сторона не меньше $\sqrt3R$. Равенство только у равностороннего. Без ограничения возьмём углы $15^\circ,15^\circ,150^\circ$. Наибольшая сторона $2R\sin150^\circ=R$, оценка нарушена.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="26" id="42213af6-a5fd-4131-be26-5cd8bdecf6aa" difficulty="hard">
+
+Докажите, что $\sin A+\sin B>\sin C$, и найдите наибольшую постоянную $k$, для которой $\sin A+\sin B\ge k\sin C$ во всех треугольниках.
+
+<Fragment slot="answer">
+
+Деление $a+b>c$ на $2R$ даёт строгое неравенство. При $a=b=1$ и $c$ сколь угодно близком к $2$ снизу отношение равно $2/c$. Для $k>1$ можно взять $2/k<c<2$. Значит, максимум $k=1$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="27" id="276ee4db-45d1-4da1-827b-5feda343661c" difficulty="hard">
+
+Через вершину $A$ равностороннего $ABC$ и точку $P$ на дуге $BC$, не содержащей $A$, проведена прямая. Докажите $AP=BP+CP$ и найдите максимум суммы при фиксированной стороне $a$.
+
+<Fragment slot="answer">
+
+Для внутренней точки дуги применим равенство задачи 23 к $ABPC$. Сокращая $a$, получаем утверждение, на концах оно также верно. Максимум $AP$ равен диаметру $a/\sin60^\circ=2a/\sqrt3$. Противоположная $A$ точка лежит в середине указанной дуги.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="28" id="bf79065f-9806-45e8-ad3c-ffe04740dcf3" difficulty="hard">
+
+Даны $a,b$ и $R$ при $0<a<b<2R$. Докажите, что существует ровно два треугольника, и найдите сумму их углов $C$ через острый угол $u$ с $\sin u=a/(2R)$.
+
+<Fragment slot="answer">
+
+Пусть острый $v$ задаётся $\sin v=b/(2R)$. Тогда $u<v$. Угол $A$ обязан быть $u$, поскольку $180^\circ-u+v>180^\circ$. Оба варианта $B=v,180^\circ-v$ допустимы. Каждый задаёт единственную фигуру по стороне и двум углам, причём диаметр и $b$ восстанавливаются теоремой. Сумма углов $C$ равна $180^\circ-2u$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="29" id="ec3008ad-50ae-46de-af8a-f96250118f03" difficulty="hard">
+
+Пусть $A=2B$. Докажите $a^2=b(b+c)$, используя деление угла пополам.
+
+<Fragment slot="answer">
+
+Проведём биссектрису $AD$. Тогда $AD=BD$ по углам $B$. Треугольники $ACD$ и $BCA$ подобны, поэтому $CD=b^2/a$ и $AD=bc/a$. Складывая $BD+CD=a$, получим равенство.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="30" id="4f541be8-5764-4d6d-a2d7-acbd5c65df75" difficulty="hard">
+
+Докажите обратное утверждение к задаче 29 без предположения об остроте угла $A$.
+
+<Fragment slot="answer">
+
+Из $a^2=b(b+c)$ имеем $a>b$. На $BC$ отложим от $C$ отрезок $CD=b^2/a<a$. Тогда $CD/CA=CA/CB$, угол при $C$ общий. Из подобия $ACD$ и $BCA$ следует $\angle CAD=B$, $AD=bc/a$. Одновременно $BD=a-b^2/a=bc/a$. Значит, $\angle BAD=B$, откуда $A=2B$.
+
+</Fragment>
+
+</Problem>
