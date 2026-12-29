@@ -1,0 +1,371 @@
+---
+title: "Хорды и подобные треугольники в окружности"
+description: "Задачи с решениями по подтеме «Хорды и подобные треугольники в окружности»."
+lastUpdated: 2026-12-29
+---
+
+import Problem from "~/components/user-components/Problem.astro";
+
+Теория: [Хорды и подобные треугольники в окружности](/theory/elementary/geometry/circle_theorems/similar_chords/)
+
+Если не указано иное, хорды $AB$ и $CD$ пересекаются внутри круга в точке $P$. Вершины идут по окружности в порядке $A,C,B,D$. Обозначим $k=AC/DB$, $m=AD/CB$. Площадь треугольника $XYZ$ обозначаем $S_{XYZ}$.
+
+<Problem number="1" id="aa3fb22c-79aa-487b-83b7-7e670e36eee0" difficulty="easy">
+
+Угол $APC$ равен $74^\circ$, а угол $PDB$ на $12^\circ$ больше угла $PBD$. Найдите угол $PAC$.
+
+<Fragment slot="answer">
+
+В треугольнике $DPB$ на два угла остаётся $106^\circ$. Больший равен $(106^\circ+12^\circ)/2=59^\circ$. По подобию это и есть угол $PAC$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="2" id="6e272496-f218-4876-a738-e7e3f2ae3af0" difficulty="easy">
+
+Отрезки $PC$ и $PB$ относятся как $4:7$. Хорда $DB$ длиннее $AC$ на $9$. Найдите сумму этих хорд.
+
+<Fragment slot="answer">
+
+По подобию $AC:DB=4:7$. Разность в три доли равна $9$, значит, сумма в одиннадцать долей равна $33$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="3" id="4e84c62f-c19a-4864-a165-aabf75f69bec" difficulty="easy">
+
+Площади $APC$ и $DPB$ относятся как $9:16$. Сумма их периметров равна $84$. Найдите меньший периметр.
+
+<Fragment slot="answer">
+
+Периметры относятся как $k=\sqrt{9/16}=3/4$. Меньший равен $84\cdot3/7=36$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="4" id="393e63a4-2923-497b-9bcc-12033db54d07" difficulty="easy">
+
+Биссектриса угла $APC$ делит $AC$ в отношении $2:3$ от $A$. Как разделит $DB$ биссектриса угла $DPB$, если $DB=15$?
+
+<Fragment slot="answer">
+
+По теореме о биссектрисе $PA:PC=2:3$. По подобию $PD:PB=2:3$. На $DB$ получатся части $6$ от $D$ и $9$ от $B$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="5" id="62ae0dbe-42a6-4c10-9892-b4effed58506" difficulty="easy">
+
+Хорды перпендикулярны, $PA=6$, $PC=8$, $DB=15$. Найдите $PB$.
+
+<Fragment slot="answer">
+
+По теореме Пифагора $AC=10$. Коэффициент $k=2/3$, поэтому $PB=PC/k=12$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="6" id="978ae0ad-7d5f-44fd-b7ae-6f5108be5a31" difficulty="easy">
+
+Известно, что $PA=5$, $PC=8$, $AD+CB=39$. Найдите $CB$.
+
+<Fragment slot="answer">
+
+Во второй паре $\triangle APD\sim\triangle CPB$, поэтому $m=PA/PC=5/8$. Получаем $CB=39\cdot8/13=24$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="7" id="101ffb17-a764-4537-8d01-7d7eadac5678" difficulty="easy">
+
+Могут ли одновременно выполняться $PA=3$, $PC=7$, $PD=6$, $DB=20$?
+
+<Fragment slot="answer">
+
+Тогда $k=PA/PD=1/2$ и $AC=10$. Но $PA+PC=10$, поэтому треугольник $APC$ вырожден. Это невозможно.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="8" id="b0beb607-d060-49d2-99e7-9f0bc8fd2e13" difficulty="easy">
+
+Высота из $A$ к $PC$ равна $6$, а $PC:PB=3:5$. Найдите расстояние от $D$ до прямой $AB$.
+
+<Fragment slot="answer">
+
+У подобных треугольников $APC$ и $DPB$ основаниям $PC,PB$ соответствуют высоты из $A,D$. Их отношение $3:5$, поэтому расстояние равно $10$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="9" id="8bafc6a3-e3d7-482d-b7d6-17e76551530b" difficulty="easy">
+
+Известно, что $PA=PC$ и $\angle PBD=37^\circ$. Найдите угол $APC$ и сравните $PB$ с $PD$.
+
+<Fragment slot="answer">
+
+В треугольнике $APC$ углы при основании равны, причём $\angle PCA=\angle PBD$. Поэтому $\angle APC=106^\circ$. Подобный треугольник $DPB$ тоже равнобедренный, $PB=PD$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="10" id="c902eadf-c126-4349-8546-bb7949c5b0f4" difficulty="easy">
+
+Пусть $AB$ — диаметр и $\angle CAB=32^\circ$. Найдите угол $PBC$, а затем угол $PDA$.
+
+<Fragment slot="answer">
+
+Угол $ACB$ прямой, поэтому $\angle PBC=58^\circ$. Из подобия $APD$ и $CPB$ угол $PDA$ также равен $58^\circ$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="11" id="9cfb705e-c9ab-4c56-b9e3-5a0d2c214f30" difficulty="medium">
+
+Даны $k=2/3$, $m=3/4$, $AB=27$. Найдите $CD$.
+
+<Fragment slot="answer">
+
+Положим $PC=x$. Тогда $PB=3x/2$, $PA=3x/4$, $PD=9x/8$. Из $9x/4=27$ получаем $x=12$, поэтому $CD=12+13{,}5=25{,}5$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="12" id="b0f1c096-8102-48ae-bf7b-eb5fbc393aed" difficulty="medium">
+
+Площади $APC$ и $DPB$ равны $18$ и $50$. Площади двух оставшихся треугольников отличаются на $32$. Найдите площадь всего четырёхугольника.
+
+<Fragment slot="answer">
+
+Пусть две неизвестные площади равны $x<y$. По общей высоте $S_{APC}/S_{APD}=PC/PD=S_{CPB}/S_{DPB}$, откуда $xy=18\cdot50=900$. Тогда $(x+y)^2=(y-x)^2+4xy=4624$, значит, $x+y=68$. Вся площадь равна $136$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="13" id="b2e747eb-b7b7-498e-b53c-efabe74a8117" difficulty="medium">
+
+Точки $A,P,B$ и $C,P,D$ расположены в указанном порядке на двух разных прямых. Известно только, что $\triangle APC\sim\triangle DPB$ именно в таком соответствии. Докажите, что концы отрезков лежат на окружности.
+
+<Fragment slot="answer">
+
+Из подобия $\angle BAC=\angle CDB$. Точки $A,D$ находятся по одну сторону от $BC$, поскольку $AD$ — сторона выпуклого четырёхугольника $ACBD$. По признаку вписанного четырёхугольника получаем требуемое.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="14" id="8886c719-bdf4-4d7c-bab3-2e17cdc60075" difficulty="medium">
+
+Докажите, что $AC\parallel DB$ тогда и только тогда, когда $PA=PC$.
+
+<Fragment slot="answer">
+
+При параллельности $\angle PAC=\angle PBD$ как накрест лежащие. Но $\angle PBD=\angle PCA$, поэтому $PA=PC$. Обратно, равенство сторон даёт ту же цепочку равных углов и параллельность.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="15" id="34374c33-0443-401d-a00b-c19e4a9fd862" difficulty="medium">
+
+Пусть $AB$ — диаметр, $CD\perp AB$ и $AC:CB=2:3$. Найдите $AP:PB$.
+
+<Fragment slot="answer">
+
+Диаметр делит $CD$ пополам, а $DB=CB$ по симметрии. Поэтому $PA/PC=PA/PD=k=2/3$ и $PC/PB=2/3$. Перемножив, получаем $4:9$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="16" id="ab4de20b-8c73-4eda-ba87-ca48e2317053" difficulty="medium">
+
+В треугольнике $APC$ биссектриса из $A$ имеет длину $4$. Биссектриса из $D$ в $DPB$ равна $6$. Найдите $AC$, если сумма площадей этих треугольников $65$, а расстояние от $P$ до $AC$ равно $5$.
+
+<Fragment slot="answer">
+
+Биссектрисы соответствуют друг другу, значит, $k=2/3$. Площади относятся как $4:9$, откуда $S_{APC}=20$. Тогда $AC=2\cdot20/5=8$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="17" id="b5c33f82-a04f-42e0-87e0-97331e5c71f4" difficulty="medium">
+
+Даны $PA=3$, $PC=5$, $PD=6$, $DB=14$. Найдите косинус угла $APD$.
+
+<Fragment slot="answer">
+
+По подобию $AC=7$. Тогда $\cos\angle APC=(9+25-49)/30=-1/2$. Угол $APD$ смежный, его косинус равен $1/2$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="18" id="7e6bc43b-6578-49bd-9b9e-b51e38ef6693" difficulty="medium">
+
+Хорды $AC$ и $DB$ параллельны и имеют длины $8$ и $12$. Расстояние между ними $10$. Найдите $S_{APC}+S_{DPB}$.
+
+<Fragment slot="answer">
+
+Высоты из $P$ относятся как $2:3$ и в сумме дают $10$. Поэтому они равны $4$ и $6$. Сумма площадей равна $8\cdot4/2+12\cdot6/2=52$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="19" id="7efddb20-a982-4e93-91df-6fe4446ad2a0" difficulty="medium">
+
+Середины $AC$ и $DB$ обозначены $M,N$. Известно $PM:PN=3:2$. На сколько процентов $AB$ длиннее $PB$, если $PD=PB$?
+
+<Fragment slot="answer">
+
+Соответствующие медианы дают $k=3/2$. Тогда $PA=3PD/2=3PB/2$. Длина $AB$ составляет $250\%$ от $PB$, то есть больше на $150\%$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="20" id="69c26ab8-7525-4730-a523-113e039794e6" difficulty="medium">
+
+Пусть $AB=CD$. Докажите, что хотя бы одна из пар $AC,DB$ или $AD,CB$ состоит из параллельных прямых.
+
+<Fragment slot="answer">
+
+Обозначим $PB=b$, $PD=d$. Тогда $PA=kd$, $PC=kb$. Из $kd+b=kb+d$ следует $(k-1)(d-b)=0$. Если $d=b$, то $PA=PC$, откуда $AC\parallel DB$. Если $k=1$, то $PA=PD$, откуда аналогично $AD\parallel CB$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="21" id="d3224510-d0d8-4c14-b78f-eb2fc6c3a82e" difficulty="hard">
+
+Докажите равенство $AB\cdot CD=AC\cdot BD+AD\cdot BC$, проведя один луч внутри угла $CAD$.
+
+<Fragment slot="answer">
+
+На $CD$ выберем $X$ так, чтобы $\angle CAX=\angle BAD$. Тогда $\angle ACX=\angle ABD$ по дуге $AD$, значит, $\triangle ACX\sim\triangle ABD$ и $CX=AC\cdot BD/AB$. Вычитая равные углы из $CAD$, получаем $\angle XAD=\angle CAB$. Кроме того, $\angle ADX=\angle ABC$. Поэтому $\triangle ADX\sim\triangle ABC$ и $DX=AD\cdot BC/AB$. Сложим длины.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="22" id="0cb6046d-753c-4dbd-b8fc-cd023e7e66a2" difficulty="hard">
+
+Выразите $AB/CD$ через четыре стороны $AC,CB,BD,DA$ без углов.
+
+<Fragment slot="answer">
+
+Положим $PC=x$, $PD=y$. Тогда $PA=mx=ky$, $PB=x/k$, значит, $y=mx/k$. Получаем $AB/CD=(km+1)/(k+m)$. Подстановка даёт $(AC\cdot AD+BD\cdot BC)/(AC\cdot BC+AD\cdot BD)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="23" id="24d5e4b9-294a-40df-b2ee-ab17ada267e1" difficulty="hard">
+
+Докажите, что при $AB\perp CD$ сумма $AC^2+BD^2$ равна квадрату диаметра.
+
+<Fragment slot="answer">
+
+Обозначим середины $AB,CD$ через $M,N$, центр через $O$. По Пифагору сумма равна $PA^2+PB^2+PC^2+PD^2$. Первая пара даёт $2(AM^2+PM^2)$, вторая $2(CN^2+PN^2)$. По перпендикулярности $PM=ON$, $PN=OM$ (включая нулевые расстояния). Получаем $2(AM^2+OM^2+CN^2+ON^2)=4R^2$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="24" id="5ec4ae13-aa22-434a-b9e1-19fb6fcbed88" difficulty="hard">
+
+Пусть $M,N$ — середины $AC,DB$. Докажите, что $PM\cdot DB=PN\cdot AC$, и определите, когда $P,M,N$ лежат на одной прямой.
+
+<Fragment slot="answer">
+
+Первая часть следует из отношения соответствующих медиан. Если медианы на одной прямой, то из $PM/PN=k=PA/PD=PC/PB$ и равенства углов при $P$ в подобных треугольниках $APM,DPN$ следует, что прямая $MN$ делит угол $APC$ пополам. Действительно, луч $PD$ противоположен $PC$, а $PN$ противоположен $PM$. Значит, $PA=PC$. Обратно, при этом условии оба треугольника равнобедренные, и медианы лежат на биссектрисах вертикальных углов.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="25" id="d76e4eb4-980f-443a-ad03-0a25dddf0b0b" difficulty="hard">
+
+Биссектриса угла $APC$ пересекает $AC$ в $X$, её продолжение пересекает $DB$ в $Y$. Докажите, что $AX\cdot BY=CX\cdot DY$. При каком условии $AX=BY$?
+
+<Fragment slot="answer">
+
+По подобию $AX=k\cdot DY$ и $CX=k\cdot BY$, что даёт равенство. Далее $AX/BY=k\cdot DY/BY=k\cdot PD/PB=PA/PB$ по теореме о биссектрисе. Равенство равносильно тому, что $P$ — середина $AB$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="26" id="78480b42-8756-4466-815f-26bbe97b5c1b" difficulty="hard">
+
+Центры вписанных окружностей треугольников $APC,DPB$ обозначены $I,J$. При каком условии $AI\perp DJ$?
+
+<Fragment slot="answer">
+
+Положим $\gamma=\angle ACP$. Биссектрисы $PI,PJ$ противоположны. По сумме углов треугольника $API$ имеем $\angle AIP=90^\circ+\gamma/2=\angle DJP$. Точки $A,D$ по одну сторону от $IJ$. На другой стороне продолжения $AI,DJ$ образуют с отрезком $IJ$ углы по $90^\circ-\gamma/2$, поэтому пересекаются под углом $\gamma$. Требуется $\angle ACD=90^\circ$, то есть $AD$ — диаметр.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="27" id="8e4bb458-b35b-413e-b1a7-2ed63ab5e042" difficulty="hard">
+
+На $AC,DB$ взяты внутренние точки $X,Y$ так, что $AX:XC=DY:YB$. Пусть $AC$ и $DB$ непараллельны. Какую фигуру заполняет середина $W$ отрезка $XY$, когда отношение меняется?
+
+<Fragment slot="answer">
+
+Пусть $U,V,G,F$ — середины $AD,CB,CD,XD$ соответственно. В треугольнике $ACD$ имеем $UF/UG=AX/AC$ по свойству средних линий. В треугольниках $DXY,DCB$ имеем $FW=DY/2$, $GV=DB/2$, причём $FW$ и $GV$ параллельны и одинаково направлены. Итак, $UF/UG=FW/GV$. Треугольники $UFW,UGV$ подобны по двум сторонам и углу между ними. Из равенства углов при $U$ и расположения $W,V$ с одной стороны от $UG$ следует, что $W$ лежит на луче $UV$. Так как $UW/UV=AX/AC$ пробегает все значения между нулём и единицей, ответ — открытый отрезок $UV$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="28" id="361d9a8e-ccc7-4424-86a6-e2b20bbe481a" difficulty="hard">
+
+Докажите, что если $\angle APC=90^\circ$, то проекции $P$ на прямые $AC$ и $BD$ вместе с их серединами лежат на одной окружности, когда все четыре точки различны.
+
+<Fragment slot="answer">
+
+Пусть $E,F$ — проекции, $M,N$ — середины. По подобию $PE/PF=PM/PN=k$. Лучи $PE$ и $PN$ противоположны, поскольку в прямоугольном треугольнике высота и медиана к гипотенузе образуют равные углы с разными катетами, а подобие меняет их местами. Аналогично противоположны $PM,PF$. Тогда $PE\cdot PN=PM\cdot PF$, откуда $\triangle PEM\sim\triangle PFN$ по двум сторонам и вертикальному углу. Равенство $\angle PEM=\angle PFN$ даёт вписанность по хорде $MN$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="29" id="26629ae3-f6be-48d2-9076-980332c299fa" difficulty="hard">
+
+Для заданного $k$ найдите наибольшую долю площади четырёхугольника, которую могут занимать вместе $APC$ и $DPB$.
+
+<Fragment slot="answer">
+
+Положим $PB=b$, $PD=d$. После сокращения общего множителя $\tfrac12\sin(\angle APC)$ доля равна $(k^2+1)bd/((kd+b)(kb+d))$. Разделим знаменатель и числитель на $bd$. Так как $b/d+d/b\ge2$, максимум равен $(k^2+1)/(k+1)^2$. При $b=d$ он достигается. Для построения берём две параллельные хорды по разные стороны от центра с отношением длин $k$ и соединяем концы крест-накрест. Равнобедренная трапеция даёт $PB=PD$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="30" id="b415f5ba-be2a-4032-99c7-cf040332e213" difficulty="hard">
+
+Заданы $k,m$ и угол $\angle APC=\varphi$, где $k,m>0$, $0<\varphi<180^\circ$. Определяется ли фигура с точностью до подобия? Докажите также существование.
+
+<Fragment slot="answer">
+
+Примем $PC=1$. Тогда $PA=m$, $PB=1/k$, $PD=m/k$. Лучи заданы углом, так что фигура единственна с точностью до масштаба и отражения. Для существования отложим эти длины на двух пересекающихся прямых в нужном порядке. Треугольники $APC,DPB$ подобны по двум сторонам и углу между ними, поэтому $\angle BAC=\angle CDB$. По признаку вписанности четыре точки лежат на окружности.
+
+</Fragment>
+
+</Problem>
