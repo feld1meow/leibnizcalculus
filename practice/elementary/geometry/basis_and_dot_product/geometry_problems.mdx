@@ -1,0 +1,371 @@
+---
+title: "Решение геометрических задач скалярным произведением"
+description: "Задачи с решениями по подтеме «Решение геометрических задач скалярным произведением»."
+lastUpdated: 2026-12-29
+---
+
+import Problem from "~/components/user-components/Problem.astro";
+
+Теория: [Решение геометрических задач скалярным произведением](/theory/elementary/geometry/basis_and_dot_product/geometry_problems/)
+
+Если не оговорено иное, все векторы лежат в одной плоскости, а координаты заданы в ортонормированном базисе.
+
+<Problem number="1" id="d84a2a87-3aa8-49c7-9bac-6439835903bf" difficulty="easy">
+
+В ромбе $ABCD$ сторона равна $5$, а $AC=6$. Найдите $\overrightarrow{BA}\cdot \overrightarrow{BC}$.
+
+<Fragment slot="answer">
+
+Сумма стрелок из $B$ равна $\overrightarrow{BD}$, разность имеет длину $AC$. Из $36=25+25-2\overrightarrow{BA}\cdot \overrightarrow{BC}$ получаем $7$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="2" id="8d843b23-bf5e-4d80-b96f-870fd9c5d9ad" difficulty="easy">
+
+На отрезке от $A(0;0)$ до $B(8;0)$ найдите точки $P$, из которых отрезок $CD$ с концами $(2;2),(6;2)$ виден под прямым углом.
+
+<Fragment slot="answer">
+
+Для $P(x;0)$ требуется $(2-x)(6-x)+4=0$, то есть $(x-4)^2=0$. Единственная точка $(4;0)$ лежит на отрезке и отлична от концов $CD$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="3" id="19ba4d5e-d47c-4e5b-9e87-2c0e9904edba" difficulty="easy">
+
+Из точки $P(7;1)$ провели прямую к $T(3;4)$. Касается ли она окружности с центром в начале координат и радиусом $5$?
+
+<Fragment slot="answer">
+
+$OT^2=9+16=25$, поэтому $T$ на окружности. Произведение $\overrightarrow{OT}\cdot \overrightarrow{TP}=3\cdot 4+4\cdot (-3)=0$. По признаку касательной ответ положительный.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="4" id="80e4d39c-3bff-42ee-b920-54bff5e9f617" difficulty="easy">
+
+Найдите центр описанной окружности треугольника с вершинами $(1;1),(5;3),(0;3)$, не составляя уравнений серединных перпендикуляров.
+
+<Fragment slot="answer">
+
+Из первой вершины выходят $(4;2)$ и $(-1;2)$. Произведение равно нулю. Центр лежит в середине гипотенузы, то есть в $(5/2;3)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="5" id="687cb2e0-c2c0-4796-abfd-0141824470d8" difficulty="easy">
+
+В треугольнике $ABC$ известны $AB=7$, $AC=9$, $BC=8$. Найдите длину медианы $AM$.
+
+<Fragment slot="answer">
+
+Из квадрата разности получаем $\overrightarrow{AB}\cdot \overrightarrow{AC}=(49+81-64)/2=33$. Так как $2\overrightarrow{AM}=\overrightarrow{AB}+\overrightarrow{AC}$, имеем $4AM^2=49+81+66=196$. Ответ $7$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="6" id="a6b16a98-dd98-4185-a0e5-4732c8ec5a5c" difficulty="easy">
+
+В треугольнике $A(0;0),B(6;0),C(2;4)$ найдите точку пересечения высот и проверьте третью высоту.
+
+<Fragment slot="answer">
+
+Высота из $C$ вертикальна. Для $H(2;y)$ имеем $\overrightarrow{AH}\cdot \overrightarrow{BC}=-8+4y=0$, откуда $y=2$. Проверка $\overrightarrow{BH}\cdot \overrightarrow{AC}=-8+8=0$. Ответ $(2;2)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="7" id="e2647ab8-4306-4f25-a379-034714fd2372" difficulty="easy">
+
+На окружности радиуса $4$ с центром $O$ выбраны концы диаметра $A,B$. Для $P$ на окружности известно $\overrightarrow{OP}\cdot \overrightarrow{OA}=6$. Какой из отрезков $PA,PB$ длиннее и на сколько отличаются квадраты?
+
+<Fragment slot="answer">
+
+Радиусы $\overrightarrow{OA},\overrightarrow{OB}$ противоположны. При вычитании квадратов остаётся $PB^2-PA^2=4\overrightarrow{OP}\cdot \overrightarrow{OA}=24$. Длиннее $PB$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="8" id="60fca870-5c99-4233-a638-5d719aac119f" difficulty="easy">
+
+В трапеции $ABCD$ основания $AB=10$, $DC=4$, а $\overrightarrow{AD}\cdot \overrightarrow{AB}=30$. Найдите длину проекции диагонали $AC$ на основание и определите, куда попадает основание высоты из $C$.
+
+<Fragment slot="answer">
+
+Проекция $\overrightarrow{AD}$ равна $30/10=3$. Прибавляем $4$ для $\overrightarrow{DC}$, получаем $7$. Высота попадает внутрь $AB$ в точку на расстоянии $7$ от $A$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="9" id="c9153ee8-dc0a-419b-bfcd-c2f24b8037e3" difficulty="easy">
+
+В квадрате $ABCD$ точки $M,N$ — середины $BC,CD$. Найдите косинус $\angle MAN$.
+
+<Fragment slot="answer">
+
+Взяв сторону за две единицы, направим оси вдоль $AB,AD$. Получим $(2;1),(1;2)$, их произведение $4$, а длины по $\sqrt5$. Ответ $4/5$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="10" id="a92c679e-1010-41a1-8c05-b8bfc7c516ee" difficulty="easy">
+
+Из точки $A$ окружности с центром $O$ проведены равные хорды $AB,AC$ с различными концами. Докажите $OA\perp BC$.
+
+<Fragment slot="answer">
+
+Из равенства квадратов $|\overrightarrow{OB}-\overrightarrow{OA}|^2=|\overrightarrow{OC}-\overrightarrow{OA}|^2$ и равенства радиусов получаем $\overrightarrow{OA}\cdot (\overrightarrow{OB}-\overrightarrow{OC})=0$. В скобках $\overrightarrow{CB}\ne\vec{0}$, поэтому прямые перпендикулярны.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="11" id="68e9486f-3545-4a8c-b830-06e465fd02c8" difficulty="medium">
+
+В треугольнике $ABC$ высота $AH$ падает на прямую $BC$, $M$ — середина $BC$. Если $AB=13$, $AC=15$, $BC=14$, найдите $MH$ и укажите сторону от $M$.
+
+<Fragment slot="answer">
+
+Обозначим $\overrightarrow{MA}=\vec{x}$, $\overrightarrow{MC}=\vec{u}$. Разность $AB^2-AC^2=4\vec{x}\cdot \vec{u}=-56$. Проекция $\vec{x}$ на $\vec{u}$ равна $-14/7=-2$. Поэтому $H$ на $2$ единицы ближе к $B$ вдоль основания, чем $M$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="12" id="bf0e67c1-0566-4c0a-860e-a3c551d37e8e" difficulty="medium">
+
+Докажите, что в выпуклом четырёхугольнике $ABCD$ диагонали перпендикулярны тогда и только тогда, когда $AB^2+CD^2=BC^2+DA^2$.
+
+<Fragment slot="answer">
+
+Возьмём $A$ за начало, радиус-векторы остальных вершин обозначим $\vec{b},\vec{c},\vec{d}$. Разность частей равна $\vec{b}^2+(\vec{d}-\vec{c})^2-(\vec{c}-\vec{b})^2-\vec{d}^2=2\vec{c}\cdot (\vec{b}-\vec{d})$. Это $2\overrightarrow{AC}\cdot \overrightarrow{DB}$. Обе диагонали ненулевые, что доказывает равносильность.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="13" id="3a7d436a-28c7-4caf-a0bd-6a9fd099f6e2" difficulty="medium">
+
+В треугольнике $ABC$ окружность с диаметром $BC$ вторично пересекает луч $AB$ в $D$ и луч $AC$ в $E$. Пусть $D,E$ внутри сторон. Докажите $AB\cdot AD=AC\cdot AE$ с помощью одного скалярного произведения.
+
+<Fragment slot="answer">
+
+Углы $BDC$ и $BEC$ прямые. Поэтому $AD$ — проекция $\overrightarrow{AC}$ на направление $\overrightarrow{AB}$, а $AE$ — обратная проекция $\overrightarrow{AB}$ на $\overrightarrow{AC}$. Обе части равны $\overrightarrow{AB}\cdot \overrightarrow{AC}$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="14" id="ce134e31-db31-4667-b745-57ad3c342a32" difficulty="medium">
+
+Из точки $P$ внутри острого угла опущены перпендикуляры на его стороны с вершиной $O$. Их основания $M,N$. Докажите $\overrightarrow{OM}\cdot \overrightarrow{ON}=\overrightarrow{OP}\cdot (\overrightarrow{OM}+\overrightarrow{ON})/2-MN^2/2$.
+
+<Fragment slot="answer">
+
+По перпендикулярности $\overrightarrow{OP}\cdot \overrightarrow{OM}=OM^2$ и аналогично для $N$. Подстановка сводит правую часть к $(OM^2+ON^2-MN^2)/2$, что равно левой по квадрату разности.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="15" id="10ffc910-c503-4494-b7bb-b6f698cb792c" difficulty="medium">
+
+Даны $A(1;0),B(5;2)$. Найдите все точки $P$, для которых $PA^2-PB^2=10$, и ближайшую из них к $A$.
+
+<Fragment slot="answer">
+
+При $P(x;y)$ раскрытие даёт $8x+4y-28=10$, то есть $2x+y=19/2$. Нормаль $(2;1)$ направлена вдоль $AB$. Ближайшая точка имеет вид $(1+2t;t)$. Из $2+5t=19/2$ следует $t=3/2$. Ответ $(4;3/2)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="16" id="4f860287-a1d4-49c5-b74c-1e4ed550db81" difficulty="medium">
+
+В треугольнике $ABC$ медианы из $B$ и $C$ перпендикулярны. Докажите $AB^2+AC^2=5BC^2$.
+
+<Fragment slot="answer">
+
+При $\overrightarrow{AB}=\vec{b},\overrightarrow{AC}=\vec{c}$ удвоенные медианы равны $\vec{c}-2\vec{b},\vec{b}-2\vec{c}$. Их произведение даёт $5\vec{b}\cdot \vec{c}=2(\vec{b}^2+\vec{c}^2)$. Поэтому $5BC^2=5(\vec{b}^2+\vec{c}^2)-10\vec{b}\cdot \vec{c}=\vec{b}^2+\vec{c}^2$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="17" id="15fe9f2f-c078-48d7-b65e-08b004956b23" difficulty="medium">
+
+В прямоугольнике $ABCD$ сторона $AB=8$, точка $P$ делит $AB$ в отношении $AP:PB=1:3$. Известно $PC\perp PD$. Найдите площадь прямоугольника.
+
+<Fragment slot="answer">
+
+Выберем $P$ началом и оси вдоль сторон. Для высоты $h$ получаем $\overrightarrow{PC}=(6;h),\overrightarrow{PD}=(-2;h)$. Произведение $h^2-12=0$, откуда $h=2\sqrt3$. Площадь $16\sqrt3$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="18" id="02c21179-9d9f-42de-a98e-ef117e615ef3" difficulty="medium">
+
+В треугольнике $ABC$ биссектриса $AD$ пересекает $BC$. Докажите $AD^2=AB\cdot AC-BD\cdot DC$.
+
+<Fragment slot="answer">
+
+Пусть $AB=c$, $AC=b$, $\overrightarrow{AB}=\vec{u},\overrightarrow{AC}=\vec{v}$. По теореме о биссектрисе $\overrightarrow{AD}=(b\vec{u}+c\vec{v})/(b+c)$ и $BD\cdot DC=bc|\vec{u}-\vec{v}|^2/(b+c)^2$. Складываем с квадратом первого выражения. Смешанные члены сокращаются, числитель равен $b^2c^2+c^2b^2+bc(c^2+b^2)=bc(b+c)^2$. Получаем $bc$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="19" id="3203d261-07d4-42b0-b40e-540876557626" difficulty="medium">
+
+К окружности $x^2+y^2=25$ из $P(10;0)$ проведены две касательные. Найдите расстояние между точками касания.
+
+<Fragment slot="answer">
+
+Для каждой точки $T$ имеем $\overrightarrow{OT}\cdot (\overrightarrow{OP}-\overrightarrow{OT})=0$. Получаем $10x=25$, значит, $x=5/2$ и $y=\pm5\sqrt3/2$. Обе точки дают прямые углы с радиусом. Расстояние $5\sqrt3$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="20" id="69c8bc1d-180b-4209-bc91-d9d9856a7417" difficulty="medium">
+
+Пусть $A,B,C$ лежат на окружности с центром $O$ и радиусом $R$. Докажите $\overrightarrow{AB}\cdot \overrightarrow{AC}=R^2+\overrightarrow{OB}\cdot \overrightarrow{OC}-\overrightarrow{OA}\cdot (\overrightarrow{OB}+\overrightarrow{OC})$ и примените при $\overrightarrow{OB}+\overrightarrow{OC}=\overrightarrow{OA}$ для определения угла $A$.
+
+<Fragment slot="answer">
+
+Раскроем $(\overrightarrow{OB}-\overrightarrow{OA})\cdot (\overrightarrow{OC}-\overrightarrow{OA})$, учитывая $\overrightarrow{OA}^2=R^2$. При заданной сумме получаем $\overrightarrow{AB}\cdot \overrightarrow{AC}=\overrightarrow{OB}\cdot \overrightarrow{OC}=-R^2/2$ из квадрата суммы. При этом $\overrightarrow{AB}=-\overrightarrow{OC}$, $\overrightarrow{AC}=-\overrightarrow{OB}$, обе длины $R$. Угол $120^\circ$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="21" id="7ad51b19-8e0e-42c6-b7f2-33fdbeda897b" difficulty="hard">
+
+Пусть $O,H$ — центр описанной окружности и ортоцентр треугольника, $R$ — радиус этой окружности. Выразите $OH^2$ через $R$ и длины сторон. Выведите оценку для суммы квадратов сторон.
+
+<Fragment slot="answer">
+
+Возьмём $O$ началом, векторы вершин обозначим $\vec{a},\vec{b},\vec{c}$. Точка с вектором $\vec{a}+\vec{b}+\vec{c}$ лежит на высоте из $A$, ведь $(\vec{b}+\vec{c})\cdot (\vec{c}-\vec{b})=0$. При совпадении точки с $A$ принадлежность высоте автоматическая. Аналогично проверяем другие высоты. Значит, $OH^2=3R^2+2S$, где $S$ — сумма трёх попарных произведений. Сложив квадраты разностей радиус-векторов, получаем $AB^2+BC^2+CA^2=6R^2-2S$. Итак, $OH^2=9R^2-(AB^2+BC^2+CA^2)$. Сумма квадратов сторон не больше $9R^2$, равенство достигается, например, в равностороннем треугольнике.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="22" id="34769014-49ba-46d0-9cdb-fa24b508a3ef" difficulty="hard">
+
+В остроугольном треугольнике с ортоцентром $H$ и центром описанной окружности $O$ докажите, что середины сторон, середины $AH,BH,CH$ и основания высот лежат на одной окружности.
+
+<Fragment slot="answer">
+
+Возьмём $O$ началом, обозначим векторы вершин $\vec{a},\vec{b},\vec{c}$. Вектор $\vec{h}=\vec{a}+\vec{b}+\vec{c}$ задаёт ортоцентр, так как $(\vec{b}+\vec{c})\cdot (\vec{c}-\vec{b})=0$ и аналогично для других вершин. От середины $N$ отрезка $OH$ до середин $BC$ и $AH$ стрелки равны $-\vec{a}/2$ и $\vec{a}/2$. Эти точки образуют диаметр окружности радиуса $R/2$, где $R$ — радиус исходной окружности. Основание высоты из $A$ видит диаметр под прямым углом или совпадает с серединой $BC$. Повторяем для остальных сторон.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="23" id="b95f5d41-93ed-40f5-bc25-5fcb90e4792e" difficulty="hard">
+
+Точка $P$ пробегает окружность с диаметром $AB$. На прямой $AP$ при $P\ne A$ берут точку $X$ так, что $\overrightarrow{AX}\cdot \overrightarrow{AB}=AP^2/2$. Опишите всё множество $X$. Изменится ли оно при замене правой части на постоянное число $AB^2/2$?
+
+<Fragment slot="answer">
+
+Пусть $\overrightarrow{AX}=t\overrightarrow{AP}$. По теореме о вписанном угле $\overrightarrow{AP}\cdot \overrightarrow{AB}=AP^2$, что верно и при $P=B$. Тогда $t=1/2$, получаем окружность с диаметром $AM$ без $A$, где $M$ — середина $AB$. Все её точки, кроме $A$, получаются обратным удвоением. При постоянной правой части $X$ лежит на серединном перпендикуляре к $AB$. Обратно, для любой его точки $X$ прямая $AX$ не перпендикулярна $AB$, поэтому имеет второе пересечение $P$ с исходной окружностью. Оно подходит. Теперь получена вся прямая.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="24" id="af66ce80-e27c-4eba-b475-a3513f2b7d60" difficulty="hard">
+
+В треугольнике $ABC$ точка $M$ — середина $BC$. При каких положениях вершины $A$ на прямой $AM$ найдётся ровно одна точка $P$ этой прямой, для которой $\overrightarrow{PB}\cdot \overrightarrow{PC}=3PA^2$? Считайте $B,C$ фиксированными, а прямую через $M$ заданной и отличной от $BC$.
+
+<Fragment slot="answer">
+
+Положим $\overrightarrow{MP}=t\overrightarrow{MA}$, $r=MB/MA>0$. Из противоположности $\overrightarrow{MB},\overrightarrow{MC}$ получаем $t^2-r^2=3(t-1)^2$. После переноса имеем $2(t-3/2)^2=3/2-r^2$. Единственность равносильна нулевой правой части. Подходят два положения $A$ на расстоянии $MB\sqrt{2/3}$ от $M$. В каждом случае $t=3/2$, а при других расстояниях решений два или ни одного.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="25" id="d5f44dab-5a31-459c-b98b-06b996845b4f" difficulty="hard">
+
+Для выпуклого четырёхугольника известны равенства $PA^2+PC^2=PB^2+PD^2$ в трёх неколлинеарных положениях $P$. Докажите, что четырёхугольник — прямоугольник.
+
+<Fragment slot="answer">
+
+Обозначим радиус-векторы строчными буквами. После раскрытия $2\vec{p}\cdot (\vec{a}+\vec{c}-\vec{b}-\vec{d})$ постоянно. Вычитание даёт нулевые произведения скобки с двумя неколлинеарными разностями, поэтому скобка нулевая. Диагонали делятся пополам, получен параллелограмм. Равенство теперь верно при любом $P$. В общей середине оно даёт равенство диагоналей, следовательно, параллелограмм прямоугольный.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="26" id="996ede21-2126-4690-a743-f0f71295a81c" difficulty="hard">
+
+При фиксированных $A\ne B$ и $k>0$ опишите все точки $P$ с $PA=kPB$. Укажите центр и радиус при $k\ne1$.
+
+<Fragment slot="answer">
+
+Возьмём $B$ началом, $\overrightarrow{BA}=\vec{a}$, $\overrightarrow{BP}=\vec{x}$. После возведения в квадрат получаем $(1-k^2)\vec{x}^2-2\vec{a}\cdot \vec{x}+\vec{a}^2=0$. При $k=1$ это серединный перпендикуляр. Иначе делим на $1-k^2$ и выделяем квадрат $|\vec{x}-\vec{a}/(1-k^2)|^2=k^2\vec{a}^2/(1-k^2)^2$. Получена окружность с $\overrightarrow{BO}=\vec{a}/(1-k^2)$ и радиусом $kAB/|1-k^2|$. Обратимость следует из неотрицательности длин.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="27" id="a6b77b83-8640-4c9d-a253-20e8f4256945" difficulty="hard">
+
+Найдите наименьшее значение $PA^2+PB^2+PC^2$ для произвольной точки $P$ и данного треугольника. Выразите ответ через стороны и докажите единственность.
+
+<Fragment slot="answer">
+
+Возьмём центроид $G$. Так как $\overrightarrow{GA}+\overrightarrow{GB}+\overrightarrow{GC}=\vec{0}$, после раскрытия сумма равна $3PG^2+S$, где $S=GA^2+GB^2+GC^2$. Минимум только при $P=G$. Подставим по очереди вершины вместо $P$ и сложим. Получим $2(AB^2+BC^2+CA^2)=6S$. Ответ — треть суммы квадратов сторон.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="28" id="3cf65781-df03-4843-ba4c-ef1da1280c05" difficulty="hard">
+
+Вписанный четырёхугольник имеет перпендикулярные диагонали. Докажите, что сумма квадратов двух противоположных сторон равна квадрату диаметра.
+
+<Fragment slot="answer">
+
+Выберем начало в центре окружности радиуса $R$, оси параллельно $AC,BD$. Тогда $A=(x;p),C=(-x;p)$, $B=(q;y),D=(q;-y)$ по симметрии хорд. Поэтому $AB^2+CD^2=2(x^2+p^2+q^2+y^2)=4R^2$. При замене $y$ на $-y$ получаем вторую пару.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="29" id="3c0e622b-fc42-4dba-b898-e5c5d760e71e" difficulty="hard">
+
+Отразите ортоцентр остроугольного треугольника относительно каждой из трёх сторон. Докажите, что образы лежат на описанной окружности.
+
+<Fragment slot="answer">
+
+Для стороны $BC$ возьмём середину $BC$ началом, а ось $x$ вдоль $BC$. Пусть $B(-b;0),C(b;0),A(u;v)$, $v>0$. Ортоцентр $H(u;h)$ удовлетворяет $(u+b)(u-b)+hv=0$ по высоте из $B$. Окружность через $B,C$ имеет уравнение $x^2+y^2+dy=b^2$. Подстановка $A$ даёт $d=h-v$. Для отражения $(u;-h)$ левая часть равна $u^2+h^2-(h-v)h=u^2+vh=b^2$. Остальные стороны разбираются тем же выбором осей.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="30" id="ac58b689-45ec-4800-8b05-ee1f31c3ebd2" difficulty="hard">
+
+На сторонах $AB,AC$ снаружи треугольника построены квадраты. Их вершины, соседние с $A$ и отличные от $B,C$, обозначены $P,Q$ соответственно. Докажите, что $PQ$ перпендикулярен медиане из $A$ и вдвое длиннее её.
+
+<Fragment slot="answer">
+
+Возьмём $A$ началом и выберем оси так, чтобы $\overrightarrow{AB}=(b;0)$ и $\overrightarrow{AC}=(u;v)$, где $b,v>0$. Тогда $\overrightarrow{AP}=(0;-b)$ и $\overrightarrow{AQ}=(-v;u)$ по внешним поворотам на прямой угол. Получаем $\overrightarrow{PQ}=(-v;u+b)$, а удвоенная медиана равна $(b+u;v)$. Произведение нулевое, квадраты длин одинаковы. Так как $v>0$, обе стрелки ненулевые.
+
+</Fragment>
+
+</Problem>

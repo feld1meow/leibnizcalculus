@@ -1,0 +1,371 @@
+---
+title: "Дистрибутивность скалярного произведения"
+description: "Задачи с решениями по подтеме «Дистрибутивность скалярного произведения»."
+lastUpdated: 2026-12-29
+---
+
+import Problem from "~/components/user-components/Problem.astro";
+
+Теория: [Дистрибутивность скалярного произведения](/theory/elementary/geometry/basis_and_dot_product/distributivity/)
+
+Если не оговорено иное, все векторы лежат в одной плоскости, а координаты заданы в ортонормированном базисе.
+
+<Problem number="1" id="4f4785f4-cf7d-409e-8c81-dc2454228ef2" difficulty="easy">
+
+Вычислите $(2\vec{a}-\vec{b})\cdot (\vec{a}+3\vec{b})$, если $\vec{a}^2=4$, $\vec{b}^2=5$, $\vec{a}\cdot \vec{b}=1$.
+
+<Fragment slot="answer">
+
+После раскрытия остаётся $2\vec{a}^2+5\vec{a}\cdot \vec{b}-3\vec{b}^2$. Подставляем $8+5-15=-2$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="2" id="45da7f35-6e52-4193-8b22-578ecddf70da" difficulty="easy">
+
+Известно $(3\vec{a})\cdot (-2\vec{b})=18$. Найдите $(\vec{a}-\vec{b})\cdot \vec{b}$, если $|\vec{b}|=2$.
+
+<Fragment slot="answer">
+
+Выносим $-6$, получаем $\vec{a}\cdot \vec{b}=-3$. Вычитая $\vec{b}^2=4$, находим $-7$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="3" id="3d81da84-342f-43b7-8886-10f570d2d3a1" difficulty="easy">
+
+Если $\vec{a}+\vec{b}+\vec{c}=\vec{0}$, $\vec{a}\cdot \vec{b}=2$, $\vec{a}\cdot \vec{c}=-11$, найдите длину $\vec{a}$.
+
+<Fragment slot="answer">
+
+Умножаем сумму на $\vec{a}$. Получаем $\vec{a}^2+2-11=0$, откуда $|\vec{a}|=3$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="4" id="1ba6c904-a744-4635-bcdf-b67aed6f4cef" difficulty="easy">
+
+Дано $|\vec{a}+\vec{b}|=6$, $|\vec{a}|=4$, $|\vec{b}|=3$. Каков знак $(\vec{a}+\vec{b})\cdot (\vec{a}-2\vec{b})$?
+
+<Fragment slot="answer">
+
+Из $36=25+2\vec{a}\cdot \vec{b}$ получаем $\vec{a}\cdot \vec{b}=11/2$. Искомое число $16-11/2-18=-15/2$ отрицательно.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="5" id="a701b1ac-593b-4f68-bc5c-a27506da6a77" difficulty="easy">
+
+Векторы $\vec{a},\vec{b}$ неколлинеарны, $\vec{a}^2=5$, $\vec{a}\cdot \vec{b}=2$. При каком $t$ вектор $t\vec{a}-3\vec{b}$ перпендикулярен $\vec{a}$?
+
+<Fragment slot="answer">
+
+Комбинация ненулевая при любом $t$. Уравнение $5t-6=0$ имеет единственное решение $6/5$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="6" id="e3fb9675-9915-4137-9f84-66816fceb38b" difficulty="easy">
+
+Две постоянные силы совершают на одном перемещении работы $12$ и $-5$ Дж. Первую удвоили. Во сколько раз увеличить вторую при прежнем перемещении, чтобы суммарная работа стала нулевой?
+
+<Fragment slot="answer">
+
+Новая работа $2\cdot 12-5k$. Приравнивая её к нулю, получаем $k=24/5$. Направление второй силы сохраняется.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="7" id="75a4d111-e825-4567-9f2d-7fce4dd85aad" difficulty="easy">
+
+В замкнутой ломаной $ABCDA$ произведения первых трёх последовательных звеньев на $\vec{u}$ равны $3,-7,2$. Найдите $\overrightarrow{AD}\cdot (3\vec{u})$.
+
+<Fragment slot="answer">
+
+Сумма первых трёх звеньев равна $\overrightarrow{AD}$, поэтому результат $3(3-7+2)=-6$. Замыкающее звено имело бы обратный знак.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="8" id="16d73a3e-1617-44e3-bea4-97bcff777856" difficulty="easy">
+
+Найдите все $\vec{x}$, для которых $(\vec{x}-\vec{a})\cdot (\vec{x}+\vec{a})=0$, где $\vec{a}$ фиксирован.
+
+<Fragment slot="answer">
+
+Смешанные члены исчезают, остаётся $|\vec{x}|^2=|\vec{a}|^2$. При ненулевом $\vec{a}$ концы стрелок из начала образуют окружность радиуса $|\vec{a}|$. При нулевом подходит только нуль.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="9" id="1117419e-ee16-4905-944e-2db43de5ef6b" difficulty="easy">
+
+Даны $(\vec{a}+\vec{b})\cdot \vec{c}=7$ и $(\vec{a}-\vec{b})\cdot \vec{c}=3$. Найдите $(4\vec{a}+2\vec{b})\cdot \vec{c}$, не вычисляя отдельные произведения.
+
+<Fragment slot="answer">
+
+Представим первый множитель как $3(\vec{a}+\vec{b})+(\vec{a}-\vec{b})$. Получаем $3\cdot 7+3=24$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="10" id="8102d993-4ac0-45e4-b652-f4bd970d66c2" difficulty="easy">
+
+Для середины $M$ отрезка $AB$ известно $\overrightarrow{OA}\cdot \overrightarrow{OM}=7$, $\overrightarrow{OB}\cdot \overrightarrow{OM}=11$. Найдите $OM$.
+
+<Fragment slot="answer">
+
+Сложение даёт $(\overrightarrow{OA}+\overrightarrow{OB})\cdot \overrightarrow{OM}=18$. Сумма равна $2\overrightarrow{OM}$, поэтому $OM^2=9$ и $OM=3$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="11" id="20798fa2-4bec-4f71-ba01-d1e29f63d715" difficulty="medium">
+
+Найдите все $p,q$, при которых $(\vec{a}+p\vec{b})\cdot (\vec{a}+q\vec{b})=\vec{a}^2-9\vec{b}^2$ для любых векторов.
+
+<Fragment slot="answer">
+
+При $\vec{a}=\vec{0}$ и ненулевом $\vec{b}$ получаем $pq=-9$. Затем при $\vec{a}=\vec{b}\ne\vec{0}$ после сокращения остаётся $p+q=0$. Подходят $(3;-3),(-3;3)$, что проверяется раскрытием.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="12" id="2bfbb972-20f6-41d7-9ce5-3f4f7389afcb" difficulty="medium">
+
+Известны квадраты $|\vec{a}+\vec{b}|^2=13$, $|\vec{b}+\vec{c}|^2=25$, $|\vec{c}+\vec{a}|^2=20$ и $\vec{a}+\vec{b}+\vec{c}=\vec{0}$. Найдите $(\vec{a}-\vec{b})\cdot \vec{c}$.
+
+<Fragment slot="answer">
+
+Квадраты одиночных векторов соответственно $25,20,13$. Заменим $\vec{c}$ на $-\vec{a}-\vec{b}$. Смешанные члены сократятся, ответ $20-25=-5$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="13" id="bc01de21-42d1-4f86-9bfe-914112dc008d" difficulty="medium">
+
+Для любых $\vec{x}$ выполнено $(\vec{x}+\vec{a})^2-(\vec{x}+\vec{b})^2=8$. Могут ли существовать такие $\vec{a},\vec{b}$?
+
+<Fragment slot="answer">
+
+Вычитая равенство при $\vec{x}=\vec{0}$, получаем $2\vec{x}\cdot (\vec{a}-\vec{b})=0$ для всех $\vec{x}$. Берём $\vec{x}=\vec{a}-\vec{b}$, значит, $\vec{a}=\vec{b}$. Тогда разность нулевая, противоречие.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="14" id="55cd3ddc-0539-4668-bf4d-ae9b175f24b6" difficulty="medium">
+
+Если $\vec{a}\cdot \vec{b}=0$, а $\vec{u}=2\vec{a}+\vec{b}$, $\vec{v}=\vec{a}-2\vec{b}$, выразите $\vec{u}\cdot \vec{v}$ через $\vec{u}^2-\vec{v}^2$.
+
+<Fragment slot="answer">
+
+После раскрытия $\vec{u}\cdot \vec{v}=2(\vec{a}^2-\vec{b}^2)$ и $\vec{u}^2-\vec{v}^2=3(\vec{a}^2-\vec{b}^2)$. Ответ $\frac23(\vec{u}^2-\vec{v}^2)$ работает и при равных длинах.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="15" id="d84c53b9-8306-42ea-b721-1b6935076d48" difficulty="medium">
+
+Когда выражение $(\vec{a}+t\vec{b})\cdot (\vec{c}+t\vec{d})$ постоянно для всех $t$? Приведите пример с четырьмя ненулевыми стрелками.
+
+<Fragment slot="answer">
+
+После вычитания значения при нуле получаем $t(\vec{a}\cdot \vec{d}+\vec{b}\cdot \vec{c})+t^2\vec{b}\cdot \vec{d}$. Подстановка $\pm1$ требует обнуления обоих коэффициентов. Этого достаточно. Подойдут $\vec{a}=\vec{b}=(1;0)$, $\vec{c}=\vec{d}=(0;1)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="16" id="9403f1fc-5c47-4202-a079-f88d3542dd52" difficulty="medium">
+
+Докажите, что $\vec{a}\cdot (\vec{b}-\vec{c})=\vec{b}\cdot (\vec{a}-\vec{c})$ равносильно равенству $(\vec{a}+\vec{b})\cdot \vec{c}=2\vec{a}\cdot \vec{c}$. Как расположены концы $\vec{a},\vec{b}$ при $\vec{c}\ne\vec{0}$?
+
+<Fragment slot="answer">
+
+Оба условия после раскрытия сводятся к $(\vec{a}-\vec{b})\cdot \vec{c}=0$. При общем начале концы совпадают или лежат на одной прямой, перпендикулярной $\vec{c}$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="17" id="b8ab083d-58ab-4840-b21e-9efc11138773" difficulty="medium">
+
+При каких $t$ равны длины $\vec{a}+t\vec{b}$ и $\vec{b}+t\vec{a}$? Разберите все пары исходных стрелок.
+
+<Fragment slot="answer">
+
+Разность квадратов равна $(1-t^2)(\vec{a}^2-\vec{b}^2)$, поскольку смешанные члены одинаковы. При равных длинах подходит любое $t$, в остальных случаях только $\pm1$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="18" id="e3253fd0-fd04-42c4-9d64-0658f9f889be" difficulty="medium">
+
+Ненулевые $\vec{a},\vec{b}$ удовлетворяют $(\vec{a}\cdot \vec{b})^2=\vec{a}^2\vec{b}^2$. Найдите число $t$, при котором $(\vec{a}-t\vec{b})\cdot \vec{x}=0$ для всех $\vec{x}$.
+
+<Fragment slot="answer">
+
+Подстановка $\vec{x}=\vec{b}$ требует $t=(\vec{a}\cdot \vec{b})/\vec{b}^2$. При этом квадрат разности равен $\vec{a}^2-(\vec{a}\cdot \vec{b})^2/\vec{b}^2=0$ по условию. Разность нулевая, поэтому число подходит.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="19" id="1aebb638-154a-4f95-b8c1-033ce2c6a944" difficulty="medium">
+
+Векторы $\vec{a},\vec{b},\vec{c}$ суммируются в нуль. Докажите, что равенство всех трёх попарных произведений равносильно равенству длин.
+
+<Fragment slot="answer">
+
+Умножая сумму на каждый вектор, видим, что при общем произведении $p$ все квадраты равны $-2p$. Обратно, из $\vec{c}^2=(\vec{a}+\vec{b})^2$ при общей длине $r$ получаем $\vec{a}\cdot \vec{b}=-r^2/2$. Перестановка букв даёт остальные равенства.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="20" id="fba032a1-d1e8-4773-8dbf-9676e570d26f" difficulty="medium">
+
+На доске записана пара $\vec{a},\vec{b}$. Её одновременно заменяют на $\vec{a}+\vec{b},\vec{a}-\vec{b}$. Как изменится произведение после $11$ замен?
+
+<Fragment slot="answer">
+
+Две замены дают $2\vec{a},2\vec{b}$. После десяти обе стрелки увеличены в $32$ раза. Последняя замена даёт произведение $1024(\vec{a}^2-\vec{b}^2)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="21" id="b5bc7248-54af-499e-82e1-069b898c5c9f" difficulty="hard">
+
+Докажите, что для любых трёх векторов выполняется $|\vec{a}\cdot \vec{b}|+|\vec{a}\cdot \vec{c}|\le |\vec{a}|\max(|\vec{b}+\vec{c}|,|\vec{b}-\vec{c}|)$. Для ненулевых $\vec{a},\vec{b},\vec{c}$ выясните, когда возможно равенство.
+
+<Fragment slot="answer">
+
+Для чисел $x,y$ имеем $|x|+|y|=\max(|x+y|,|x-y|)$ по выбору знака. Поэтому слева максимум модулей произведений $\vec{a}$ с суммой и разностью. Каждый модуль не превосходит произведения длин. Для равенства одна из двух стрелок $\vec{b}\pm\vec{c}$ должна одновременно иметь максимальную из двух длин и быть коллинеарной $\vec{a}$. Эти условия достаточны. Более длинная из стрелок ненулевая, при равенстве длин подойдёт любая из двух, коллинеарная $\vec{a}$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="22" id="f8eabc64-6752-459e-88b1-839303220387" difficulty="hard">
+
+Пусть сумма $n$ векторов $\vec{v}_i$ равна нулю. Докажите, что сумма $|\vec{v}_i-\vec{v}_j|^2$ по всем $i<j$ равна $n\sum_i|\vec{v}_i|^2$.
+
+<Fragment slot="answer">
+
+Обозначим сумму квадратов через $S$. В раскрытой сумме разностей каждый квадрат встречается $n-1$ раз. Удвоенная сумма смешанных произведений равна $-S$ из квадрата нулевой суммы. Вычитая её, получаем $(n-1)S+S=nS$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="23" id="a47deb6c-ab5a-45d6-ba00-abe766318f74" difficulty="hard">
+
+У каждого из $n$ векторов можно выбрать знак. Докажите, что знаки можно расставить так, чтобы произведение суммы с каждым подписанным вектором было не меньше квадрата его длины.
+
+<Fragment slot="answer">
+
+Из конечного числа вариантов выберем сумму $\vec{s}$ наибольшей длины. Смена знака слагаемого $\vec{u}$ даёт $|\vec{s}-2\vec{u}|^2\le|\vec{s}|^2$. Раскрывая и сокращая, получаем $-4\vec{s}\cdot \vec{u}+4\vec{u}^2\le0$, что и требовалось.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="24" id="57bf9105-5d5c-4a74-985d-88c9da9e6cd8" difficulty="hard">
+
+Правило $F$ сопоставляет каждому вектору вектор и сохраняет все скалярные произведения пар. Докажите $F(\vec{a}+\vec{b})=F(\vec{a})+F(\vec{b})$, не предполагая обратимости.
+
+<Fragment slot="answer">
+
+Обозначим $\vec{d}=F(\vec{a}+\vec{b})-F(\vec{a})-F(\vec{b})$. Для любого $\vec{x}$ произведение $\vec{d}\cdot F(\vec{x})$ равно $(\vec{a}+\vec{b})\cdot \vec{x}-\vec{a}\cdot \vec{x}-\vec{b}\cdot \vec{x}=0$. Поэтому произведение $\vec{d}$ с комбинацией трёх образов, равной самому $\vec{d}$, нулевое. Значит, $\vec{d}=\vec{0}$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="25" id="308f7737-6ab0-46d7-b793-daddd705554b" difficulty="hard">
+
+Для двух списков по $n$ точек подберите взаимно однозначное соответствие $A_i\leftrightarrow B_i$ так, чтобы для всех $i,j$ выполнялось $\overrightarrow{A_iA_j}\cdot \overrightarrow{B_iB_j}\ge0$.
+
+<Fragment slot="answer">
+
+Выберем соответствие с наименьшей суммой квадратов длин соединений. Перестановка $B_i,B_j$ меняет её на $A_iB_j^2+A_jB_i^2-A_iB_i^2-A_jB_j^2$. Записывая отрезки как разности радиус-векторов и раскрывая квадраты, получаем $2\overrightarrow{A_iA_j}\cdot \overrightarrow{B_iB_j}$. По минимальности изменение неотрицательно.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="26" id="020f16a4-6754-4421-a671-edd373329391" difficulty="hard">
+
+Для $2n$ единичных векторов с нулевой суммой докажите, что можно выбрать $n$ из них с квадратом длины суммы не больше $n^2/(2n-1)$.
+
+<Fragment slot="answer">
+
+Усредним квадрат суммы по всем равновозможным выборам $n$ стрелок. Одиночные квадраты всегда дают $n$. Каждая пара попадает в выбор с долей $\frac n{2n}\frac{n-1}{2n-1}$, поскольку после первого места остаётся $n-1$ из $2n-1$. Удвоенная сумма произведений всех пар равна $-2n$ из квадрата полной суммы. Среднее равно $n-n(n-1)/(2n-1)=n^2/(2n-1)$. Хотя бы один результат не выше среднего.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="27" id="b41e26cd-1248-4adc-9656-fa69b8b10a0e" difficulty="hard">
+
+Квадрат длины суммы нескольких векторов не меняется при произвольной расстановке знаков перед ними. Сколько среди них может быть ненулевых?
+
+<Fragment slot="answer">
+
+Сравним варианты с противоположными знаками у одного слагаемого $\vec{u}$. Получаем $\vec{u}\cdot \vec{s}=0$ для любой подписанной суммы остальных. Меняя в ней знак $\vec{v}$ и вычитая, имеем $2\vec{u}\cdot \vec{v}=0$. Все ненулевые попарно перпендикулярны, на плоскости их не больше двух. Две перпендикулярные стрелки и любое число нулей подходят.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="28" id="0824ebc5-a034-4a40-a219-ca3eec083a74" difficulty="hard">
+
+По кругу стоят $n\ge3$ векторов. Каждую пару соседей одновременно заменяют её полусуммой, записывая новый вектор на место первого. Может ли после нескольких таких раундов вернуться исходный набор на тех же местах?
+
+<Fragment slot="answer">
+
+Для пары $|(\vec{a}+\vec{b})/2|^2=(\vec{a}^2+\vec{b}^2)/2-|\vec{a}-\vec{b}|^2/4$. Суммируя, получаем уменьшение суммы квадратов на четверть суммы квадратов соседних разностей. Увеличение невозможно, поэтому возврат требует уже в первом раунде равенства всех соседей. Тогда набор неподвижен.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="29" id="523cb39b-55b0-400c-aa13-8d545336e96e" difficulty="hard">
+
+Для базиса $(\vec{a},\vec{b})$ постройте $\vec{u},\vec{v}$, чтобы каждый $\vec{x}$ был равен $(\vec{x}\cdot \vec{u})\vec{a}+(\vec{x}\cdot \vec{v})\vec{b}$. Докажите единственность.
+
+<Fragment slot="answer">
+
+Нужны $\vec{a}\cdot \vec{u}=\vec{b}\cdot \vec{v}=1$ и $\vec{b}\cdot \vec{u}=\vec{a}\cdot \vec{v}=0$ по подстановке осей. Возьмём ненулевой $\vec{p}$ перпендикулярно $\vec{b}$. Тогда $\vec{a}\cdot \vec{p}\ne0$ и $\vec{u}=\vec{p}/(\vec{a}\cdot \vec{p})$. Аналогично строится $\vec{v}$. Дистрибутивность проверяет формулу на $x\vec{a}+y\vec{b}$. Разность двух кандидатов на каждую роль имеет нулевые произведения с обеими осями, значит, нулевая.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="30" id="816affb8-9acd-4f50-939c-f0516c805b5c" difficulty="hard">
+
+Для любых векторов $\vec{a},\vec{b},\vec{c}$ найдите наибольшую постоянную $K$, при которой сумма трёх квадратов $|\vec{a}+\vec{b}|^2,|\vec{b}+\vec{c}|^2,|\vec{c}+\vec{a}|^2$ не меньше $K(\vec{a}^2+\vec{b}^2+\vec{c}^2)$.
+
+<Fragment slot="answer">
+
+Раскрыв скобки и собрав все смешанные члены в квадрат полной суммы, получаем $\vec{a}^2+\vec{b}^2+\vec{c}^2+|\vec{a}+\vec{b}+\vec{c}|^2$. Поэтому $K=1$ подходит. Для $\vec{a}=-\vec{b}\ne\vec{0}$, $\vec{c}=\vec{0}$ равенство запрещает большее значение.
+
+</Fragment>
+
+</Problem>
