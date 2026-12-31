@@ -1,0 +1,371 @@
+---
+title: "Преобразование тригонометрических выражений"
+description: "30 задач с решениями на симметрию аргументов, понижение степени, сокращение дробей, свёртку сумм и точные границы выражений."
+lastUpdated: 2026-12-31
+---
+
+import Problem from "~/components/user-components/Problem.astro";
+
+Теория: [Преобразование тригонометрических выражений](/theory/elementary/algebra_and_calculus/trigonometric_identities_equations/trigonometric_expressions/)
+
+Все углы действительны и измерены в радианах, если не указан знак градуса. При сокращении дробей укажите исходные ограничения.
+
+<Problem number="1" id="932e7dc4-b46f-4a29-8bd4-0357f508027b" difficulty="easy">
+
+Разложите $\sin x+\sin5x+\sin9x$ на множители так, чтобы один из них зависел только от $4x$.
+
+<Fragment slot="answer">
+
+Крайние аргументы симметричны относительно $5x$. Сумма крайних членов равна $2\sin5x\cos4x$. Получаем $\sin5x(1+2\cos4x)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="2" id="d1cfffd3-ccfb-4b50-9b37-06e2defabe7b" difficulty="easy">
+
+Вычислите $\cos20^\circ-\cos40^\circ-\cos80^\circ$.
+
+<Fragment slot="answer">
+
+Объединим первый и последний члены. Их разность $2\sin50^\circ\sin30^\circ=\cos40^\circ$. Ответ $0$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="3" id="8be25d70-197f-4a12-897c-d21c5fc68d44" difficulty="easy">
+
+Упростите $\dfrac{\sin5x-\sin x}{\cos5x+\cos x}$. Все ли точки, допустимые для ответа, допустимы в условии?
+
+<Fragment slot="answer">
+
+Числитель $2\cos3x\sin2x$, знаменатель $2\cos3x\cos2x$. Получаем $\tg2x$ при $\cos3x\cos2x\ne0$. Например, при $x=\pi/6$ тангенс существует, а исходная дробь нет.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="4" id="ebbd1362-5c6c-41db-8053-b49a8fc64351" difficulty="easy">
+
+Найдите $4\sin15^\circ\sin75^\circ+2\cos^245^\circ$ без вычисления отдельных синусов.
+
+<Fragment slot="answer">
+
+Удвоенное произведение синусов равно $\cos60^\circ-\cos90^\circ=1/2$. Первое слагаемое равно $1$, второе тоже $1$. Сумма равна $2$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="5" id="be10b5c8-c2d8-4bec-bd7b-85b1852b4d37" difficulty="easy">
+
+Докажите $\sin^2u-\sin^2v=\sin(u+v)\sin(u-v)$, разложив левую часть на множители.
+
+<Fragment slot="answer">
+
+Разность синусов даёт $2\cos p\sin q$, сумма $2\sin p\cos q$, где $p=(u+v)/2$, $q=(u-v)/2$. Произведение равно $\sin2p\sin2q$, что и требовалось.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="6" id="58c28cd0-cdb0-4b6b-8fe0-87133c79f430" difficulty="easy">
+
+Запишите $\sin^2x\cos^2x$ в виде $a+b\cos4x$ и определите $a,b$.
+
+<Fragment slot="answer">
+
+Сначала получаем $\sin^22x/4$, затем $(1-\cos4x)/8$. Поэтому $a=1/8$, $b=-1/8$. Коэффициенты однозначны, поскольку косинус принимает и $1$, и $-1$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="7" id="56022f62-4426-4a9f-8a83-c2a05cc21344" difficulty="easy">
+
+Представьте $\cos x-\sqrt3\sin x$ одним косинусом и укажите угол, при котором выражение минимально.
+
+<Fragment slot="answer">
+
+Деление на $2$ даёт коэффициенты $1/2$ и $-\sqrt3/2$. Выражение равно $2\cos(x+\pi/3)$. Минимум $-2$ достигается, например, при $x=2\pi/3$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="8" id="cd70e3ca-5834-4178-bae3-c8e304f66759" difficulty="easy">
+
+Упростите $\cos^2(\pi/4+x)-\sin^2(\pi/4-x)+\cos(\pi-2x)$.
+
+<Fragment slot="answer">
+
+Аргументы косинуса и синуса в сумме дают $\pi/2$. Квадраты равны и сокращаются, остаётся $-\cos2x$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="9" id="02e9528d-6f8d-4041-8256-d099e66e1320" difficulty="easy">
+
+Запишите без корня $\sqrt{1-\sin2x}$ на отрезке $[0,\pi/2]$.
+
+<Fragment slot="answer">
+
+Под корнем $(\cos x-\sin x)^2$. До $\pi/4$ включительно получаем $\cos x-\sin x$, после $\pi/4$ получаем $\sin x-\cos x$, поскольку координаты меняются местами по величине.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="10" id="8a2a988e-e3d0-4cd2-affd-7794a153fe51" difficulty="easy">
+
+Сведите $\tg x+\ctg x$ к одной дроби и найдите наименьший возможный модуль результата.
+
+<Fragment slot="answer">
+
+При $\sin x\cos x\ne0$ числитель после приведения к общему знаменателю равен $1$. Получаем $2/\sin2x$. Модуль не меньше $2$, равенство возможно при $x=\pi/4$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="11" id="a1d9dc3f-e6f2-40f5-ba5f-f44263d7d38f" difficulty="medium">
+
+Сверните $\cos x+\cos3x-\cos5x-\cos7x$ в произведение трёх множителей с числовым коэффициентом.
+
+<Fragment slot="answer">
+
+Первые два и последние два члена дают $2\cos x(\cos2x-\cos6x)$. Разность в скобках равна $2\sin4x\sin2x$. Итог $4\cos x\sin4x\sin2x$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="12" id="4b401727-cd57-4256-88c1-1d6efd7f3fb8" difficulty="medium">
+
+Найдите точные границы $3\cos^2x+4\sin x\cos x-\sin^2x$.
+
+<Fragment slot="answer">
+
+Понизим степень. Получим $1+2\cos2x+2\sin2x=1+2\sqrt2\cos(2x-\pi/4)$. Границы $1\pm2\sqrt2$ достигаются при $2x-\pi/4=0$ и $\pi$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="13" id="c3faa5d9-e428-45e4-b0bf-6d648d23d5bc" difficulty="medium">
+
+Разложите $\sin x\sin2x\sin3x$ в сумму синусов кратных углов.
+
+<Fragment slot="answer">
+
+Удвоим произведение крайних синусов и получим $\cos2x-\cos4x$. Умножая на $2\sin2x$, находим $4\sin x\sin2x\sin3x=\sin4x-\sin6x+\sin2x$. Искомая сумма вчетверо меньше правой части.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="14" id="eb4f4179-18e7-45e3-8074-0597b0bcb691" difficulty="medium">
+
+Упростите $\dfrac{1}{1-\sin x}-\dfrac{1}{1+\sin x}$ и определите, при каких допустимых $x$ результат совпадает с $2\tg x$.
+
+<Fragment slot="answer">
+
+Оба знаменателя ненулевые при $\cos x\ne0$. Разность равна $2\sin x/\cos^2x$. Для совпадения нужно $\sin x(1-\cos x)=0$. Второй множитель обращается в нуль лишь при нулевом синусе. Подходят $x=\pi k$, $k\in\mathbb Z$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="15" id="061d1b96-efb4-4c5b-bca7-efef9e5693d5" difficulty="medium">
+
+Представьте $\sin u+\sin v-\sin(u+v)$ произведением синусов половинных углов.
+
+<Fragment slot="answer">
+
+При $p=(u+v)/2$, $q=(u-v)/2$ получаем $2\sin p(\cos q-\cos p)$. Так как $(p+q)/2=u/2$ и $(p-q)/2=v/2$, ответ $4\sin p\sin(u/2)\sin(v/2)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="16" id="bd993c6d-25b8-4303-9807-ea840d2dd72b" difficulty="medium">
+
+Пусть $s=\sin x+\cos x$. Выразите $\sin^3x+\cos^3x$ через $s$ и установите, всегда ли знаки обеих сумм совпадают.
+
+<Fragment slot="answer">
+
+Произведение координат равно $(s^2-1)/2$. По формуле суммы кубов получаем $s(1-(s^2-1)/2)=s(3-s^2)/2$. Так как $s^2=1+\sin2x\le2$, второй множитель положителен. Знаки совпадают, нули одновременны.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="17" id="553d5951-545b-4c15-adb4-603c8b0b7b3c" difficulty="medium">
+
+Найдите $\sin^2x+\sin^2(x+\pi/3)+\sin^2(x-\pi/3)$ и объясните независимость от $x$.
+
+<Fragment slot="answer">
+
+После понижения степени из $3/2$ вычитается половина суммы трёх косинусов. Два сдвинутых дают $2\cos2x\cos(2\pi/3)=-\cos2x$. Сумма косинусов равна нулю, ответ $3/2$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="18" id="215122c5-30da-435a-8dc0-b36b7e9b15dc" difficulty="medium">
+
+Два колебания описаны суммой $s(t)=\cos t+\cos(t+\varphi)$, где $0\le\varphi\le\pi$. При каком сдвиге наибольший модуль суммы равен амплитуде одного слагаемого?
+
+<Fragment slot="answer">
+
+Сумма равна $2\cos(\varphi/2)\cos(t+\varphi/2)$. Первый косинус неотрицателен, второй по модулю достигает единицы при $t=-\varphi/2$. Требуется $\cos(\varphi/2)=1/2$. В указанном диапазоне ответ единственный, $\varphi=2\pi/3$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="19" id="65bb88ff-e132-4393-807b-07a72ea9c383" difficulty="medium">
+
+Упростите $\dfrac{\sin x+\sin y}{\cos x+\cos y}+\dfrac{\sin x-\sin y}{\cos x-\cos y}$ и опишите область определения через полусумму и полуразность.
+
+<Fragment slot="answer">
+
+Пусть $p=(x+y)/2$, $q=(x-y)/2$. Для двух знаменателей нужны $\sin p\cos p\sin q\cos q\ne0$. Получаем $\tg p-\ctg p=-2\cos2p/\sin2p=-2\ctg(x+y)$ с прежними ограничениями.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="20" id="0270ec44-57f5-43b3-a119-4c24f3afaf96" difficulty="medium">
+
+Подберите $a,b$ так, чтобы $\cos^4x+a\cos2x+b\sin^22x$ было постоянным. Найдите постоянную.
+
+<Fragment slot="answer">
+
+При $u=\cos2x$ выражение равно $(1+u)^2/4+au+b(1-u^2)$. Поскольку $u$ пробегает отрезок, коэффициенты при $u$ и $u^2$ должны исчезнуть. Получаем $a=-1/2$, $b=1/4$, константа $1/2$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="21" id="fa5fb566-acb8-4760-be77-0841276c1bb9" difficulty="hard">
+
+Найдите $\displaystyle\sum_{k=1}^n\cos((2k-1)x)$ для натурального $n$. Не оставляйте неопределённых значений.
+
+<Fragment slot="answer">
+
+Умножим сумму на $2\sin x$. Каждое слагаемое даёт $\sin(2kx)-\sin((2k-2)x)$, остаётся $\sin(2nx)$. При $\sin x\ne0$ ответ $\sin(2nx)/(2\sin x)$. При $x=\pi m$ все косинусы равны $(-1)^m$, ответ $n(-1)^m$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="22" id="581e6502-871a-4f68-ba15-6938db5752f3" difficulty="hard">
+
+Докажите $\cos20^\circ\cos40^\circ\cos80^\circ=1/8$ и найдите произведение тех же трёх синусов.
+
+<Fragment slot="answer">
+
+Последовательное удвоение даёт $8\sin20^\circ\cos20^\circ\cos40^\circ\cos80^\circ=\sin160^\circ=\sin20^\circ\ne0$. Для синусов используем $2\sin40^\circ\sin80^\circ=\cos40^\circ+1/2$. Тогда учетверённое произведение равно $\sin60^\circ-\sin20^\circ+\sin20^\circ=\sqrt3/2$. Ответ $\sqrt3/8$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="23" id="dec39e95-c798-443e-bb71-97f3ce8df30d" difficulty="hard">
+
+Для натурального $n\ge3$ найдите сумму $\displaystyle\sum_{k=1}^{n-1}\cos^2(\pi k/n)$ без суммирования тригонометрической прогрессии.
+
+<Fragment slot="answer">
+
+Направим из центра правильного $n$-угольника единичные векторы к вершинам, первый вдоль горизонтальной оси. Их сумма при повороте на $2\pi/n$ переходит в себя, так как поворот сохраняет сложение и переставляет векторы. Ненулевой вектор изменил бы направление, значит, сумма нулевая. По абсциссам сумма $\cos(2\pi k/n)$ без первого вектора равна $-1$. Понижение степени даёт ответ $(n-1)/2-1/2=(n-2)/2$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="24" id="0dd43a10-c12f-4a3e-bfdf-2cfe71417f39" difficulty="hard">
+
+Найдите максимум $|\sin x|+|\sin(x+\pi/3)|+|\sin(x-\pi/3)|$.
+
+<Fragment slot="answer">
+
+Обозначим два сдвинутых синуса через $u,v$. Их сумма равна $\sin x$. Если знаки совпадают, получаем $2|u+v|\le2$. При разных знаках имеем $|u|+|v|+||u|-|v||=2\max(|u|,|v|)\le2$. При $x=\pi/2$ сумма равна $2$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="25" id="03d13646-b192-4c14-b406-29fb82b31c40" difficulty="hard">
+
+Определите все значения $\sqrt{1+\sin2x}+\sqrt{1-\sin2x}$ и укажите, при каких положениях радиуса достигаются границы.
+
+<Fragment slot="answer">
+
+Пусть $u=\sin x$, $v=\cos x$. Сумма равна $|u+v|+|u-v|=2\max(|u|,|v|)$, что следует раскрытием модулей по большей координате. Из $u^2+v^2=1$ получаем $[\sqrt2,2]$. Нижняя граница соответствует диагоналям $|u|=|v|$, верхняя осям. Для любого $y$ из отрезка подходят координаты $v=y/2$, $u=\sqrt{1-v^2}\le v$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="26" id="1f8a3341-d787-4304-99a2-8b0ad1263486" difficulty="hard">
+
+Найдите наименьшее $M$, при котором $|\sin3x|\le M|\sin x|$ для любого $x$ с $|\cos x|\le3/4$. Укажите все случаи равенства.
+
+<Fragment slot="answer">
+
+Здесь $\sin x\ne0$. Формула суммы для $2x+x$ даёт $\sin3x/\sin x=4\cos^2x-1$, величину от $-1$ до $5/4$. После перехода к модулю наибольшее значение $5/4$ возможно лишь при $\cos x=\pm3/4$. Оба значения существуют, поэтому $M=5/4$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="27" id="fc70afd4-3a5f-411f-a290-5ae8eddcdf48" difficulty="hard">
+
+Найдите точную нижнюю границу $\max(\cos x,\cos(x+2\pi/3),\cos(x-2\pi/3))$.
+
+<Fragment slot="answer">
+
+Это косинусы углов между радиусом и тремя равноотстоящими направлениями. Одно из направлений отстоит не более чем на $\pi/3$, поскольку промежутки между соседними равны $2\pi/3$. Поэтому максимум не меньше $1/2$. При $x=\pi$ три значения равны $-1,1/2,1/2$, граница достигается.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="28" id="17c257d2-86de-477b-a11e-b4734a4211f9" difficulty="hard">
+
+Разложите $\cos^5x$ по косинусам нечётных кратных углов. Докажите единственность коэффициентов при $\cos x,\cos3x,\cos5x$.
+
+<Fragment slot="answer">
+
+При $c=\cos x$ формулы сложения дают $\cos3x=4c^3-3c$, $\cos4x=2(2c^2-1)^2-1$, $\cos5x=2c\cos4x-\cos3x=16c^5-20c^3+5c$. Исключая куб, получаем $16\cos^5x=\cos5x+5\cos3x+10\cos x$. Разность двух представлений была бы многочленом от $c$, нулевым на всём отрезке. Сравнение коэффициентов при пятой, третьей и первой степенях по очереди даёт нулевые разности.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="29" id="6795e2ad-9df4-4d39-b220-787d79a88fa6" difficulty="hard">
+
+Найдите все $a,b$, при которых $a\sin x+b\cos x\le1+\sin x\cos x$ для любых $x$, если $a=b$.
+
+<Fragment slot="answer">
+
+Пусть $s=\sin x+\cos x$. Требуется $2as\le1+s^2$ для $|s|\le\sqrt2$. Подстановка $s=1$ и $s=-1$ даёт $|a|\le1$. При этом $1+s^2-2as=(s-a)^2+1-a^2\ge0$. Ответ $a=b\in[-1,1]$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="30" id="6fe5d718-b7ff-48c6-b10b-6f8f2b7c2c06" difficulty="hard">
+
+При $n\ge2$ вычислите $\displaystyle\sum_{k=1}^{n-1}\frac1{\sin(kx)\sin((k+1)x)}$, если все знаменатели ненулевые. При каких допустимых $x$ сумма равна нулю?
+
+<Fragment slot="answer">
+
+Из формулы синуса разности $\ctg(kx)-\ctg((k+1)x)=\sin x/(\sin(kx)\sin((k+1)x))$. После сложения имеем $(\ctg x-\ctg(nx))/\sin x=\sin((n-1)x)/(\sin^2 x\sin(nx))$. Нуль невозможен, поскольку $\sin((n-1)x)$ входит в исходный знаменатель.
+
+</Fragment>
+
+</Problem>

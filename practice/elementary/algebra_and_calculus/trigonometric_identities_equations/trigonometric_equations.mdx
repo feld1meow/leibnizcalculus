@@ -1,0 +1,371 @@
+---
+title: "Тригонометрические уравнения и методы их решения"
+description: "30 задач с решениями на серии корней, однородные уравнения, ограничения, параметры и доказательство полноты ответа."
+lastUpdated: 2026-12-31
+---
+
+import Problem from "~/components/user-components/Problem.astro";
+
+Теория: [Тригонометрические уравнения и методы их решения](/theory/elementary/algebra_and_calculus/trigonometric_identities_equations/trigonometric_equations/)
+
+Ищите все действительные решения, если не сказано иначе. Углы измерены в радианах. Буквы $k,m$ в сериях обозначают произвольные целые числа.
+
+<Problem number="1" id="e2a0aaf2-1260-4c20-88fa-5a68e12cb4c2" difficulty="easy">
+
+Решите $\sin(2x+\pi/3)=\sqrt3/2$.
+
+<Fragment slot="answer">
+
+Аргумент равен $\pi/3+2\pi k$ или $2\pi/3+2\pi k$. Вычитаем сдвиг и делим на два. Получаем $x=\pi k$ или $x=\pi/6+\pi k$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="2" id="27a751ba-153c-4044-895e-367a31aa7060" difficulty="easy">
+
+Запишите корни $\cos^2(3x)=1/2$ одной серией с наименьшим положительным шагом.
+
+<Fragment slot="answer">
+
+По формуле двойного угла $\cos6x=0$. Значит, $x=\pi/12+\pi k/6$. Нули косинуса отстоят на $\pi$, поэтому меньшего шага нет.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="3" id="496c585b-d4fd-4a35-a74f-63ad6bfd1583" difficulty="easy">
+
+Решите $\ctg(x-\pi/6)=-\sqrt3$ и укажите, входит ли нуль в ответ.
+
+<Fragment slot="answer">
+
+Аргумент равен $-\pi/6+\pi k$. Следовательно, $x=\pi k$, включая нуль. Синус аргумента в этих точках равен $\pm1/2$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="4" id="5ff14176-ef12-4507-b9f2-9d2db39285e7" difficulty="easy">
+
+Найдите нули $\dfrac{2\cos x-1}{\sin x-\sqrt3/2}$.
+
+<Fragment slot="answer">
+
+Числитель равен нулю при $x=\pm\pi/3+2\pi k$. Положительный знак даёт нулевой знаменатель. Остаётся $x=-\pi/3+2\pi k$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="5" id="4ab1db8a-fc1a-4dbb-a409-088f17145ed6" difficulty="easy">
+
+Решите $\cos3x=\cos x$. Можно ли обойтись одной серией?
+
+<Fragment slot="answer">
+
+Равенство абсцисс даёт $3x=x+2\pi k$ или $3x=-x+2\pi k$. Первая серия $\pi k$ содержится во второй, ответ $x=\pi k/2$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="6" id="021b2341-a3d2-490e-9bdb-346008b4ae8f" difficulty="easy">
+
+Решите $2\sin^2x+3\sin x-2=0$.
+
+<Fragment slot="answer">
+
+При $t=\sin x$ имеем $(2t-1)(t+2)=0$. Корень $-2$ недостижим. Из $t=1/2$ получаем $x=\pi/6+2\pi k$ или $x=5\pi/6+2\pi k$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="7" id="faa5ee29-e7d8-4f4f-8b5d-7dc52934122a" difficulty="easy">
+
+Найдите все корни $3\sin x\cos x=\sqrt3\cos^2x$.
+
+<Fragment slot="answer">
+
+Выносим $\cos x$. Его нули дают $x=\pi/2+\pi k$. При ненулевом косинусе получаем $\tg x=1/\sqrt3$, то есть $x=\pi/6+\pi k$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="8" id="0536d403-e517-4cef-9e06-07838be7d55c" difficulty="easy">
+
+Решите $|\sin x|=\cos x$.
+
+<Fragment slot="answer">
+
+Нужен $\cos x\ge0$. После возведения в квадрат координаты равны по модулю, значит, $\cos x=1/\sqrt2$. Обе точки подходят, $x=\pm\pi/4+2\pi k$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="9" id="5e0d17d6-6ca5-4235-9c5d-fea3049d66c3" difficulty="easy">
+
+Для каких $a$ уравнение $3\sin x+4\cos x=a$ разрешимо? Приведите решение для верхней границы.
+
+<Fragment slot="answer">
+
+При $\cos\varphi=3/5$, $\sin\varphi=4/5$ левая часть равна $5\sin(x+\varphi)$. Ответ $-5\le a\le5$. Для $a=5$ подходит $x=\pi/2-\varphi$, например $x=\arctg(3/4)$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="10" id="1a6051ce-4085-49ea-b384-b842eba8870d" difficulty="easy">
+
+Какие корни $\sin2x=0$ удовлетворяют также $\cos3x=0$?
+
+<Fragment slot="answer">
+
+Из первого условия $x=\pi k/2$. Тогда $3x$ должен быть нечётным кратным $\pi/2$, что равносильно нечётности $k$. Ответ $x=\pi/2+\pi m$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="11" id="da032472-a2d2-4f0a-a291-0042dd7a56d6" difficulty="medium">
+
+Решите $\tg x+\ctg x=4$.
+
+<Fragment slot="answer">
+
+При $\sin2x\ne0$ получаем $2/\sin2x=4$. Отсюда $\sin2x=1/2$, что уже гарантирует допустимость. Ответ $x=\pi/12+\pi k$ или $x=5\pi/12+\pi k$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="12" id="fba818be-966a-4b90-8945-b034b08dd8a0" difficulty="medium">
+
+Решите $\sin3x=\sin x$ при условии $\tg2x$ определён.
+
+<Fragment slot="answer">
+
+Разность синусов равна $2\cos2x\sin x$. Первый множитель после двойки не может быть нулевым. Остаётся $x=\pi k$, и тогда $\cos2x=1$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="13" id="04fb14d8-3ad6-4353-979f-805181f1a8b3" difficulty="medium">
+
+Решите $\sqrt3\cos2x-\sin2x=1$.
+
+<Fragment slot="answer">
+
+Левая часть равна $2\cos(2x+\pi/6)$. Значит, $2x+\pi/6=\pm\pi/3+2\pi k$. Получаем $x=\pi/12+\pi k$ или $x=-\pi/4+\pi k$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="14" id="4450e94b-22b1-48b1-95d8-ce9b9904a7b4" difficulty="medium">
+
+Найдите все $x$, при которых $\sin x\sin3x=\sin^22x$.
+
+<Fragment slot="answer">
+
+Удвоим обе части и раскроем произведение. Получаем $\cos2x-\cos4x=1-\cos4x$. Осталось $\cos2x=1$, то есть $x=\pi k$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="15" id="614896d5-ee31-4b25-bd54-1af33ca3cbb4" difficulty="medium">
+
+Решите $\sin x+\cos x=1+\sin x\cos x$ так, чтобы не пришлось извлекать корни.
+
+<Fragment slot="answer">
+
+Равенство равносильно $(1-\sin x)(1-\cos x)=0$. Один из множителей нулевой при $x=\pi/2+2\pi k$ или $x=2\pi k$. Других корней нет.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="16" id="adfcfa17-ae8e-468e-87fc-e9a5c706ecd4" difficulty="medium">
+
+Решите $\sin^4 x+\cos^4 x=7/8$ и запишите ответ двумя сериями.
+
+<Fragment slot="answer">
+
+Левая часть равна $1-\sin^22x/2$, значит, $\sin^22x=1/4$, откуда $\cos4x=1/2$. Получаем $x=\pm\pi/12+\pi k/2$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="17" id="14ba6abb-b725-4a38-8abd-c03cb240f1d2" difficulty="medium">
+
+Решите $\sin5x+\sin x=\sin3x$. Установите, пересекаются ли серии от разных множителей.
+
+<Fragment slot="answer">
+
+Имеем $\sin3x(2\cos2x-1)=0$. Ответ $x=\pi k/3$ или $x=\pm\pi/6+\pi m$. В единицах $\pi/6$ первая серия имеет чётные номера, две другие нечётные. Пересечения между множителями нет.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="18" id="d5526a53-8831-40c5-bae4-f0af6b3a9839" difficulty="medium">
+
+Решите $\tg x=\sin2x$. Можно ли умножить обе части на $\cos x$ без появления новых решений?
+
+<Fragment slot="answer">
+
+При $\cos x\ne0$ получаем $\sin x(1-2\cos^2x)=0$. Отсюда $x=\pi k$ или $x=\pi/4+\pi k/2$. В исключённых точках полученное произведение равно $\pm1$, поэтому новых решений это умножение не добавило.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="19" id="1b956cf4-1506-4a15-8ec9-548d390138e2" difficulty="medium">
+
+Решите $\cos x+\cos2x+\cos3x=-1$.
+
+<Fragment slot="answer">
+
+Объединим крайние члены с общей серединой $2x$, а $1+\cos2x$ заменим на $2\cos^2x$. Получим $2\cos x(\cos2x+\cos x)=0$. Второй множитель в скобках равен $2\cos(3x/2)\cos(x/2)$. Ответ $x=\pi/2+\pi k$ или $x=\pi/3+2\pi k/3$. Значения $x=\pi+2\pi m$ от последнего косинуса уже входят во вторую серию.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="20" id="75b38241-69bb-4f42-85a1-1bac5145074f" difficulty="medium">
+
+Решите $\sqrt{1+\sin2x}=\sin x-\cos x$.
+
+<Fragment slot="answer">
+
+Правая часть должна быть неотрицательной. Квадрат даёт $1+\sin2x=1-\sin2x$, то есть $x=\pi k/2$. Из четырёх положений на осях подходят верхнее и левое. Ответ $x=\pi/2+2\pi k$ или $x=\pi+2\pi k$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="21" id="1201737e-8642-477f-9892-17df7fd653d5" difficulty="hard">
+
+Найдите все $x$, для которых $\sin 7x=\sin3x=\sin x$.
+
+<Fragment slot="answer">
+
+Из $\sin3x=\sin x$ следует $\sin x\cos2x=0$. При $x=\pi k$ все синусы нули. При $\cos2x=0$ имеем $x=\pi/4+\pi k/2$, тогда $8x$ кратно $2\pi$, так что $\sin7x=-\sin x\ne\sin x$. Ответ $x=\pi k$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="22" id="5a6086cd-a0d4-45e9-8df2-c110d7da3c83" difficulty="hard">
+
+При каких $a$ уравнение $\sin^2x-2a\sin x+a=0$ имеет ровно три различных решения с точностью до полного оборота?
+
+<Fragment slot="answer">
+
+Внутреннее значение синуса даёт два положения, крайнее одно. Нужен один корень $t=\pm1$ и другой внутри $(-1,1)$. Для $t=1$ находим $a=1$, но тогда корень двойной. Для $t=-1$ имеем $a=-1/3$, второй корень $1/3$ по произведению. Подходит только $-1/3$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="23" id="a6dbbdd5-874e-4b9d-9909-35c61e2bb07e" difficulty="hard">
+
+Для каких натуральных $n$ каждый корень $\cos3x=0$ является корнем $\sin nx=0$? А когда он является корнем $\cos nx=0$?
+
+<Fragment slot="answer">
+
+Берём $x=\pi/6$. Для синуса необходимо $n=6m$, для косинуса $n=3(2m+1)$. Остальные корни получаются умножением $\pi/6$ на нечётные целые числа. Такое умножение сохраняет кратность $\pi$ в первом случае и нечётную кратность $\pi/2$ во втором. Условия достаточны.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="24" id="ccbad862-a00d-4538-b9f4-a14b46c8938c" difficulty="hard">
+
+Решите $\sin^3x+\cos^3x=1$. Почему недостаточно заметить два положения на осях?
+
+<Fragment slot="answer">
+
+При $s=\sin x+\cos x$ получаем $s(3-s^2)=2$, то есть $(s-1)^2(s+2)=0$. Так как $|s|\le\sqrt2$, остаётся $s=1$. Теперь $s^2=1+2\sin x\cos x$ даёт нулевое произведение. Сумма положительна, поэтому ответ $x=2\pi k$ или $x=\pi/2+2\pi k$. Одна проверка этих точек не исключала бы других.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="25" id="d3b3f713-6ef9-4d5a-86a5-cf7759784bf7" difficulty="hard">
+
+Сколько различных решений с точностью до $2\pi$ имеет $\cos11x=\cos5x$?
+
+<Fragment slot="answer">
+
+Серии задаются $6x=2\pi k$ и $16x=2\pi m$. Они дают $6$ и $16$ положений. Общие точки требуют, чтобы и $6x$, и $16x$ были кратны $2\pi$. Тогда $2x=3\cdot6x-16x$ тоже кратно $2\pi$, и обратно. Общих положений два. Ответ $6+16-2=20$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="26" id="44e965d1-bd47-4f33-a332-53b7dd5c840e" difficulty="hard">
+
+Решите $\sin^6x+\cos^6x=\sin x\cos x$.
+
+<Fragment slot="answer">
+
+Пусть $u=\sin x\cos x$. По сумме кубов квадратов координат имеем $1-3u^2=u$. Корни $(-1\pm\sqrt{13})/6$, отрицательный меньше $-1/2$, положительный между $0$ и $1/2$. Поэтому $\sin2x=(\sqrt{13}-1)/3$. При $\alpha=\arcsin((\sqrt{13}-1)/3)$ ответ $x=\alpha/2+\pi k$ или $x=(\pi-\alpha)/2+\pi k$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="27" id="8099a01d-f46c-4659-9142-85ebbbbcb244" difficulty="hard">
+
+Найдите значения $a$, при которых $\sin x+a\cos x=1$ и $\cos x+a\sin x=1$ имеют общий корень. Укажите все общие корни.
+
+<Fragment slot="answer">
+
+Вычитание даёт $(1-a)(\sin x-\cos x)=0$. При $a=1$ нужны сумма $1$ и потому произведение $0$. Подходят $x=2\pi k$ и $x=\pi/2+2\pi k$. Иначе координаты равны $\pm1/\sqrt2$. При $a=\sqrt2-1$ получаем $x=\pi/4+2\pi k$, при $a=-\sqrt2-1$ получаем $x=5\pi/4+2\pi k$. Все варианты проверяются подстановкой.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="28" id="d85fd090-de4b-436e-ad29-73d724e4139e" difficulty="hard">
+
+Решите $\tg x+\tg2x+\tg3x=0$ при условии $\tg x\tg2x\tg3x=0$.
+
+<Fragment slot="answer">
+
+Все три тангенса должны существовать. Нулевой $\tg x$ даёт $x=\pi k$. Нулевой $\tg2x$ при допустимом $\tg x$ новых точек не даёт. Если $\tg3x=0$, то $x=\pi k/3$, а $2x=\pi k-x$, так что первые два тангенса противоположны. Для таких $x$ ни $x$, ни $2x$ не равны нечётному кратному $\pi/2$. Итог $x=\pi k/3$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="29" id="8bab280b-8fc9-48fd-b2f2-80572704adaa" difficulty="hard">
+
+Найдите все $a$, для которых уравнение $\sin^2x+(\cos2x-a)^2=0$ не имеет решений, но после замены $\sin^2x$ на $\sin^22x$ приобретает ровно два различных положения за оборот.
+
+<Fragment slot="answer">
+
+В первом уравнении обе части суммы должны исчезнуть. Поэтому $\sin x=0$ и $a=1$, что исключаем. В изменённом уравнении $\sin2x=0$ даёт $2x=\pi k$, $\cos2x=(-1)^k$. Остаётся $a=-1$. Нечётные $k$ дают $x=\pi/2+\pi m$, ровно два положения.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="30" id="0e631c1d-2f3e-49f9-9b18-6e24bc8dcd56" difficulty="hard">
+
+Для каких натуральных $n$ уравнение $\sin nx=\cos nx$ имеет хотя бы один общий корень с $\sin x=\cos x$? Сколько тогда общих положений за полный оборот?
+
+<Fragment slot="answer">
+
+Первое условие равносильно $nx=\pi/4+\pi m$, второе $x=\pi/4+\pi k$. Подстановка даёт $n(1+4k)=1+4m$. Поэтому необходимо $n\equiv1\pmod4$. Тогда для каждого $k$ число $m=(n-1)/4+nk$ целое. Подходят оба положения второго уравнения за оборот.
+
+</Fragment>
+
+</Problem>
