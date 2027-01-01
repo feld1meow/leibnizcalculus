@@ -1,0 +1,371 @@
+---
+title: "Теоремы косинусов и синусов для трёхгранного угла"
+description: "Вычисления по двум теоремам косинусов и теореме синусов, выбор ветви решения и доказательства тригонометрических тождеств."
+lastUpdated: 2027-01-01
+---
+
+import Problem from "~/components/user-components/Problem.astro";
+
+Теория: [Теоремы косинусов и синусов для трёхгранного угла](/theory/elementary/geometry/spatial_angles/trihedral_trigonometry/)
+
+В трёхгранном угле $OABC$ плоские углы $a,b,c$ противоположны раскрытиям $A,B,C$ соответственно. Все шесть углов строго между $0^\circ$ и $180^\circ$. Если угол задан его косинусом, достаточно найти этот косинус точно.
+
+<Problem number="1" id="de8d8c57-3364-41f1-bb3b-00e36f6c146c" difficulty="easy">
+
+При $b=60^\circ,c=120^\circ,A=60^\circ$ определите, острый ли $a$.
+
+<Fragment slot="answer">
+
+$\cos a=-1/4+(3/4)(1/2)=1/8>0$, значит, $a$ острый, хотя одна из прилежащих граней имеет тупой угол.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="2" id="508d21c5-bbfa-44c9-b36b-bfc9574a7145" difficulty="easy">
+
+Найдите $A$, если $a=90^\circ,b=c=45^\circ$. Проверьте применимость формулы.
+
+<Fragment slot="answer">
+
+Тройка вырожденная, $45^\circ+45^\circ=90^\circ$. Формально $\cos A=-1$, что соответствует плоскому положению. Требуемой вершины нет.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="3" id="adaf3c51-c826-4713-95bc-ed3bb49a1d8a" difficulty="easy">
+
+При $A=120^\circ,B=C=60^\circ$ вычислите $\cos a$.
+
+<Fragment slot="answer">
+
+Сумма раскрытий $240^\circ$, наибольшая разность $120^\circ$, тройка допустима. По второй теореме $\cos a=(-1/2+1/4)/(3/4)=-1/3$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="4" id="88e58b3f-6a23-41e7-b6cc-4a1467f49349" difficulty="easy">
+
+Если $A=90^\circ,b=60^\circ,c=45^\circ$, найдите $\sin B$.
+
+<Fragment slot="answer">
+
+Сначала $\cos a=\sqrt2/4$, значит, $\sin a=\sqrt{14}/4$. По теореме синусов $\sin B=(\sqrt3/2)/(\sqrt{14}/4)=\sqrt{6/7}$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="5" id="79a6f0ff-8590-4c37-8523-8958d7f75a4b" difficulty="easy">
+
+Точка на $OC$ удалена от $O$ на $12$, от плоскости $AOB$ на $3$. При $b=30^\circ$ найдите все возможные $A$.
+
+<Fragment slot="answer">
+
+До прямой $OA$ расстояние $12\sin30^\circ=6$. Тогда $\sin A=3/6$, значит, $A=30^\circ$ или $150^\circ$. Обе позиции получаются поворотом грани вокруг $OA$ при данном $b$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="6" id="297a7e7d-ebc8-43b1-82fc-b9d2a4188b2e" difficulty="easy">
+
+При $b,c$ острых, $A$ тупом сравните $a$ с углом $x$, заданным $\cos x=\cos b\cos c$, $0^\circ<x<180^\circ$.
+
+<Fragment slot="answer">
+
+Слагаемое $\sin b\sin c\cos A$ отрицательно. Поэтому $\cos a<\cos x$, то есть $a>x$ ввиду убывания косинуса.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="7" id="54d85c17-ab08-4009-bfa1-4febd5b5ca0c" difficulty="easy">
+
+Два пункта на одной северной широте имеют разность долгот $120^\circ$, а центральный угол между ними $60^\circ$. Найдите квадрат синуса широты.
+
+<Fragment slot="answer">
+
+Для широты $t$ углы до полюса равны $90^\circ-t$. Получаем $1/2=\sin^2 t-\cos^2 t/2$. Заменяя $\cos^2 t$ на $1-\sin^2 t$, находим $\sin^2 t=2/3$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="8" id="f8b209f4-f672-444f-9de6-6f2b5d5a90c0" difficulty="easy">
+
+Все плоские углы равны $x$. Упростите $\cos A$ и найдите $x$ при $\cos A=1/4$.
+
+<Fragment slot="answer">
+
+$\cos A=(\cos x-\cos^2 x)/(1-\cos^2 x)=\cos x/(1+\cos x)$. Значит, $\cos x=1/3$. Угол острый, тройка существует.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="9" id="1838b852-c3e0-4d23-812e-8bd3945064be" difficulty="easy">
+
+При $a=b=70^\circ$ и $A=100^\circ$ теорема синусов допускает для $B$ два значения. Возможны ли такие данные?
+
+<Fragment slot="answer">
+
+Равные плоские углы требуют $B=100^\circ$. Но тогда $\\cos a=\\cos a\\cos c+\\sin a\\sin c\\cos A<\\cos a$, поскольку $\\cos a>0$ и $\\cos A<0$. Такой вершины нет.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="10" id="a242e98a-7a31-4df0-9a38-56b5d7c81cd7" difficulty="easy">
+
+Известно $a=90^\circ,b=60^\circ,c=120^\circ$. Найдите $\tan A$.
+
+<Fragment slot="answer">
+
+Тройка допустима. Из $\cos A=(0+1/4)/(3/4)=1/3$ получаем $\sin A=2\sqrt2/3$, значит, $\tan A=2\sqrt2$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="11" id="42a8a5db-c5f7-4009-a2f4-8493e0b6556c" difficulty="medium">
+
+Докажите, что при $A=90^\circ$ и острых $b,c$ угол $a$ больше каждого из них, но меньше $90^\circ$.
+
+<Fragment slot="answer">
+
+Оба косинуса лежат между нулём и единицей. Их произведение положительно и меньше каждого множителя, а равно оно $\cos a$. Убывание косинуса даёт обе оценки.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="12" id="63412479-d7cb-43bf-9064-db4f9fc87e8a" difficulty="medium">
+
+При $A=90^\circ$ и $a=b$ найдите все возможные $a,c$.
+
+<Fragment slot="answer">
+
+Из $\cos a=\cos a\cos c$ и $\cos c\ne 1$ следует $a=b=90^\circ$. Тогда любые $0^\circ<c<180^\circ$ подходят, так как $OC$ можно направить нормально к грани $AOB$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="13" id="5fe328fe-b727-4b7a-9713-9f6414b51e69" difficulty="medium">
+
+При $b=c$ выведите формулу для $\sin(a/2)$ и восстановите $b$, если $A=90^\circ,a=60^\circ$.
+
+<Fragment slot="answer">
+
+Имеем $1-\cos a=\sin^2 b(1-\cos A)$, значит, $\sin(a/2)=\sin b\sin(A/2)$ по положительности. Тогда $\sin b=1/\sqrt2$, получаем $45^\circ$ и $135^\circ$. Оба решения реализуются поворотом с раскрытием $90^\circ$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="14" id="2b1f7ece-6832-46f7-bea5-f7fbc74c926c" difficulty="medium">
+
+Возможно ли $a=30^\circ,b=60^\circ,A=45^\circ$? Найдите наибольшее возможное $\sin A$ при таких $a,b$.
+
+<Fragment slot="answer">
+
+$\sin B=\sqrt3\sin A$, поэтому $\sin A\le 1/\sqrt3$ и данные невозможны. Для равенства нужно $B=90^\circ$, тогда $\cos c=\cos b/\cos a=1/\sqrt3$. Построение по $a,c,B$ реализует максимум.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="15" id="73ee59d4-b647-48b2-867c-048dd625ee5a" difficulty="medium">
+
+Если $A+B=180^\circ$, выведите $\cos C$ через $A,c$ и объясните, когда $C$ прямой.
+
+<Fragment slot="answer">
+
+По второй теореме $\cos C=\cos^2 A+\sin^2 A\cos c$. Нуль получается при $\cos c=-\cot^2 A$. Решение существует ровно при $|\cot A|<1$, то есть $45^\circ<A<135^\circ$. Тогда тройка $A,180^\circ-A,90^\circ$ допустима.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="16" id="28cc5f1b-983a-4253-8139-0f03348eda0a" difficulty="medium">
+
+Докажите, что $\cos a-\cos(b+c)=2\sin b\sin c\cos^2(A/2)$. Какую границу для $a$ это даёт при $b+c>180^\circ$?
+
+<Fragment slot="answer">
+
+Вычитаем формулу косинуса суммы из первой теоремы. Получаем $\sin b\sin c(1+\cos A)$, что и требовалось. Правая часть положительна, а $\cos(b+c)=\cos(360^\circ-b-c)$. Поэтому $a<360^\circ-b-c$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="17" id="e228b023-4606-42c4-bd27-6785fe585167" difficulty="medium">
+
+При $a=90^\circ$ и $b,c\ne 90^\circ$ выразите $\tan b\tan c$ через $A$ и выясните знак, если $A$ острый.
+
+<Fragment slot="answer">
+
+Из $0=\cos b\cos c+\sin b\sin c\cos A$ следует $\tan b\tan c=-1/\cos A$. Деление допустимо, так как $\cos b\cos c\ne 0$. Для острого $A$ произведение отрицательно, значит, ровно один из $b,c$ тупой.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="18" id="113735ac-d53d-4294-972a-91de066144b2" difficulty="medium">
+
+Пусть $\sin A/\sin a=1$ и $a\ne 90^\circ$. Какие кандидаты для $A$ остаются при $b=c=60^\circ$? Проверьте их.
+
+<Fragment slot="answer">
+
+Либо $A=a$, либо $A=180^\circ-a$. В первом случае $\cos a=1/4+3\cos a/4$, что даёт запрещённый нуль угла. Во втором $\cos a=1/7$. Такой $a$ острый, тройка с двумя углами $60^\circ$ допустима.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="19" id="9529a4f4-a044-4c7c-96a2-776992688165" difficulty="medium">
+
+При $a=b$ выразите $\cos A$ через $a$ и половину $c$. При каком $a$ угол $A$ тупой?
+
+<Fragment slot="answer">
+
+Числитель равен $\cos a(1-\cos c)$. Деление на $\sin a\sin c$ даёт $\cot a\tan(c/2)$. Второй множитель положителен, поэтому $A$ тупой точно при $a>90^\circ$ в допустимой тройке.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="20" id="f36a3760-9e38-4e72-923e-8cb09a286dd9" difficulty="medium">
+
+Вершина имеет $a=60^\circ,b=90^\circ,c=120^\circ$. Сравните $\sin A,\sin B,\sin C$ и найдите $A+C$.
+
+<Fragment slot="answer">
+
+По теореме синусов $\sin A=\sin C<\sin B$. Из $a<c$ следует $A<C$, так что равные синусы соответствуют дополнительным до $180^\circ$ углам. Сумма $180^\circ$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="21" id="358cef6d-d588-488f-aa58-ff51e5119238" difficulty="hard">
+
+Положим $x=\cos a,y=\cos b,z=\cos c$. Выведите симметричное выражение для $D=\sin^2 b\sin^2 c\sin^2 A$ и получите из него теорему синусов.
+
+<Fragment slot="answer">
+
+Вычитаем квадрат $x-yz$ из $(1-y^2)(1-z^2)$. Получаем $D=1-x^2-y^2-z^2+2xyz$. При перестановках результат тот же. Деление на $\sin^2 a\sin^2 b\sin^2 c$ даёт одинаковые квадраты отношений. Все синусы положительны.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="22" id="b82695f0-fa53-4684-92ed-ea3403292ec2" difficulty="hard">
+
+При заданных $b,c$ найдите точный диапазон высоты точки $B$ над плоскостью $AOC$, если $OB=1$. Почему высота обычно не определяет $a$?
+
+<Fragment slot="answer">
+
+Высота равна $\sin c\sin A$. Поворот грани при $OA$ допускает все $0^\circ<A<180^\circ$, значит, диапазон $(0,\sin c]$. Ниже максимума два раскрытия с противоположными косинусами дают разные $\cos a$, так как $\sin b\sin c>0$. На максимуме решение одно.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="23" id="6999bf18-c930-43b7-bfa7-f49fa5b0e62a" difficulty="hard">
+
+Пусть $s=(a+b+c)/2$. Докажите равенство $\sin^2(A/2)=\sin(s-b)\sin(s-c)/(\sin b\sin c)$ и объясните положительность числителя.
+
+<Fragment slot="answer">
+
+Умножив $1-\cos A$ на $\sin b\sin c$, получим $\cos(b-c)-\cos a$. Разность косинусов равна $2\sin((a+b-c)/2)\sin((a-b+c)/2)$. Делим на $2\sin b\sin c$. Оба аргумента в $(0^\circ,180^\circ)$ по неравенствам тройки.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="24" id="ea15c98f-b784-4fa6-a4d9-716a55d8056a" difficulty="hard">
+
+Докажите, что для $a,b,c$ из $(0^\circ,180^\circ)$ условие $1+2\cos a\cos b\cos c>\cos^2 a+\cos^2 b+\cos^2 c$ равносильно существованию вершины.
+
+<Fragment slot="answer">
+
+Разность сторон равна $\sin^2 b\sin^2 c-(\cos a-\cos b\cos c)^2$. Положительность означает, что дробь для $\cos A$ строго между $-1$ и $1$. Выбираем единственный такой $A$ и строим по $b,c,A$. Теорема косинусов возвращает именно $a$. Необходимость следует из $\sin A>0$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="25" id="ff5e298b-fe01-4ad0-bbb2-3dbec1237e31" difficulty="hard">
+
+При фиксированном $a$ найдите наибольшее значение $\sin b\sin C$ и все случаи достижения.
+
+<Fragment slot="answer">
+
+По теореме синусов $\sin b\sin C=\sin c\sin B$, а геометрически это высота единичной точки $A$ над $BOC$. Она не больше $1$ и равна $1$ только при $OA\perp BOC$. Тогда $b=c=B=C=90^\circ$, что возможно при любом допустимом $a$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="26" id="98b95c3b-0478-4be9-ba3f-776434683ee4" difficulty="hard">
+
+Пусть $A=a$. Докажите, что либо $b=c=90^\circ$, либо $b\ne  c$, и найдите $\\sin a$ через $b,c$ во втором случае.
+
+<Fragment slot="answer">
+
+Имеем $(1-\\sin b\\sin c)\\cos a=\\cos b\\cos c$. При нулевом коэффициенте $b=c=90^\circ$, что действительно подходит. Иначе вычтем квадрат числителя из квадрата знаменателя. Получим $(\\sin b-\\sin c)^2$, откуда $\\sin a=|\\sin b-\\sin c|/(1-\\sin b\\sin c)$. Синус положителен, значит, $b\ne  c$ и даже $b+c\ne 180^\circ$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="27" id="e8a7e440-380a-46fe-b0af-cda9e9b0bc82" difficulty="hard">
+
+При $b=90^\circ$ известны $a$ и $A$. Определите число форм при всех возможных значениях этих данных.
+
+<Fragment slot="answer">
+
+Получаем $\\cos a=\\sin c\\cos A$. Если $A=90^\circ$, при $a=90^\circ$ подходит любое $c$, иначе решений нет. В остальных случаях положим $r=\\cos a/\\cos A$. При $r\le 0$ или $r>1$ решений нет, при $r=1$ одно, при $0<r<1$ два. Каждый корень реализуется выбором $b,c,A$, поскольку исходное равенство восстанавливает $a$ однозначно.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="28" id="b54e3aef-3369-4abb-87b2-ff1bcdd819fd" difficulty="hard">
+
+При $a=b=c$ положим $u=\cos a,v=\cos A$. Докажите, что $A\ge a$, и определите наибольшее значение $u-v$ или его точную верхнюю границу.
+
+<Fragment slot="answer">
+
+$v=u/(1+u)$, поэтому $u-v=u^2/(1+u)\ge 0$. Допустимы $-1/2<u<1$. Неравенство $2u^2<1+u$ равносильно $(2u+1)(u-1)<0$. Значит, верхняя граница $1/2$ не достигается, но к ней приближаемся при $u$ близком к $1$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="29" id="ff0f8218-b8a2-40ab-8db2-82174840fb1e" difficulty="hard">
+
+При $b+c=180^\circ$ и фиксированном $A$ найдите наименьшее $a$ и докажите единственность пары $b,c$ в этом случае.
+
+<Fragment slot="answer">
+
+$\cos a=-\cos^2 b+\sin^2 b\cos A=\cos A-(1+\cos A)\cos^2 b$. Коэффициент положителен, значит, максимум косинуса достигается только при $b=c=90^\circ$. Минимум $a=A$.
+
+</Fragment>
+
+</Problem>
+
+<Problem number="30" id="7b700725-8ef6-4784-8c37-c143eab8c917" difficulty="hard">
+
+Пусть $A=60^\circ,b=60^\circ$. Определите число решений для $c$ при каждом $0^\circ<a<180^\circ$.
+
+<Fragment slot="answer">
+
+Имеем $\cos a=f(c)=\frac12\cos c+\frac{\sqrt3}4\sin c=R\cos(c-t)$, где $R=\sqrt7/4$, $\cos t=2/\sqrt7$, $\sin t=\sqrt{3/7}$. На $(0^\circ,t]$ функция возрастает от $1/2$ до $R$, затем убывает до $-1/2$ при исключённом $180^\circ$. Поэтому при $1/2<\cos a<R$ два решения, при $\cos a=R$ или $-1/2<\cos a\le 1/2$ одно, иначе ни одного. Каждое $c$ задаёт форму по двум граням и раскрытию.
+
+</Fragment>
+
+</Problem>
