@@ -1,12 +1,11 @@
 ---
 title: "Максимумы и минимумы функции"
 description: "Как сравнивать значения в окрестности точки, различать строгие и нестрогие экстремумы и распознавать их при смене монотонности."
-lastUpdated: 2026-12-31
+lastUpdated: 2027-01-01
 ---
 
 import Problem from "~/components/user-components/Problem.astro";
 import PracticeLink from "@/components/user-components/PracticeLink.astro";
-import ElementaryGraph from "@/components/theory-components/ElementaryGraph.astro";
 
 На графике может быть несколько вершин разной высоты. Почему каждую из них называют максимумом? Всё зависит от того, с какими точками ведётся сравнение. Научимся выбирать окрестность, доказывать наличие экстремума и проверять особые точки, в которых меняется формула.
 
@@ -29,13 +28,87 @@ import ElementaryGraph from "@/components/theory-components/ElementaryGraph.astr
 
 Важно, что точка $a$ участвует в **обоих** сравнениях. Если функция слева и справа задана формулой $-|x|$, а в нуле ей назначили значение $-2$, то в нуле строгий минимум. При $0<|x|<1$ имеем $-|x|>-1>-2$, хотя слева график поднимается, а справа опускается.
 
+<figure>
+  <svg
+    viewBox="0 -6 360 166"
+    role="img"
+    aria-label="На графике функции минус модуль икс точка в начале координат выколота. Новое значение в нуле равно минус двум и ниже всех соседних значений."
+    fill="currentColor"
+    font-size="15"
+    text-anchor="middle"
+  >
+    <rect
+      x="130"
+      y="22"
+      width="100"
+      height="120"
+      fill="var(--lc-color-accent-text)"
+      opacity=".09"
+    />
+    <circle
+      cx="180"
+      cy="22"
+      r="5"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="2"
+    />
+    <path
+      d="M16 22H175M185 22H344M180 6V17M180 27V147"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="1"
+    />
+    <path
+      d="M55 72H146M171 72H305"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="1"
+      stroke-dasharray="5 4"
+    />
+    <path
+      d="M60 142L176 26M184 26L300 142"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="2.5"
+    />
+    <path
+      d="M130 72L176 26M184 26L230 72"
+      fill="none"
+      stroke="var(--lc-color-accent-text)"
+      stroke-width="3"
+    />
+    <circle cx="180" cy="122" r="4" />
+    <text x="130" y="16">
+      {"−1"}
+    </text>
+    <text x="230" y="16">
+      {"1"}
+    </text>
+    <text x="344" y="15">
+      {"x"}
+    </text>
+    <text x="159" y="77">
+      {"−1"}
+    </text>
+    <text x="159" y="127">
+      {"−2"}
+    </text>
+    <text x="195" y="17">
+      {"0"}
+    </text>
+  </svg>
+  <figcaption>
+    На выделенном интервале все точки графика, кроме самой нижней, лежат выше
+    пунктирной прямой.
+  </figcaption>
+</figure>
+
 ## Один максимум между двумя минимумами
 
 Рассмотрим $F(x)=(x^2-1)^2$. В [прошлом конспекте](/theory/elementary/algebra_and_calculus/function_properties/monotonicity/) мы нашли четыре промежутка строгой монотонности. В точках $-1$ и $1$ убывание сменяется возрастанием. В нуле порядок обратный.
 
-<ElementaryGraph kind="quarticLevels" />
-
-Выберите уровень $0$, затем $1$ и $2{,}25$. Оба минимума равны нулю. В нуле максимум равен $1$, но выше этого уровня тоже есть точки графика. Например, $F(2)=9$.
+Оба минимума равны нулю. В нуле локальный максимум равен $1$, но выше этого уровня тоже есть точки графика. Например, $F(2)=9$.
 
 Проверим максимум без чтения графика. Сравним $F(h)$ с $F(0)$.
 

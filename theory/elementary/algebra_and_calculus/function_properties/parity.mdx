@@ -1,14 +1,13 @@
 ---
 title: "Чётность и нечётность"
 description: "Как использовать симметрию области, определить чётность композиции, выделить две части функции и найти смещённый центр симметрии."
-lastUpdated: 2026-12-31
+lastUpdated: 2027-01-01
 ---
 
 import Problem from "~/components/user-components/Problem.astro";
 import PracticeLink from "@/components/user-components/PracticeLink.astro";
-import ElementaryGraph from "@/components/theory-components/ElementaryGraph.astro";
 
-Как по двум измерениям отделить часть сигнала, которая меняет знак, от той, что сохраняется? Начнём с [симметрий графика](/theory/elementary/algebra/function_behavior/even_and_odd/), а затем применим их к композиции и разложению функций.
+Как по двум измерениям отделить часть сигнала, которая меняет знак, от той, что сохраняется? Начнём с [симметрий графика](/theory/elementary/algebra/function_behavior/even_and_odd/), а затем применим их [к композиции](/theory/elementary/algebra_and_calculus/functions_and_graphs/composition/) и разложению функций.
 
 ## Проверка попарно
 
@@ -21,9 +20,89 @@ import ElementaryGraph from "@/components/theory-components/ElementaryGraph.astr
 | Чётность   | $f(-x)=f(x)$  | $(-x,y)$ при отражении относительно $Oy$            |
 | Нечётность | $f(-x)=-f(x)$ | $(-x,-y)$ при повороте вокруг начала на $180^\circ$ |
 
-Выберите по очереди вторую, третью и четвёртую степени. Сравните отмеченные точки при $x=\pm1$. Правило для любой пары абсцисс следует из $(-x)^n=(-1)^nx^n$.
+Соединим точки графика при $x=-1$ и $x=1$. Для квадрата отрезок горизонтален, для куба он проходит через начало координат. Правило для любой пары противоположных аргументов следует из $(-x)^n=(-1)^nx^n$ при натуральном $n$.
 
-<ElementaryGraph kind="naturalPowers" />
+<figure>
+  <svg
+    viewBox="0 -6 360 172"
+    role="img"
+    aria-label="Слева точки с абсциссами минус один и один на параболе имеют одинаковую высоту. Справа на кубической кривой они симметричны относительно начала координат."
+    fill="currentColor"
+    font-size="15"
+    text-anchor="middle"
+  >
+    <path
+      d="M8 106H164M86 30V148M196 88H352M274 26V150"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="1"
+    />
+    <path
+      d="M30 27.6Q86 184.4 142 27.6M230 141.24C259.333 34.76 288.667 141.24 318 34.76"
+      fill="none"
+      stroke="var(--lc-color-accent-text)"
+      stroke-width="2.5"
+    />
+    <path
+      d="M46 106V66H126V106M234 88V128L314 48V88"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="1.5"
+      stroke-dasharray="5 4"
+    />
+    <circle cx="46" cy="66" r="4" />
+    <circle cx="126" cy="66" r="4" />
+    <circle cx="234" cy="128" r="4" />
+    <circle cx="314" cy="48" r="4" />
+    <circle cx="274" cy="88" r="4" />
+    <text x="86" y="17">
+      {"y = x²"}
+    </text>
+    <text x="274" y="17">
+      {"y = x³"}
+    </text>
+    <text x="46" y="125">
+      {"−1"}
+    </text>
+    <text x="126" y="125">
+      {"1"}
+    </text>
+    <text x="234" y="79">
+      {"−1"}
+    </text>
+    <text x="314" y="106">
+      {"1"}
+    </text>
+    <text x="23" y="70">
+      {"1"}
+    </text>
+    <text x="147" y="70">
+      {"1"}
+    </text>
+    <text x="213" y="133">
+      {"−1"}
+    </text>
+    <text x="335" y="53">
+      {"1"}
+    </text>
+    <text x="158" y="99">
+      {"x"}
+    </text>
+    <text x="98" y="41">
+      {"y"}
+    </text>
+    <text x="348" y="81">
+      {"x"}
+    </text>
+    <text x="287" y="37">
+      {"y"}
+    </text>
+  </svg>
+  <figcaption>
+    Слева середина отрезка лежит на оси ординат. Справа она совпадает с началом
+    координат.
+  </figcaption>
+</figure>
 
 У нечётной функции $f(0)=0$, если ноль допустим. Например, $1/x$ нечётна и в нуле не определена. Если верны оба тождества, то $f(x)=-f(x)$ всюду, так что функция тождественно нулевая. У $x^2+x$ при аргументах $1$ и $-1$ получаются $2$ и $0$. Эта пара опровергает сразу оба свойства.
 
