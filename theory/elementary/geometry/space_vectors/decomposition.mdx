@@ -8,7 +8,7 @@ import Problem from "~/components/user-components/Problem.astro";
 import PracticeLink from "@/components/user-components/PracticeLink.astro";
 import SpaceVectors from "@/components/theory-components/SpaceVectors.astro";
 
-Три направляющие выходят из одной точки. По каждой разрешено смещаться на любую долю её длины в обе стороны. Когда можно добраться до любой точки пространства и однозначно восстановить три смещения по конечному положению? Понадобятся [признак компланарности](/theory/elementary/geometry/space_vectors/coplanarity/) и [разложение по двум векторам](/theory/elementary/geometry/basis_and_dot_product/basis/).
+Три направляющие выходят из одной точки. По каждой разрешено смещаться на любое расстояние в обе стороны. Когда можно добраться до любой точки пространства и однозначно восстановить три смещения по конечному положению? Понадобятся [признак компланарности](/theory/elementary/geometry/space_vectors/coplanarity/) и [разложение по двум векторам](/theory/elementary/geometry/basis_and_dot_product/basis/).
 
 ## Теорема о разложении
 
@@ -52,19 +52,67 @@ $$
 \vec{a}=(1-t)\vec{a}-t\vec{b}+t\vec{c}.
 $$
 
-В «Элементах векторного анализа» (1881–1884,
-
-10. Гиббс рассматривал связь четырёх векторов. Чтобы задать один из них тремя числами, он брал три опорных направления, не параллельных одной плоскости. Взаимно перпендикулярные единичные векторы он выделял затем как удобный частный случай. Доказательство выше показывает, что именно обеспечивает однозначность записи.
+В § 10 первой части «Элементов векторного анализа» (1881) Джозайя Уиллард Гиббс рассматривал связь четырёх векторов. Чтобы задать один из них тремя числами, он брал три некомпланарных вектора. Взаимно перпендикулярные единичные векторы он выделял затем как удобный частный случай. Доказательство выше показывает, что именно обеспечивает однозначность записи.
 
 ## Как узнать точку пересечения медиан тетраэдра
 
-В тетраэдре $OABC$ положим $\overrightarrow{OA}=\vec{a}$, $\overrightarrow{OB}=\vec{b}$, $\overrightarrow{OC}=\vec{c}$. Это некомпланарная тройка. Медианой тетраэдра называют отрезок от вершины до точки пересечения медиан противоположной грани. Найдём, в каком отношении пересекаются медианы из $O$ и $A$.
+В тетраэдре $OABC$ положим $\overrightarrow{OA}=\vec{a}$, $\overrightarrow{OB}=\vec{b}$, $\overrightarrow{OC}=\vec{c}$. Это некомпланарная тройка. Медианой тетраэдра называют отрезок от вершины до [точки пересечения медиан](/theory/elementary/geometry/midsegments_and_proportional_segments/median_concurrency/) противоположной грани. Найдём, в каком отношении пересекаются медианы из $O$ и $A$.
 
 Пусть $M$ — середина $BC$, а $G$ и $F$ — точки пересечения медиан граней $ABC$ и $OBC$. Тогда $\overrightarrow{OM}=(\vec{b}+\vec{c})/2$. Так как $AG:GM=OF:FM=2:1$, получаем
 
 $$
 \overrightarrow{OG}=\tfrac13(\vec{a}+\vec{b}+\vec{c}),\qquad \overrightarrow{OF}=\tfrac13(\vec{b}+\vec{c}).
 $$
+
+<figure>
+  <svg
+    viewBox="0 0 360 230"
+    role="img"
+    aria-label="В сечении OAM точка F делит OM, а G делит AM в отношении два к одному от O и A соответственно. Медианы OG и AF пересекаются в X."
+  >
+    <g
+      fill="none"
+      stroke="currentColor"
+      stroke-width="1.6"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    >
+      <path d="M128 24L28 200H332Z" fill="currentColor" fill-opacity=".05" />
+      <path
+        d="M128 24L230.67 200M28 200L264 141.33"
+        stroke="var(--lc-color-accent-text)"
+        stroke-width="2.8"
+      />
+    </g>
+    <g fill="currentColor" font-size="16" text-anchor="middle">
+      <circle cx="230.67" cy="200" r="3.4" />
+      <circle cx="264" cy="141.33" r="3.4" />
+      <circle cx="205" cy="156" r="3.4" />
+      <text x="128" y="17">
+        {"O"}
+      </text>
+      <text x="15" y="206">
+        {"A"}
+      </text>
+      <text x="345" y="207">
+        {"M"}
+      </text>
+      <text x="231" y="221">
+        {"G"}
+      </text>
+      <text x="281" y="140">
+        {"F"}
+      </text>
+      <text x="186" y="150">
+        {"X"}
+      </text>
+    </g>
+  </svg>
+  <figcaption>
+    Достаточно сечения OAM. Точки B и C лежат по разные стороны от него, а
+    середина M ребра BC принадлежит сечению.
+  </figcaption>
+</figure>
 
 Для общей точки $X$ отрезков $OG$ и $AF$ должны существовать доли $s,t$ от $0$ до $1$, для которых
 

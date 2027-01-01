@@ -106,13 +106,79 @@ $$
 
 ## Как найти плоскость внутри тетраэдра
 
-В тетраэдре $ABCD$ точки $M,N$ — середины $AC,BD$. Компланарны ли $\overrightarrow{AB},\overrightarrow{CD},\overrightarrow{MN}$? Сами прямые $AB$ и $CD$ скрещиваются. Построим ещё одну середину $K$ ребра $BC$. Теперь каждое звено пути $M\to K\to N$ — средняя линия своей грани. Поэтому
+В тетраэдре $ABCD$ точки $M,N$ — середины $AC,BD$. Компланарны ли $\overrightarrow{AB},\overrightarrow{CD},\overrightarrow{MN}$? Сами прямые $AB$ и $CD$ скрещиваются. Построим ещё одну середину $K$ ребра $BC$. Теперь каждое звено пути $M\to K\to N$ — [средняя линия](/theory/elementary/geometry/midsegments_and_proportional_segments/triangle_midsegment/) своей грани. Поэтому
 
 $$
 \overrightarrow{MN}=\tfrac12\overrightarrow{AB}+\tfrac12\overrightarrow{CD}.
 $$
 
-Тройка компланарна. Для проверки можно перенести первые два направления на прямые $MK$ и $KN$. Искомая плоскость на рисунке тетраэдра — плоскость $MKN$.
+<figure>
+  <svg
+    viewBox="0 0 360 234"
+    role="img"
+    aria-label="В тетраэдре ABCD точки M, K и N делят пополам AC, BC и BD. Путь из M в N через K лежит в двух разных гранях."
+  >
+    <g
+      fill="none"
+      stroke="currentColor"
+      stroke-width="1.6"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    >
+      <path d="M26 144L109 205L328 150L260 20ZM109 205L260 20" />
+      <path d="M26 144L328 150" stroke-dasharray="5 4" />
+      <path
+        d="M177 147L218.5 177.5L184.5 112.5Z"
+        fill="var(--lc-color-accent-text)"
+        fill-opacity=".11"
+        stroke="none"
+      />
+      <path
+        d="M177 147L218.5 177.5L207.5 175M218.5 177.5L213 167.5M218.5 177.5L184.5 112.5L184.7 123.5M184.5 112.5L193.3 119"
+        stroke="var(--lc-color-accent-text)"
+        stroke-width="3"
+      />
+      <path
+        d="M177 147L184.5 112.5"
+        stroke="var(--lc-color-accent-text)"
+        stroke-width="2.4"
+        stroke-dasharray="4 4"
+      />
+    </g>
+    <g fill="currentColor" font-size="16" text-anchor="middle">
+      <circle cx="177" cy="147" r="3.4" />
+      <circle cx="218.5" cy="177.5" r="3.4" />
+      <circle cx="184.5" cy="112.5" r="3.4" />
+      <text x="14" y="145">
+        {"A"}
+      </text>
+      <text x="106" y="224">
+        {"B"}
+      </text>
+      <text x="341" y="155">
+        {"C"}
+      </text>
+      <text x="275" y="21">
+        {"D"}
+      </text>
+      <text x="171" y="170">
+        {"M"}
+      </text>
+      <text x="231" y="196">
+        {"K"}
+      </text>
+      <text x="169" y="106">
+        {"N"}
+      </text>
+    </g>
+  </svg>
+  <figcaption>
+    Отрезок MK параллелен AB, а KN параллелен CD. Две средние линии встречаются
+    в K и задают плоскость трёх векторов.
+  </figcaption>
+</figure>
+
+Тройка компланарна. В самом деле, отложим все три вектора от $M$. Первый направлен вдоль $MK$, второй — вдоль $KN$, поэтому обе новые стрелки лежат в плоскости $MKN$. Третья стрелка уже лежит в ней.
 
 ## Какие сдвиги сохраняют слой кристалла
 
